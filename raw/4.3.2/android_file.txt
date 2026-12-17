@@ -3,27 +3,4354 @@
 
 [HEALTH_NOTICE_CONTENT_3]
 ^E2725B^Traducción al español^oldclr^ por ^FFFF00^The Saucer Team^oldclr^
-^FF9E6B^Versión actual: 4.2.8^oldclr^ | ^87CEFA^Parche: 1.0.1 (actualizado el 8/11/2026)^oldclr^
+^FF9E6B^Versión actual: 4.3.2^oldclr^ | ^87CEFA^Parche: 1.0.1 (actualizado el 16/12/2026)^oldclr^
 ^D22808^Copyright: PopCap Shangai, EA^oldclr^ | ^D22808^Distribución: TalkWeb, Melting Games^oldclr^
 
 [TRANSLATION_AUTHORS]
 • FranZ: traducciones al español de los archivos de texto
-• ShadowVT: corrección de fuentes de texto, traducción de sprites
+• ShadowVT: traducción de sprites, hosteo del repo, testing
 • Gameplays con el pepe: empaquetar assets, traducción de sprites, testing
-• Davidzyto: optimización de audio y texturas, hosteo del servidor privado
+• Davidzyto: corrección de traducciones, testing
 
 [AGE_TIP]
-Notas de la actualización 4.2.8
+Notas de la actualización 4.3.2
 
 [AGE_TIP_CONTENT]
-1. Nueva planta: Mangólvora
-2. Nuevo zombi: No-hombre lobo
-3. Nuevo evento: Tierras ocultas - Halloween espeluznante
-4. Nuevos atuendos de temporada
-5. Nuevas habilidades - Nvl 5: Frijuelle
-6. Nuevo sistema de amigos: ahora puedes añadir a tus amigos y conseguir premios juntos
-7. Sistema de guardado mejorado
-8. Optimización y correción de errores
+1. Nueva planta: Brezobot
+2. El jardín Zen está de regreso
+3. Nuevo evento: Tierras ocultas - Festivus
+4. Nuevos zombis de Festivus: Máquina de nieve, Krampus
+5. Nuevos atuendos de temporada
+6. Nuevas habilidades - Nvl 5: Algodón de nieve
+7. Optimización y correción de errores
+
+[rank_avatar_diy_77]
+Cero absoluto
+
+[RANK_AVATAR_CONTENT_CONTENT_61074]
+Recompensa clasificatoria de la temporada 52 de Dueloz
+
+[RANK_AVATAR_CONTENT_TITLE_61074]
+Cero absoluto
+
+[rank_avatar_diy_78]
+Regalos de Navidad
+
+[RANK_AVATAR_CONTENT_CONTENT_61075]
+Recompensa clasificatoria de la temporada 53 de Dueloz
+
+[RANK_AVATAR_CONTENT_TITLE_61075]
+Regalos de Navidad
+
+[rank_avatar_diy_79]
+Guerra de nieve
+
+[RANK_AVATAR_CONTENT_CONTENT_61076]
+Recompensa clasificatoria de la temporada 54 de Dueloz
+
+[RANK_AVATAR_CONTENT_TITLE_61076]
+Guerra de nieve
+
+[rank_avatar_diy_80]
+El Plan Macabro
+
+[RANK_AVATAR_CONTENT_CONTENT_61077]
+Recompensa clasificatoria de la temporada 55 de Dueloz
+
+[RANK_AVATAR_CONTENT_TITLE_61077]
+El Plan Macabro
+
+[RANK_AVATAR_CONTENT_CONTENT_61079]
+Obtuviste esto en la 1ra temporada del evento: Jardín Zen (Tareas del Jardinero)
+
+[RANK_AVATAR_CONTENT_TITLE_61079]
+Era glaciar
+
+[RANK_AVATAR_CONTENT_CONTENT_61080]
+Obtuviste esto en la 1ra temporada del evento: Jardín Zen (Tareas del Jardinero)
+
+[RANK_AVATAR_CONTENT_TITLE_61080]
+Maestro cultivador
+
+[RANK_AVATAR_CONTENT_CONTENT_61081]
+Obtuviste esto en la 1ra temporada del evento: Jardín Zen (Tareas del Jardinero)
+
+[RANK_AVATAR_CONTENT_TITLE_61081]
+Periodo Jurásico
+
+[PURCHASE_ERROR_PRODUCT_NOT_FOUND_HEADER]
+Producto no disponible
+
+[PURCHASE_ERROR_PRODUCT_NOT_FOUND_BODY]
+El producto solicitado no se encuentra disponible.
+
+[ZEN_GARDEN_COMPANION_TITLE]
+Criaturas Zen
+
+[ZEN_GARDEN_COMPANION_EQUIP]
+SELEC
+
+[ZEN_GARDEN_COMPANION_SNAIL_NAME]
+Stinky
+
+[ZEN_GARDEN_COMPANION_SEAHORSE_NAME]
+Bubbles
+
+[ZEN_GARDEN_COMPANION_BEE_NAME]
+Bernie
+
+[ZEN_GARDEN_COMPANION_HEDGEHOG_NAME]
+Prickles
+
+[ZEN_GARDEN_COMPANION_DINOSAUR_NAME]
+Chompy
+
+[ZEN_GARDEN_COMPANION_MAMMOTH_NAME]
+Fuzzy
+
+[ZEN_GARDEN_COMPANION_FOX_NAME]
+Rusty
+
+[ZEN_GARDEN_COMPANION_DINOSAUR_DESCRIPTION]
+Los Triceratops pueden hacerle compañía a tus plantas en el Jardín Jurásico
+
+[ZEN_GARDEN_COMPANION_DINOSAUR_TALENT_DESCRIPTION]
+Devuelve 1 fertilizante tras fertilizar una planta en el Jardín Jurásico
+
+[ZEN_GARDEN_COMPANION_SNAIL_DESCRIPTION]
+Los caracoles pueden hacerle compañía a tus plantas en el Jardín Zen
+
+[ZEN_GARDEN_COMPANION_SNAIL_TALENT_DESCRIPTION]
+15 % de probabilidad de soltar 3 monedas de plata extra al recoger botín
+
+[ZEN_GARDEN_COMPANION_BEE_DESCRIPTION]
+Las abejitas pueden hacerle compañía a tus plantas en el Vivero
+
+[ZEN_GARDEN_COMPANION_BEE_TALENT_DESCRIPTION]
+Genera 1 moneda de oro extra cuando una planta del área se pone contenta
+
+[ZEN_GARDEN_COMPANION_SEAHORSE_DESCRIPTION]
+Los caballitos de mar pueden hacerle compañía a tus plantas en el Acuario
+
+[ZEN_GARDEN_COMPANION_SEAHORSE_TALENT_DESCRIPTION]
+Reduce un 5 % el tiempo que tardan las plantas acuáticas en pedir mimos
+
+[ZEN_GARDEN_COMPANION_HEDGEHOG_DESCRIPTION]
+Los erizos pueden hacerle compañía a tus plantas en el Jardín de Setas
+
+[ZEN_GARDEN_COMPANION_HEDGEHOG_TALENT_DESCRIPTION]
+Reduce un 5 % el intervalo de monedas de las setas cuando están contentas
+
+[ZEN_GARDEN_COMPANION_MAMMOTH_DESCRIPTION]
+Los mamuts pueden hacerle compañía a tus plantas en el Jardín Glaciar
+
+[ZEN_GARDEN_COMPANION_MAMMOTH_TALENT_DESCRIPTION]
+Al fertilizar una planta, reduce la espera de su fase de crecimiento en 5 min
+
+[ZEN_GARDEN_COMPANION_FOX_DESCRIPTION]
+Los zorros pueden hacerle compañía a tus plantas en cualquier jardín
+
+[ZEN_GARDEN_COMPANION_FOX_TALENT_DESCRIPTION]
+Al fertilizar brotes y plantas, existe un 20 % de que crezcan a adultas y suelten 2 bolsas de dinero extra.
+
+[ZEN_GARDEN_AREA_MAIN]
+Jardín Zen
+
+[ZEN_GARDEN_AREA_MUSHROOM]
+Jardín de Setas
+
+[ZEN_GARDEN_AREA_AQUARIUM]
+Acuario
+
+[ZEN_GARDEN_AREA_JURASSIC]
+Jardín Jurásico
+
+[ZEN_GARDEN_AREA_ICE]
+Jardín Glaciar
+
+[ZEN_GARDEN_BUTTON_BACK]
+ATRÁS
+
+[ZEN_GARDEN_BUTTON_PREVIOUS]
+<<
+
+[ZEN_GARDEN_BUTTON_NEXT]
+>>
+
+[ZEN_GARDEN_BUTTON_SWITCH_AREA]
+CAMBIAR ZONA
+
+[ZEN_GARDEN_HOW_TO_PLAY_DESCRIPTION_0]
+TAREAS DEL JARDINERO: cuida de tus plantas y completa las tareas diarias para ganar premios
+
+[ZEN_GARDEN_HOW_TO_PLAY_DESCRIPTION_1]
+AMIGOS: puedes visitar los jardines de tus amigos y darles una mano
+
+[ZEN_GARDEN_HOW_TO_PLAY_DESCRIPTION_2]
+ÁRBOL DE LA SABIDURÍA: dale abono para ayudarlo a crecer y escuchar sus sabios consejos
+
+[ZEN_GARDEN_HOW_TO_PLAY_DESCRIPTION_3]
+TIENDA: compra brotes y artículos para mejorar tu jardín
+
+[ZEN_GARDEN_HOW_TO_PLAY_DESCRIPTION_4]
+MASCOTAS ZEN: ¡llévate a tu favorita a cuidar el jardín!
+
+[ZEN_GARDEN_HOW_TO_PLAY_DESCRIPTION_5]
+COMIDA: alimenta a tus mascotas. Cada una tiene sus golosinas favoritas
+
+[ZEN_GARDEN_HOW_TO_PLAY_DESCRIPTION_6]
+(A) REGADERA: rega tus plantas sedientas. 
+(B) FERTILIZANTE: hace plantas crecer fuertes y sanas.
+(C) INSECTICIDAS: espanta bichos y plagas molestas.
+(D) CARRETILLA: úsala para mover plantas de zona.
+
+[ZEN_GARDEN_HOW_TO_PLAY_DESCRIPTION_7]
+PROSPERIDAD: cultiva plantas, desbloquea zonas, colecciona mascotas y haz crecer el Árbol de la Sabiduría para ganar prosperidad.
+
+[ZEN_GARDEN_TRANSITIONING]
+Cambiando...
+
+[ZEN_GARDEN_PREVIEW_WATER]
+Regar
+
+[ZEN_GARDEN_PREVIEW_GROW]
+Fertilizar
+
+[ZEN_GARDEN_CARE_MUSIC]
+Música
+
+[ZEN_GARDEN_CARE_PEST_CONTROL]
+Insecticida
+
+[ZEN_GARDEN_PREVIEW_SELL]
+Vender
+
+[ZEN_GARDEN_SELL_CONFIRM]
+¿Vender tu ^397F24^{PLANT}^oldclr^ por ^DB8117^{PRICE} Monedas^oldclr^?
+
+[ZEN_GARDEN_SEEDLING_NAME]
+Brote
+
+[ZEN_GARDEN_SELL_DONE]
+¡Planta vendida!
+
+[ZEN_GARDEN_WAYPOINT_APPEND]
+Añadir punto final
+
+[ZEN_GARDEN_FEED_COMPANION]
+Alimentar
+
+[ZEN_GARDEN_PAGE_MAIN_FLOOR_1]
+Vivero - Fila 1
+
+[ZEN_GARDEN_PAGE_MAIN_FLOOR_2]
+Vivero - Fila 2
+
+[ZEN_GARDEN_PAGE_MAIN_FLOOR_3]
+Vivero - Fila 3
+
+[ZEN_GARDEN_PAGE_MUSHROOM_MIDDLE]
+Jardín de Setas - Centro
+
+[COTTONYETI_SKILL_LEVEL5]
+Nivel 5
+
+[COTTONYETI_SKILL_LEVEL5_DES]
+^DB8117^Muñeco de cristal:^oldclr^ el muñeco destruye zombis, libera carámbanos y desata una ventisca al llegar a la última columna
+
+^E2725B^Tras derrotar 5 zombis, sus carámbanos pegan más duro^oldclr^
+
+[PVP_ERROR_76195]
+Parámetros de jardinería no válidos. ¡Sal y vuelve a entrar al jardín!
+
+[PVP_ERROR_76196]
+Falta la configuración del jardín o no es válida. No se puede hacer esto por ahora.
+
+[PVP_ERROR_76197]
+Esa planta ya no está por aquí. ¡Refresca el jardín y échale un ojo!
+
+[PVP_ERROR_76198]
+La zona, la maceta o las condiciones de traslado no cuadran para poner esa planta.
+
+[PVP_ERROR_76199]
+La planta aún no tiene hambre de mimos o está echándose una siesta.
+
+[PVP_ERROR_76200]
+Te faltan objetos, tu compañero no está disponible o ya llegaste al tope de comida.
+
+[PVP_ERROR_76201]
+¡El jardín está a reventar! Haz un poco de sitio primero.
+
+[PVP_ERROR_76202]
+Este artículo aún no está desbloqueado o no se puede comprar ahora mismo.
+
+[PVP_ERROR_76203]
+Ya compraste este artículo o alcanzaste el límite de compras.
+
+[PVP_ERROR_76204]
+Esto ya está hecho o no se cumplen las condiciones para repetirlo.
+
+[PVP_ERROR_76205]
+El jardín o el Árbol de la Sabiduría objetivo aún no están desbloqueados.
+
+[PVP_ERROR_76206]
+¡Aún no son amigos! Hay que agregarse primero.
+
+[PVP_ERROR_76207]
+¡Se acabaron las interacciones por hoy!
+
+[PVP_ERROR_76208]
+Ya interactuaste hoy o la planta cambió de idea con lo que pedía.
+
+[PVP_ERROR_76209]
+El Árbol de la Sabiduría ya comió todo el abono permitido por hoy.
+
+[PVP_ERROR_76211]
+Hubo un tropiezo al guardar los datos del jardín; quizá algo ya se aplicó. ¡Refresca para comprobar!
+
+[PVP_ERROR_76212]
+El cierre de batalla está desactivado por ahora.
+
+[PVP_ERROR_76213]
+La entrega de recompensas está por confirmarse. Espera un momento y no reclames dos veces.
+
+[PVP_ERROR_76214]
+¡Tienes el cupo de monedas de oro a tope! Recógelas antes de seguir.
+
+[PVZ_ERROR_75032]
+La partida anterior sigue en marcha o cerrando cuentas. ¡Inténtalo en un momento!
+
+[MAT_COLOR_CUSTOMIZATION_SELECT_TITLE]
+SELECCIONAR RECOMPENSAS
+
+[MAT_COLOR_CUSTOMIZATION_SELECT_DESCRIPTION]
+¡Escoge uno de estos premios!
+
+[ZOMBIE_CHILDREN_TOCAR_DESCRIPTION_HEADER]
+Este carrito de juguete funciona a pura fuerza zombi.
+
+[SUMMER_MEMORIES_HEAD_ID_25976]
+Reto del cubetazo
+
+[SUMMER_MEMORIES_HEAD_DES_ID_25976]
+A los jugadores que viajaron a la Dimensión del Recuerdo en la temporada 36
+
+[UNCHARTED_CHRISTMAS_202612_ID_25391]
+Latte latte
+
+[UNCHARTED_CHRISTMAS_202612_HEAD_DES_ID_25391]
+El cora te latte latte
+
+[UNCHARTED_CHRISTMAS_HEAD_ID_25977]
+Invierno maravilloso
+
+[UNCHARTED_CHRISTMAS_HEAD_DES_ID_25977]
+A quienes reunieron todas las estrellas en Tierras ocultas: Festivus (2026-2027)
+
+[LEVEL_EDITOR_HEAD_ID_25974]
+A barriga llena
+
+[LEVEL_EDITOR_HEAD_DES_ID_25974]
+¡Dale una lección al dueño del bufé!
+
+[LEVEL_EDITOR_HEAD_ID_25975]
+Bruja llameante
+
+[LEVEL_EDITOR_HEAD_DES_ID_25975]
+Obtuviste esto en la temporada 7 del evento: Lotes cromáticos
+
+[ANNIVERSARY_KEY_INFO_TEXT_1_UNCHARTED_CHRISTMAS_202612]
+1. Disponibilidad
+
+[ANNIVERSARY_KEY_INFO_TEXT_2_UNCHARTED_CHRISTMAS_202612]
+Los niveles estarán disponibles una vez se active el evento, salvo los del Modo difícil que se desbloquean dos por día.
+
+[ANNIVERSARY_KEY_INFO_TEXT_3_UNCHARTED_CHRISTMAS_202612]
+2. Contenido del nivel
+
+[ANNIVERSARY_KEY_INFO_TEXT_4_UNCHARTED_CHRISTMAS_202612]
+La fuerza de los zombis es 3, el número aumenta en el Modo difícil según los objetivos seleccionados.
+
+[ANNIVERSARY_KEY_INFO_TEXT_5_UNCHARTED_CHRISTMAS_202612]
+3. Objetivos del nivel
+
+[ANNIVERSARY_KEY_INFO_TEXT_6_UNCHARTED_CHRISTMAS_202612]
+Cada nivel tiene objetivos específicos que se pueden completar para obtener recompensas.
+
+[ANNIVERSARY_KEY_INFO_TEXT_7_UNCHARTED_CHRISTMAS_202612]
+4. Recompensas por objetivos
+
+[ANNIVERSARY_KEY_INFO_TEXT_8_UNCHARTED_CHRISTMAS_202612]
+Las recompensas no son repetibles. El avatar estará disponible desde: 28/12/2026 - 20/01/2027
+
+[TIMESPACE_CHRISTMAS202612_MODE_HARD_LOCKED_CLICKED_HINT]
+Completa el Modo normal para desbloquear esta dificultad.
+
+[PVZ2_UNCHARTED_MODE_TIPS_DESC_UNCHARTED_CHRISTMAS_202612]
+• Modo fácil: Oro, Joyas, Piezas de plantas y atuendos
+• Modo difícil: más recompensas por objetivo
+• Recompensas fijas: Oro
+
+[PVZ2_UNCHARTED_MODE_MODE_TITLE_CHRISTMAS_SNOW_SURGE]
+Oleada de nieve
+
+[PVZ2_UNCHARTED_MODE_MODE_DESC_CHRISTMAS_SNOW_SURGE]
+Sopla una fuerte ventisca avanza que congela 2 casillas vacías, y manda zombis a volar
+
+[NEW_PVP_TASK_DESCRIPTION_51]
+^D22808^Temporada actual: 52^oldclr^
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_1_1]
+Completa estos 3 objetivos: Moho cercano, Zombis fugaces II, Refuerzo zombi III
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_1_2]
+Alcanza un récord histórico de 2 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_1_3]
+Alcanza un récord histórico de 4 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_1_4]
+Alcanza un récord histórico de 6 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_1_5]
+Alcanza un récord histórico de 10 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_2_1]
+Completa estos 3 objetivos: Crisis solar, Defensa lenta, Debilidad botánica III
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_2_2]
+Alcanza un récord histórico de 2 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_2_3]
+Alcanza un récord histórico de 4 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_2_4]
+Alcanza un récord histórico de 6 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_2_5]
+Alcanza un récord histórico de 10 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_3_1]
+Completa estos 3 objetivos: Debilidad botánica, Zombis fugaces II, Crisis solar III
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_3_2]
+Alcanza un récord histórico de 2 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_3_3]
+Alcanza un récord histórico de 4 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_3_4]
+Alcanza un récord histórico de 6 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_3_5]
+Alcanza un récord histórico de 10 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_4_1]
+Completa estos 3 objetivos: Escacez de semillas, Refuerzo zombi II, Crisis solar III
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_4_2]
+Alcanza un récord histórico de 2 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_4_3]
+Alcanza un récord histórico de 4 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_4_4]
+Alcanza un récord histórico de 6 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_4_5]
+Alcanza un récord histórico de 10 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_5_1]
+Completa estos 3 objetivos: Defensa lenta, Zombis fugaces II, Debilidad botánica III
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_5_2]
+Alcanza un récord histórico de 2 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_5_3]
+Alcanza un récord histórico de 4 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_5_4]
+Alcanza un récord histórico de 6 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_5_5]
+Alcanza un récord histórico de 10 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_6_1]
+Completa estos 3 objetivos: Crisis solar, Defensa lenta II, Escacez de semillas III
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_6_2]
+Alcanza un récord histórico de 2 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_6_3]
+Alcanza un récord histórico de 4 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_6_4]
+Alcanza un récord histórico de 6 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_6_5]
+Alcanza un récord histórico de 10 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_7_1]
+Completa estos 3 objetivos: Moho cercano, Refuerzo zombi II, Batallón zombi III
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_7_2]
+Alcanza un récord histórico de 2 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_7_3]
+Alcanza un récord histórico de 4 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_7_4]
+Alcanza un récord histórico de 6 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_7_5]
+Alcanza un récord histórico de 10 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_8_1]
+Completa estos 3 objetivos: Crisis solar, Refuerzo zombi II, Guerra de nieve
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_8_2]
+Alcanza un récord histórico de 2 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_8_3]
+Alcanza un récord histórico de 4 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_8_4]
+Alcanza un récord histórico de 6 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_8_5]
+Alcanza un récord histórico de 10 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_9_1]
+Completa estos 3 objetivos: Recarga agotadora, Crisis solar II, Marcha de cascanuez
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_9_2]
+Alcanza un récord histórico de 2 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_9_3]
+Alcanza un récord histórico de 4 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_9_4]
+Alcanza un récord histórico de 6 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_9_5]
+Alcanza un récord histórico de 10 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_10_1]
+Completa estos 3 objetivos: Defensa lenta, Moho lejano II, Batallón zombi III
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_10_2]
+Alcanza un récord histórico de 2 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_10_3]
+Alcanza un récord histórico de 4 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_10_4]
+Alcanza un récord histórico de 6 estrellas
+
+[UNCHARTED_CHRISTMAS_202612_TASK_NAME_10_5]
+Alcanza un récord histórico de 10 estrellas
+
+[SNOW_BALLROLLER_BOOST_DIFFICULTY_1]
+Guerra de nieve
+
+[SNOW_BALLROLLER_BOOST_DIFFICULTY_1_DESCRIPTION]
+La dureza y velocidad del Zombi avalancha aumenta al triple
+
+[NUTCRACKER_BOOST_DIFFICULTY_1]
+Marcha del cascanuez
+
+[NUTCRACKER_BOOST_DIFFICULTY_1_DESCRIPTION]
+Triplica la dureza de los Zombis cascanueces, y dobla su velocidad
+
+[COTTONYETI_NEW_SKILL_LEVEL5_DES]
+El muñeco destruye zombis, libera carámbanos y desata una ventisca al llegar a la última columna.
+^E2725B^Especial: tras derrotar 5 zombis, sus carámbanos pegan más duro.^oldclr^
+
+[NEW_AVATAR_SHORT_DESCRIPTION_PEAVINE_1]
+Longma
+
+[NEW_AVATAR_DESCRIPTION_PEAVINE_1]
+Daño de los guisantes plantados encima +20%
+
+[NEW_AVATAR_SHORT_DESCRIPTION_HOYACORDATA_4]
+Bruja nocturna
+
+[NEW_AVATAR_DESCRIPTION_HOYACORDATA_4]
+Aumenta los efectos de mejora en las plantas en un 30%
+
+[NEW_AVATAR_SHORT_DESCRIPTION_HOYACORDATA_5]
+Bruja escarlata
+
+[NEW_AVATAR_DESCRIPTION_HOYACORDATA_5]
+Efectos visuales solamente.
+
+[NEW_AVATAR_SHORT_DESCRIPTION_SNAPPEA_3]
+Perrito
+
+[NEW_AVATAR_DESCRIPTION_SNAPPEA_3]
+Reduce el tiempo de digestión en un 35%
+
+[NEW_AVATAR_SHORT_DESCRIPTION_EXPLODEONUT_2]
+Luces navideñas
+
+[NEW_AVATAR_DESCRIPTION_EXPLODEONUT_2]
+Daño +20 %
+
+[NEW_AVATAR_SHORT_DESCRIPTION_DRAGONFRUIT_1]
+Bufanda de invierno
+
+[NEW_AVATAR_DESCRIPTION_DRAGONFRUIT_1]
+Daño de área +20%
+
+[NEW_AVATAR_SHORT_DESCRIPTION_CTHULHUACTINIA_2]
+Bocazas
+
+[NEW_AVATAR_DESCRIPTION_CTHULHUACTINIA_2]
+Recarga rápida -15%
+
+[NEW_AVATAR_SHORT_DESCRIPTION_HATMUSHROOM_1]
+Sombrero y orejas
+
+[NEW_AVATAR_DESCRIPTION_HATMUSHROOM_1]
+Daño +15%
+
+[NEW_AVATAR_SHORT_DESCRIPTION_PHOENIXFLOAT_1]
+Piruleta
+
+[NEW_AVATAR_DESCRIPTION_PHOENIXFLOAT_1]
+Recarga rápida -15%
+
+[NEW_AVATAR_SHORT_DESCRIPTION_COSMICPEA_1]
+Capa cósmica
+
+[NEW_AVATAR_DESCRIPTION_COSMICPEA_1]
+Coste -15
+
+[NEW_AVATAR_SHORT_DESCRIPTION_MANGOFIER_1]
+Cámara
+
+[NEW_AVATAR_DESCRIPTION_MANGOFIER_1]
+Daño +15%
+
+[NEWYEARPACK_MAIN_TIPS_INFO_18]
+1. Recibes Joyas al comprar paquetes, con la probabilidad de obtener una Bolsa extra.
+
+2. La décima compra garantiza que obtengas una Bolsa de Atuendos, esa garantía es acumulativa.
+
+3. El límite de compra de los paquetes se reinicia diariamente.
+
+4. Las recargas que hagas en cualquier parte del juego se sumarán al progreso acumulativo de este evento.
+
+^D22808^Temporada actual: 17^oldclr^
+
+[NEWYEAR_GIFT_HEAD_ID_25982]
+¡A todo gas!
+
+[NEWYEAR_GIFT_HEAD_DES_ID_25982]
+A quienes participaron en la temporada 17 del evento: Bolsas de la suerte
+
+[AVATARCOLLECTIONS_HEAD_ID_25979]
+Dragón del viento
+
+[AVATARCOLLECTIONS_HEAD_DES_ID_25979]
+Completaste la colección de atuendos: Dragones
+
+[AVATARCOLLECTIONS_THEME_TITLE27]
+Dragones
+
+[AVATARCOLLECTIONS_THEME_DES27]
+Un rugido resuena en el viento
+
+[TOYS_HEAD_ID_25981]
+Lagarto volador
+
+[TOYS_HEAD_DES_ID_25981]
+A quienes participaron en la temporada 20 del evento: Fiesta de disfraces
+
+[HARVEST_BATTLE_HEAD_ID_25978]
+¡Perrito, perrito!
+
+[HARVEST_BATTLE_HEAD_DES_ID_25978]
+A quienes gastaron Maíz en la temporada 12 del evento: Cosecha copiosa
+
+[TIANGONG_HEAD_ID_25980]
+Vida efímera
+
+[TIANGONG_HEAD_DES_ID_25980]
+A quienes participaron en la temporada 20 del evento: El Tesoro celestial
+
+[HY_HEAD_ID_25991]
+Jardinero próspero
+
+[HY_HEAD_DES_ID_25991]
+A quienes completaron tareas especiales en la 1ra temporada del evento: Jardín Zen (Tareas del Jardinero)
+
+[HY_HEAD_ID_25992]
+Pasión por lo verde
+
+[HY_HEAD_DES_ID_25992]
+A quienes completaron tareas especiales en la 1ra temporada del evento: Jardín Zen (Tareas del Jardinero)
+
+[HY_HEAD_ID_25993]
+Pico de oro
+
+[HY_HEAD_DES_ID_25993]
+A quienes completaron tareas especiales en la 1ra temporada del evento: Jardín Zen (Tareas del Jardinero)
+
+[HY_HEAD_ID_25994]
+Clima limpio
+
+[HY_HEAD_DES_ID_25994]
+A quienes completaron tareas especiales en la 1ra temporada del evento: Jardín Zen (Tareas del Jardinero)
+
+[HY_HEAD_ID_25995]
+Alineación perfecta
+
+[HY_HEAD_DES_ID_25995]
+A quienes completaron tareas especiales en la 1ra temporada del evento: Jardín Zen (Tareas del Jardinero)
+
+[HY_HEAD_ID_25996]
+Sabio frondoso
+
+[HY_HEAD_DES_ID_25996]
+A quienes completaron tareas especiales en la 1ra temporada del evento: Jardín Zen (Tareas del Jardinero)
+
+[HY_HEAD_ID_25997]
+Zorro astuto
+
+[HY_HEAD_DES_ID_25997]
+Conseguiste esto en la 1ra temporada del evento: Jardín Zen (Ofertas limitadas)
+
+[ACTIVITY_COLORCUSTOMIZATION_SHORT_DESCRIPTION_10]
+Consigue personalizaciones y aspectos cromáticos al participar.
+
+^DB8117^• Aspecto destacado: ^D22808^Bruja escarlata^oldclr^
+
+[COLORCUSTOMIZATION_DESCRIPTION_10]
+1. Compra paquetes para obtener recompensas, incluidas Aspectos cromáticos.
+
+2. Obtienes una recompensa extra por cada 5 compras.
+
+3. Si ya tienes un Aspecto cromático, este se convierte en Piezas coloridas que pueden canjearse en la Tienda.
+
+4. Las Piezas coloridas expiran al final del evento, ¡úsalas cuanto antes!
+
+^DB8117^• Aspecto destacado: ^D22808^Bruja escarlata (de Corazón de cera)^oldclr^
+
+[MAT_COLOR_CUSTOMIZATION_EXCHANGE_B]
+Caja de Super-atuendos
+
+[MAT_COLOR_CUSTOMIZATION_EXCHANGE_B_USE]
+Te permite seleccionar el Super-atuendo de tu elección (debe tener variante cromática)
+
+[MAT_COLOR_CUSTOMIZATION_EXCHANGE_B_GOT_WAY]
+Lotes cromáticos.
+
+[MAT_COLOR_CUSTOMIZATION_EXCHANGE_A]
+Caja cromática
+
+[MAT_COLOR_CUSTOMIZATION_EXCHANGE_A_USE]
+Te permite seleccionar el Aspecto cromático de tu elección
+
+[MAT_COLOR_CUSTOMIZATION_EXCHANGE_A_GOT_WAY]
+Lotes cromáticos.
+
+[UI_CARNIVAL_TITLE]
+Carnaval de premios
+
+[UI_CARNIVAL_TAB1]
+Regalos
+
+[UI_CARNIVAL_TAB2]
+Calendario
+
+[UI_CARNIVAL_TAB3]
+Ruleta
+
+[UI_CARNIVAL_TAB4]
+Recarga
+
+[UI_CARNIVAL_TAB5]
+Lotes
+
+[UI_CARNIVAL_SIGN_TIPS]
+Premios pasados reclamables hasta ^FFFF00^{NUM} d^oldclr^
+
+[UI_CARNIVAL_ONLINE_TEXT]
+Tiempo en el evento
+
+[UI_CARNIVAL_ONLINE_TASK]
+Acumula {NUM} h conectado
+
+[UI_CARNIVAL_ONLINE_FIANL_TASK]
+Conéctate 12 h durante el evento
+
+[UI_CARNIVAL_ONLINE_MINUTES]
+{NUM} min conectado
+
+[UI_CARNIVAL_ONLINE_HOURS]
+{NUM} h conectado
+
+[UI_CARNIVAL_ONLINE_HOURS_MINUTES]
+{HOURS} h {MINUTES} min conectado
+
+[UI_CARNIVAL_ONLINE_FINAL_REQUIREMENT]
+Meta: conéctate por {TIME}
+
+[UI_CARNIVAL_ONLINE_REWARD_SELECT_TITLE]
+PREMIO POR PERSISTENCIA
+
+[UI_CARNIVAL_GACHA_TIPS]
+¡Premio gordo seguro en {NUM} tiradas!
+
+[UI_CARNIVAL_GACHA]
+GIRAR
+
+[UI_CARNIVAL_GACHA_ENABLE_TIPS]
+Giros res: {NUM}
+
+[UI_CARNIVAL_GRAND_PRIZE_SELECT_TITLE]
+SELECCIONAR PREMIO MAYOR
+
+[UI_CARNIVAL_GRAND_PRIZE_SELECT_REQUIRED]
+¡Toca en la caja del centro y elige tu premio antes de girar!
+
+[UI_CARNIVAL_GRAND_PRIZE_CONFIRM_TITLE]
+CONFIRMAR PREMIO
+
+[UI_CARNIVAL_MAKEUP_CONFIRM]
+RECLAMAR PREMIOS
+
+[UI_CARNIVAL_PAID_MAKEUP_CONFIRM]
+¿Deseas reclamar esta recompensa pasada? ^3827F5^Coste: {NUM} Joyas^oldclr^
+
+[UI_CARNIVAL_GRAND_PRIZE_CONFIRM_DESCRIPTION]
+Una vez elegido, el premio mayor no se puede cambiar. ¿Confirmar?
+
+[UI_CARNIVAL_TASK_ACHIEVED]
+¡Listo!
+
+[UI_CARNIVAL_TASK_UNACHIEVED]
+Pendiente
+
+[UI_CARNIVAL_TASK_PROGRESS]
+{NUM} / {TOTAL}
+
+[UI_CARNIVAL_REWARD_QUANTITY]
+x{NUM}
+
+[UI_CARNIVAL_RECHARGED]
+Recargado:
+
+[UI_CARNIVAL_RECHARGE_REQUIREMENT]
+{NUM} 元
+
+[UI_CARNIVAL_GIFT_SUPER_AVATAR]
+Super-atuendo
+
+[UI_CARNIVAL_GIFT_ADVANCED]
+Lote avanzado
+
+[UI_CARNIVAL_GIFT_SUPER]
+Súper pack
+
+[UI_CARNIVAL_GIFT_COSTUME]
+Lote de atuendos
+
+[UI_CARNIVAL_GIFT_REMAINING]
+Compras res: {NUM}
+
+[UI_CARNIVAL_INFO_TITLE]
+DESCRIPCIÓN DEL EVENTO
+
+[UI_CARNIVAL_INFO_DEC]
+¡Participa en el Carnaval de premios y consigue un sin fin de recompensas!
+
+^DB8117^• Contenido del evento:^oldclr^
+
+^A0522D^1. CALENDARIO:^oldclr^ inicia sesión y reclama tus premios diarios. Las recompensas pasadas pueden reclamarse gratis 2 veces, luego cuesta Joyas
+
+^A0522D^2. REGISTRO:^oldclr^ acumular horas de juego en linea para obtener nuevas plantas
+
+^A0522D^3. RULETA:^oldclr^ gira la ruleta para obtener premios sorpresa. Las misiones te otorgan tiradas gratis
+
+^A0522D^4. RECARGA:^oldclr^ recarga para ganar Joyas y otros premios
+
+^A0522D^5. LOTES:^oldclr^ contienen plantas y atuendos de tu elección
+
+[ZOMBIE_ZOMBIE_SNOW_MAKER]
+Máquina de nieve
+
+[ZOMBIE_ZOMBIE_SNOW_MAKER_DESCRIPTION]
+{KEYWORD}Información de alcance: {STAT}tres filas
+
+{KEYWORD}Especial: {STAT}se desliza a toda velocidad sobre el hielo
+
+{FLAVOR}Cree firmemente que cualquier problema se arregla "echando un poco más de nieve". ¿Esa advertencia en la máquina que dice "No apuntar a seres vivos"? Hace rato que quedó sepultada bajo la escarcha.
+
+[ZOMBIE_ZOMBIE_SNOW_MAKER_DESCRIPTION_HEADER]
+Cubre todo de hielo y dispara carámbanos para hacer trizas a las plantas heladas. 
+
+[ZOMBIE_ZOMBIE_CAMPS]
+Krampus
+
+[ZOMBIE_ZOMBIE_CAMPS_DESCRIPTION]
+{KEYWORD}Debilidad: {STAT}vulnerable al capturar, los ataques de fuego destruyen el saco
+
+{FLAVOR}El saco de Krampus nunca lleva regalos. "Los niños buenos reciben dulces; los malos van directo al saco". ¿Y en qué categoría entran las plantas? Krampus decidió saltarse el trámite.
+
+[ZOMBIE_ZOMBIE_CAMPS_DESCRIPTION_HEADER]
+Atrapa plantas con cadenas, y las mete en su saco. También puede meter al saco a las plantas cercanas.
+
+[HEATHERBOT]
+Brezobot
+
+[HEATHERBOT_DESCRIPTION]
+{KEYWORD}Información de alcance: {STAT}fila (zombi más cercano)
+
+{KEYWORD}Uso: {STAT}los robots deben volver a la base para recargarse
+
+^397F24^Nutrientes: {STAT}libera un robot limpiador reforzado que avanza por la fila
+
+^DD7ECB^Características de la planta: {STAT}planta verde (rosada), destructora
+
+{FLAVOR}Brezobot cuenta con un sistema de navegación de última generación que recalcula su ruta cada vez que choca contra una pared. Tras miles de cálculos, llegó a una conclusión irrefutable: la pared está mal puesta.
+
+[HEATHERBOT_DESCRIPTION_HEADER]
+Brezobot libera robots limpiadores que patrullan la fila, dejándola libre de zombis.
+
+[HEATHERBOT_TOOLTIP]
+Libera robots limpiadores que patrullan la fila
+
+[HEATHERBOT_PRODUCT_SHORT_DESC]
+Libera robots limpiadores que patrullan la fila
+
+[HEATHERBOT_SKILL_LEVEL1]
+Nivel 2
+
+[HEATHERBOT_SKILL_LEVEL1_DES]
+^4DD4DB^Robot trabajador:^oldclr^ el tiempo de recarga de los robots se reduce en un 20%
+
+[HEATHERBOT_SKILL_LEVEL2]
+Nivel 3
+
+[HEATHERBOT_SKILL_LEVEL2_DES]
+^DD7ECB^Batería duradera:^oldclr^ mejora los efectos del Nvl. 2 al doble
+
+[HEATHERBOT_SKILL_LEVEL5]
+Nivel 5
+
+[HEATHERBOT_SKILL_LEVEL5_DES]
+^DB8117^Limpieza extrema:^oldclr^ probabilidad de liberar un robot sierra que ataca más rápido, y frena zombis medianos
+
+[HEATHERBOT_PLANTFOOD_DESCRIPTION]
+Libera un robot limpiador reforzado que avanza por la fila
+
+[HEATHERBOT_AVATAR_PLANTFOOD_DESCRIPTION]
+Amplía el área de impacto de su Nutrientes, el daño a zombis resistentes aumenta un 20%
+
+[HEATHERBOT_AVATAR_NAME]
+Atuendo X
+
+[STORE_PRODUCT_AVATAR_HEATHERBOT]
+Nutrientes: amplía el área de impacto | Daño a zombis resistentes +20%
+
+[STORE_PRODUCT_AVATAR_HEATHERBOT_TITLE]
+Atuendo X
+
+[HEATHERBOT_NEW_SKILL_LEVEL1_DES]
+Libera robots limpiadores que patrullan la fila y atacan al zombi más cercano.
+
+[HEATHERBOT_NEW_SKILL_LEVEL2_DES]
+El tiempo de recarga de los robots se reduce en un ^D22808^20 % (ahora es de 16 s)^oldclr^
+
+[HEATHERBOT_NEW_SKILL_LEVEL3_DES]
+El tiempo de recarga de los robots se reduce en un ^D22808^40 % (ahora es de 14 s)^oldclr^
+
+[HEATHERBOT_NEW_SKILL_LEVEL4_DES]
+Despertar: ^D22808^X % de probabilidad^oldclr^ de activar Nutrientes al plantarse.
+^DB8117^Nutrientes: libera un robot limpiador reforzado que avanza por la fila.
+^D22808^Ciclo del robot: se detiene cada 4 casillas, luego retrocede 2 para tomar impulso^oldclr^
+
+[HEATHERBOT_NEW_SKILL_LEVEL5_DES]
+^D22808^30 %^oldclr^ de liberar un robot sierra que ataca más rápido, y frena zombis medianos.
+^E2725B^Golpe crítico: corta el brazo de los zombis ^D22808^(10% probable)^oldclr^
+
+[ZEN_GARDEN_ORDER_1001_TITLE]
+Compras de jardinería
+
+[ZEN_GARDEN_ORDER_1002_TITLE]
+Compras de jardinería II
+
+[ZEN_GARDEN_ORDER_1003_TITLE]
+Antojo dulce
+
+[ZEN_GARDEN_ORDER_1004_TITLE]
+Riego frecuente
+
+[ZEN_GARDEN_ORDER_1005_TITLE]
+Hora de fumigar
+
+[ZEN_GARDEN_ORDER_1006_TITLE]
+Melodía floral
+
+[ZEN_GARDEN_ORDER_1007_TITLE]
+Crecimiento sano
+
+[ZEN_GARDEN_ORDER_1008_TITLE]
+Plantas consentidas
+
+[ZEN_GARDEN_ORDER_1009_TITLE]
+Primer brote
+
+[ZEN_GARDEN_ORDER_1010_TITLE]
+Frutos del esfuerzo
+
+[ZEN_GARDEN_ORDER_1011_TITLE]
+Sonrisas verdes
+
+[ZEN_GARDEN_ORDER_1012_TITLE]
+Un estirón más
+
+[ZEN_GARDEN_ORDER_1013_TITLE]
+Mano amiga
+
+[ZEN_GARDEN_ORDER_1014_TITLE]
+Un favorcito
+
+[ZEN_GARDEN_ORDER_1020_TITLE]
+Primer encargo
+
+[ZEN_GARDEN_ORDER_2001_TITLE]
+Primeros pasos
+
+[ZEN_GARDEN_ORDER_2002_TITLE]
+Generación verde
+
+[ZEN_GARDEN_ORDER_2003_TITLE]
+Margaritas variadas
+
+[ZEN_GARDEN_ORDER_2004_TITLE]
+Cosecha completa
+
+[ZEN_GARDEN_ORDER_2005_TITLE]
+Consejo sabio
+
+[ZEN_GARDEN_ORDER_2006_TITLE]
+Riego sincronizado
+
+[ZEN_GARDEN_ORDER_2007_TITLE]
+Cuidado ejemplar
+
+[ZEN_GARDEN_ORDER_2008_TITLE]
+Jardín impecable
+
+[ZEN_GARDEN_ORDER_2009_TITLE]
+Cien flores
+
+[ZEN_GARDEN_ORDER_2010_TITLE]
+Despertar fúngico
+
+[ZEN_GARDEN_ORDER_2011_TITLE]
+Jardín alegre
+
+[ZEN_GARDEN_ORDER_2012_TITLE]
+Colección jurásica
+
+[ZEN_GARDEN_ORDER_2013_TITLE]
+Colección glaciar
+
+[ZEN_GARDEN_ORDER_2014_TITLE]
+Dedos rápidos
+
+[ZEN_GARDEN_ORDER_2015_TITLE]
+Primera mascota
+
+[ZEN_GARDEN_ORDER_2016_TITLE]
+Coleccionista de mascotas
+
+[ZEN_GARDEN_ORDER_2019_TITLE]
+Amistad regada
+
+[ZEN_GARDEN_ORDER_2020_TITLE]
+Amistad regada II
+
+[ZEN_GARDEN_ORDER_2021_TITLE]
+Abono solidario
+
+[ZEN_GARDEN_ORDER_2022_TITLE]
+Abono solidario II
+
+[ZEN_GARDEN_ORDER_2023_TITLE]
+Comprador Zen
+
+[ZEN_GARDEN_ORDER_2024_TITLE]
+Comprador Zen II
+
+[ZEN_GARDEN_ORDER_2025_TITLE]
+Comprador Zen III
+
+[ZEN_GARDEN_ORDER_1001_DESCRIPTION]
+Compra {COUNT} macetas hoy
+
+[ZEN_GARDEN_ORDER_1002_DESCRIPTION]
+Compra {COUNT} artículos hoy
+
+[ZEN_GARDEN_ORDER_1003_DESCRIPTION]
+Compra {COUNT} chocolates hoy
+
+[ZEN_GARDEN_ORDER_1004_DESCRIPTION]
+Riega {COUNT} plantas hoy
+
+[ZEN_GARDEN_ORDER_1005_DESCRIPTION]
+Usa pesticidas en {COUNT} plantas hoy
+
+[ZEN_GARDEN_ORDER_1006_DESCRIPTION]
+Pon el gramófono a {COUNT} plantas hoy
+
+[ZEN_GARDEN_ORDER_1007_DESCRIPTION]
+Fertiliza {COUNT} plantas hoy
+
+[ZEN_GARDEN_ORDER_1008_DESCRIPTION]
+Atiende {COUNT} peticiones de tus plantas hoy
+
+[ZEN_GARDEN_ORDER_1009_DESCRIPTION]
+Haz crecer {COUNT} brotes hoy
+
+[ZEN_GARDEN_ORDER_1010_DESCRIPTION]
+Recoge {COUNT} monedas soltadas al crecer tus plantas hoy
+
+[ZEN_GARDEN_ORDER_1011_DESCRIPTION]
+Pon contentas a {COUNT} plantas hoy
+
+[ZEN_GARDEN_ORDER_1012_DESCRIPTION]
+Abona el Árbol de la Sabiduría {COUNT} veces hoy
+
+[ZEN_GARDEN_ORDER_1013_DESCRIPTION]
+Riega las plantas de tus amigos {COUNT} veces hoy
+
+[ZEN_GARDEN_ORDER_1014_DESCRIPTION]
+Abona el Árbol de la Sabiduría de tus amigos {COUNT} veces hoy
+
+[ZEN_GARDEN_ORDER_1020_DESCRIPTION]
+Riega {COUNT} plantas {COUNT} hoy
+
+[ZEN_GARDEN_ORDER_2001_DESCRIPTION]
+Completa el objetivo de iniciación del jardín
+
+[ZEN_GARDEN_ORDER_2002_DESCRIPTION]
+Ten en el mismo jardín: un brote, una planta pequeña, una mediana y adulta (del mismo tipo)
+
+[ZEN_GARDEN_ORDER_2003_DESCRIPTION]
+Reúne las 12 variedades de color de Margarita en etapa adulta.
+
+[ZEN_GARDEN_ORDER_2004_DESCRIPTION]
+Llena el Vivero por completo con plantas adultas
+
+[ZEN_GARDEN_ORDER_2005_DESCRIPTION]
+Consigue un consejo especial del Árbol de la Sabiduría y pon contenta a la planta que mencione
+
+[ZEN_GARDEN_ORDER_2006_DESCRIPTION]
+Riega el mismo tipo de planta que tu amigo en el mismo día
+
+[ZEN_GARDEN_ORDER_2007_DESCRIPTION]
+Atiende estas peticiones: regar, fertilizar, plaguicida y gramófono (en orden)
+
+[ZEN_GARDEN_ORDER_2008_DESCRIPTION]
+Llena cualquier planta del Vivero con plantas que no sean brotes y todas mirando hacia el mismo lado
+
+[ZEN_GARDEN_ORDER_2009_DESCRIPTION]
+Ten en el Vivero al menos 2 plantas terrestres, 2 acuáticas y 2 setas (todas adultas)
+
+[ZEN_GARDEN_ORDER_2010_DESCRIPTION]
+Coloca al menos 6 especies distintas de setas en el Vivero y hazlas felices
+
+[ZEN_GARDEN_ORDER_2011_DESCRIPTION]
+Ten al menos una planta contenta en el Vivero, el Jardín de Setas, el Acuario y un jardín temático.
+
+[ZEN_GARDEN_ORDER_2012_DESCRIPTION]
+Cría hasta la etapa adulta las 10 plantas de Pantano del Jurásico
+
+[ZEN_GARDEN_ORDER_2013_DESCRIPTION]
+Cría hasta la etapa adulta las 11 plantas de Cuevas Congeladas
+
+[ZEN_GARDEN_ORDER_2014_DESCRIPTION]
+Recoge 20 monedas generadas por plantas en menos de 10 s
+
+[ZEN_GARDEN_ORDER_2015_DESCRIPTION]
+Consigue 1 mascota
+
+[ZEN_GARDEN_ORDER_2016_DESCRIPTION]
+Consigue 5 mascotas
+
+[ZEN_GARDEN_ORDER_2019_DESCRIPTION]
+Riega los jardines de tus amigos 20 veces
+
+[ZEN_GARDEN_ORDER_2020_DESCRIPTION]
+Riega los jardines de tus amigos 100 veces
+
+[ZEN_GARDEN_ORDER_2021_DESCRIPTION]
+Abona el Árbol de la Sabiduría de tus amigos 10 veces
+
+[ZEN_GARDEN_ORDER_2022_DESCRIPTION]
+Abona el Árbol de la Sabiduría de tus amigos 30 veces
+
+[ZEN_GARDEN_ORDER_2023_DESCRIPTION]
+Gasta 200 Monedas Zen
+
+[ZEN_GARDEN_ORDER_2024_DESCRIPTION]
+Gasta 500 Monedas Zen
+
+[ZEN_GARDEN_ORDER_2025_DESCRIPTION]
+Gasta 2000 Monedas Zen
+
+[ZEN_GARDEN_ORDER_UNKNOWN_TITLE]
+Tarea #{ID}
+
+[ZEN_GARDEN_ORDER_UNKNOWN_DESCRIPTION]
+Completa la tarea. Meta: {COUNT}
+
+[ZEN_GARDEN_ORDER_DEFAULT_DESCRIPTION]
+Completa esta tarea y serás un gran jardinero
+
+[ZEN_GARDEN_STATE_LOAD_FAILED]
+No se pudieron cargar los datos del jardín. ¡Inténtalo más tarde!
+
+[ZEN_GARDEN_FRIENDS_VISIT]
+Visitas
+
+[ZEN_GARDEN_FRIENDS_LIST]
+Lista de amigos
+
+[ZEN_GARDEN_FRIENDS_WATER_PLANT_TIMES]
+Regar: {COUNT} / d
+
+[ZEN_GARDEN_FRIENDS_APPLY_FERTILIZER_TIMES]
+Ferilizar: {COUNT} / d
+
+[ZEN_GARDEN_FRIENDS_INTIMACY_VALUE]
+Amistad: {COUNT}
+
+[ZEN_GARDEN_FRIENDS_VISIT_BUTTON]
+Visitar
+
+[ZEN_GARDEN_FRIENDS_VISIT_RECORD]
+Historial de visitas
+
+[ZEN_GARDEN_FRIENDS_VISIT_RECORD_INFO]
+{NAME} regó tus plantas el {DAY}/{MONTH}
+
+[ZEN_GARDEN_FRIENDS_VISIT_RECORD_INFO_TODAY]
+{NAME} regó tus plantas hoy
+
+[ZEN_GARDEN_FRIENDS_VISIT_RECORD_WATER_NO_DATE]
+{NAME} regó tus plantas
+
+[ZEN_GARDEN_FRIENDS_VISIT_RECORD_FEED]
+{NAME} abonó tu Árbol de la Sabiduría el {DAY}/{MONTH}
+
+[ZEN_GARDEN_FRIENDS_VISIT_RECORD_FEED_TODAY]
+{NAME} abonó tu Árbol de la Sabiduría hoy
+
+[ZEN_GARDEN_FRIENDS_VISIT_RECORD_FEED_NO_DATE]
+{NAME} abonó tu Árbol de la Sabiduría
+
+[ZEN_GARDEN_FRIENDS_VISIT_RECORD_OTHER]
+{NAME} visitó tu jardín el {DAY}/{MONTH}
+
+[ZEN_GARDEN_FRIENDS_VISIT_RECORD_OTHER_TODAY]
+{NAME} visitó tu jardín hoy
+
+[ZEN_GARDEN_FRIENDS_VISIT_RECORD_OTHER_NO_DATE]
+{NAME} visitó tu jardín
+
+[ZEN_GARDEN_DEFAULT_PRODUCT_DESCRIPTION]
+Sin descripción disponible por ahora.
+
+[ZEN_GARDEN_TOOL_CHOCOLATE]
+Chocolate
+
+[ZEN_GARDEN_TOOL_PESTICIDE]
+Pesticida
+
+[ZEN_GARDEN_TOOL_MOVE]
+Mover
+
+[ZEN_GARDEN_COMPANION_FOOD]
+Comida para mascotas
+
+[ZEN_GARDEN_COMPANION_FOOD_NAME]
+Comida de {COMPANION}
+
+[ZEN_GARDEN_ENTRY_COMPANION]
+Mascotas
+
+[ZEN_GARDEN_ENTRY_SHOP]
+Tienda
+
+[MAT_ZENGARDEN_CURRENCY]
+Moneda Zen
+
+[MAT_ZENGARDEN_POT_RANDOM]
+Maceta sorpresa
+
+[MAT_ZENGARDEN_POT_RANDOM_DESCRIPTION]
+Plántala para germinar una planta aleatoria.
+
+[MAT_ZENGARDEN_POT_MARIGOLD]
+Maceta de margaritas
+
+[MAT_ZENGARDEN_POT_MARIGOLD_DESCRIPTION]
+Plántala para germinar una margarita de color aleatorio.
+
+[MAT_ZENGARDEN_POT_MUSHROOM]
+Maceta de hongos
+
+[MAT_ZENGARDEN_POT_MUSHROOM_DESCRIPTION]
+Plántala para germinar una seta aleatoria.
+
+[MAT_ZENGARDEN_POT_AQUATIC]
+Maceta acuática
+
+[MAT_ZENGARDEN_POT_AQUATIC_DESCRIPTION]
+Plántala para germinar una planta acuática aleatoria.
+
+[MAT_ZENGARDEN_POT_JURASSIC]
+Maceta jurásica
+
+[MAT_ZENGARDEN_POT_JURASSIC_DESCRIPTION]
+Plántala para germinar una planta aleatoria del Pantano del Jurásico.
+
+[MAT_ZENGARDEN_POT_ICE]
+Maceta glaciar
+
+[MAT_ZENGARDEN_POT_ICE_DESCRIPTION]
+Plántala para germinar una planta aleatoria de Cuevas congeladas.
+
+[MAT_ZENGARDEN_AREA_MUSHROOM]
+Jardín de Setas
+
+[MAT_ZENGARDEN_AREA_MUSHROOM_DESCRIPTION]
+El hogar ideal para que tus setas crezcan sanas y felices.
+
+[MAT_ZENGARDEN_AREA_AQUARIUM]
+Acuario
+
+[MAT_ZENGARDEN_AREA_AQUARIUM_DESCRIPTION]
+El entorno perfecto para que tus plantas acuáticas florezcan.
+
+[MAT_ZENGARDEN_AREA_JURASSIC]
+Jardín Jurásico
+
+[MAT_ZENGARDEN_AREA_JURASSIC_DESCRIPTION]
+Permite que las plantas prehistóricas crezcan a sus anchas.
+
+[MAT_ZENGARDEN_AREA_ICE]
+Jardín Glaciar
+
+[MAT_ZENGARDEN_AREA_ICE_DESCRIPTION]
+El clima helado ideal para que tus plantas glaciares prosperen.
+
+[MAT_ZENGARDEN_AREA_TREE]
+Árbol de la Sabiduría
+
+[MAT_ZENGARDEN_AREA_TREE_DESCRIPTION]
+Cuida y haz crecer tu propio Árbol de la Sabiduría.
+
+[MAT_ZENGARDEN_TOOL_WATER]
+Regadera
+
+[MAT_ZENGARDEN_TOOL_WATER_DESCRIPTION]
+Sirve para calmar la sed de tus plantas.
+
+[MAT_ZENGARDEN_TOOL_GOLDEN_WATER]
+Regadera dorada
+
+[MAT_ZENGARDEN_TOOL_GOLDEN_WATER_DESCRIPTION]
+Riega varias plantas de golpe para ahorrar tiempo.
+
+[MAT_ZENGARDEN_TOOL_FERTILIZER]
+Fertilizante
+
+[MAT_ZENGARDEN_TOOL_FERTILIZER_DESCRIPTION]
+Ayuda a tus plantas a pegar el estirón cuando piden crecer.
+
+[MAT_ZENGARDEN_TOOL_PESTICIDE]
+Insecticida
+
+[MAT_ZENGARDEN_TOOL_PESTICIDE_DESCRIPTION]
+Espanta los bichos molestos de tus plantas al instante.
+
+[MAT_ZENGARDEN_TOOL_MUSIC]
+Gramófono
+
+[MAT_ZENGARDEN_TOOL_MUSIC_DESCRIPTION]
+Alegra a tus plantas con un poco de música cuando lo pidan.
+
+[MAT_ZENGARDEN_TOOL_CHOCOLATE]
+Chocolate
+
+[MAT_ZENGARDEN_TOOL_CHOCOLATE_DESCRIPTION]
+Pone a tus compañeros a toda máquina y hace que las plantas contentas suelten oro más rápido.
+
+[MAT_ZENGARDEN_TOOL_CART]
+Carretilla
+
+[MAT_ZENGARDEN_TOOL_CART_DESCRIPTION]
+Úsala para mudar tus plantas de una zona a otra.
+
+[MAT_ZENGARDEN_TOOL_TREE_FERTILIZER]
+Abono para Árbol
+
+[MAT_ZENGARDEN_TOOL_TREE_FERTILIZER_DESCRIPTION]
+Alimenta al Árbol de la Sabiduría para que siga creciendo.
+
+[ZENGARDEN_SNAIL]
+Stinky
+
+[ZENGARDEN_SNAIL_DESCRIPTION]
+Se pasea por el Vivero recogiendo monedas y activando su talento.
+
+[ZENGARDEN_BEE]
+Bernie
+
+[ZENGARDEN_BEE_DESCRIPTION]
+Zumbea por el Vivero recogiendo monedas y activando su talento.
+
+[ZENGARDEN_HEDGEHOG]
+Prickles
+
+[ZENGARDEN_HEDGEHOG_DESCRIPTION]
+Recorre el Jardín de Setas recogiendo monedas y activando su talento.
+
+[ZENGARDEN_SEAHORSE]
+Bubbles
+
+[ZENGARDEN_SEAHORSE_DESCRIPTION]
+Nada por el Acuario recogiendo monedas y activando su talento.
+
+[ZENGARDEN_DINOSAUR]
+Chompy
+
+[ZENGARDEN_DINOSAUR_DESCRIPTION]
+Patrulla el Jardín Jurásico recogiendo monedas y activando su talento.
+
+[ZENGARDEN_MAMMOTH]
+Fuzzy
+
+[ZENGARDEN_MAMMOTH_DESCRIPTION]
+Camina por el Jardín Glaciar recogiendo monedas y activando su talento.
+
+[ZENGARDEN_FOX]
+Rusty
+
+[ZENGARDEN_FOX_AVATAR_01]
+Atuendo clásico
+
+[ZENGARDEN_FOX_DESCRIPTION]
+Recorre el Vivero recogiendo monedas y activando su talento.
+
+[ZENGARDEN_SHOP_UNKNOWN_PRODUCT]
+Artículo {ID}
+
+[ZENGARDEN_SHOP_PRODUCT_BUY_CONFIRM]
+¿Comprar {PRODUCT} x{COUNT} por {PRICE} {CURRENCY}?
+
+[ZENGARDEN_SHOP_DAILY_LIMIT]
+Límite: {COUNT} / d
+
+[ZENGARDEN_SHOP_PERMANENT_LIMIT]
+Límite: {COUNT}
+
+[ZENGARDEN_SHOP_REMAINING]
+Compras res: {COUNT}
+
+[ZENGARDEN_SHOP_REQUIRE_AREAS]
+Req. desbloquear: {AREAS}
+
+[ZENGARDEN_SHOP_AREA_OR]
+o
+
+[ZENGARDEN_SHOP_NOT_UNLOCKED]
+Este artículo aún no está disponible o ya cerró; revisa los requisitos actualizados.
+
+[ZENGARDEN_SHOP_REFRESH_FAILED]
+Error al actualizar la tienda. Ciérrala y vuelve a abrirla.
+
+[ZENGARDEN_SHOP_PURCHASE_CHECKED]
+Estado de tienda actualizado; revisa artículos y existencias. La compra no se reenviará sola; espera confirmación si hay premios pendientes.
+
+[ZENGARDEN_SHOP_PRODUCT_CHANGED]
+El estado o precio del artículo cambió. Vuelve a seleccionarlo.
+
+[ZENGARDEN_SHOP_CURRENCY_NOT_ENOUGH]
+No tienes suficientes monedas para esta compra.
+
+[ZENGARDEN_SHOP_GARDEN_FULL]
+El jardín está lleno; haz espacio primero.
+
+[ZENGARDEN_SHOP_LIMIT_REACHED]
+Ya compraste este artículo o alcanzaste el límite. Revisa la tienda actualizada.
+
+[ZENGARDEN_SHOP_PURCHASE_FAILED]
+No se completó la compra. Revisa el estado actualizado del artículo.
+
+[ZENGARDEN_SHOP_POTS_STORED]
+¡El Vivero está lleno! La maceta comprada se guardó en tu mochila.
+
+[MAT_ZENGARDEN_POT_RANDOM_USE]
+Maceta Sorpresa guardada en la mochila por falta de espacio en el Vivero. Solo consulta; no se usa manualmente.
+
+[MAT_ZENGARDEN_POT_RANDOM_GOT_WAY]
+Se obtiene al comprar Macetas Sorpresa con el Vivero lleno.
+
+[MAT_ZENGARDEN_POT_MARIGOLD_USE]
+Maceta de Margarita guardada en la mochila por falta de espacio en el Vivero. Solo consulta; no se usa manualmente.
+
+[MAT_ZENGARDEN_POT_MARIGOLD_GOT_WAY]
+Se obtiene al comprar Macetas de Margarita con el Vivero lleno.
+
+[MAT_ZENGARDEN_POT_MUSHROOM_USE]
+Maceta de Seta guardada en la mochila por falta de espacio en el Vivero. Solo consulta; no se usa manualmente.
+
+[MAT_ZENGARDEN_POT_MUSHROOM_GOT_WAY]
+Se obtiene al comprar Macetas de Seta con el Vivero lleno.
+
+[MAT_ZENGARDEN_POT_AQUATIC_USE]
+Maceta Acuática guardada en la mochila por falta de espacio en el Vivero. Solo consulta; no se usa manualmente.
+
+[MAT_ZENGARDEN_POT_AQUATIC_GOT_WAY]
+Se obtiene al comprar Macetas Acuáticas con el Vivero lleno.
+
+[MAT_ZENGARDEN_POT_JURASSIC_USE]
+Maceta Jurásica guardada en la mochila por falta de espacio en el Vivero. Solo consulta; no se usa manualmente.
+
+[MAT_ZENGARDEN_POT_JURASSIC_GOT_WAY]
+Se obtiene al comprar Macetas Jurásicas con el Vivero lleno.
+
+[MAT_ZENGARDEN_POT_ICE_USE]
+Maceta Glaciar guardada en la mochila por falta de espacio en el Vivero. Solo consulta; no se usa manualmente.
+
+[MAT_ZENGARDEN_POT_ICE_GOT_WAY]
+Se obtiene al comprar Macetas Glaciares con el Vivero lleno.
+
+[ZEN_GARDEN_AREA_WISDOMTREE]
+Árbol de la Sabiduría
+
+[ZEN_GARDEN_TREE_FERTILIZER]
+Abonar
+
+[ZEN_GARDEN_TREE_FEED_REMAINING]
+Abono res: {COUNT}
+
+[ZEN_GARDEN_TREE_HEIGHT]
+{HEIGHT} m
+
+[ZEN_GARDEN_TREE_QUOTE_1]
+¡Gracias por cuidarme! Sigue dándome abono y te podré dar información muy útil.
+
+[ZEN_GARDEN_TREE_QUOTE_2]
+Planta carnívora y Nuez forman un gran equipo juntas. Normal: compartían piso en la universidad.
+
+[ZEN_GARDEN_TREE_QUOTE_3]
+Si de verdad escuchas todo lo que digo, presta atención: te interesa tener dos columnas de Girasoles. En serio.
+
+[ZEN_GARDEN_TREE_QUOTE_4]
+Zombis buzos... Los odio. Lo mejor para pararlos: Nueces sobre Nenúfares.
+
+[ZEN_GARDEN_TREE_QUOTE_5]
+Pon Girasoles a la derecha del patio para retener a los zombis un poco.
+
+[ZEN_GARDEN_TREE_QUOTE_6]
+¿Cuántas Petacerezas son necesarias para acabar con un Zombistein? Te daré una pista: más de una, pero menos de tres.
+
+[ZEN_GARDEN_TREE_QUOTE_7]
+Si buscas Setas para tu Jardín Zen, tendrás más suerte en niveles de noche.
+
+[ZEN_GARDEN_TREE_QUOTE_8]
+Yo no me preocuparía por dañar el terreno con Petasetas: el jardín se recupera él solito.
+
+[ZEN_GARDEN_TREE_QUOTE_9]
+Algunas plantas atacan de lejos, y otras de cerca. No dejes a Bonk Choy en las gradas.
+
+[ZEN_GARDEN_TREE_QUOTE_10]
+Cuenta la leyenda que los zombis congelados comen más despacio. Y yo ratifico que es un hecho científico.
+
+[ZEN_GARDEN_TREE_QUOTE_11]
+¿Has oído hablar del esquivadizo Zombi Yeti? Dice que le gustan los Retos diarios
+
+[ZEN_GARDEN_TREE_QUOTE_12]
+¿Qué hay más barato que gratis? ¡Nada! ¡Por eso las Setas deseporadas son esenciales de noche!
+
+[ZEN_GARDEN_TREE_QUOTE_13]
+¿Esperas encontrar plantas acuáticas para tu Jardín Zen? Me juego mis floemas a que tendrás más suerte buscando en zonas con agua.
+
+[ZEN_GARDEN_TREE_QUOTE_14]
+Lleva al menos dos plantas instantáneas. Los zombis no se quedarán de brazos cruzados esperándote.
+
+[ZEN_GARDEN_TREE_QUOTE_15]
+A Stinky el caracol le chifla el chocolate. Igual le pierde demasiado, ¿sabes? Lo que pasa es que se pone como una moto... Luego no para.
+
+[ZEN_GARDEN_TREE_QUOTE_16]
+Acuérdate de proteger a tus Girasoles. Te dan soles, pero nunca firmaron ser el aperitivo de nadie.
+
+[ZEN_GARDEN_TREE_QUOTE_17]
+Ojo con las grietas de la Nuez. Ella jura que aguanta un poco más, pero todas dicen lo mismo.
+
+[ZEN_GARDEN_TREE_QUOTE_18]
+¿Comepiedras, eh? Elígelos únicamente cuando veas que hay lápidas en la parte derecha con los zombis. Es lo que yo hago.
+
+[ZEN_GARDEN_TREE_QUOTE_19]
+He oído por ahí que el Zombi Caracubo aguanta 5 veces más daños que el Zombi común.
+
+[ZEN_GARDEN_TREE_QUOTE_20]
+Lechuga iceberg te compra tiempo valioso. No arregla todos tus problemas, pero sí los pone a enfriar un rato.
+
+[ZEN_GARDEN_TREE_QUOTE_21]
+¿Si disparas con varios Hielaguisantes, se frenarán más los zombis? La respuesta a este dilema es... 'no'
+
+[ZEN_GARDEN_TREE_QUOTE_22]
+Ya sabes que los zombis salen de las lápidas, ¿no? Entonces, ¿por qué no las quitas usando Comepiedras? ¿Por orgullo?
+
+[ZEN_GARDEN_TREE_QUOTE_23]
+Si quieres saber lo largo que es un nivel, cuenta las banderas de la barra inferior. Es un indicador infalible.
+
+[ZEN_GARDEN_TREE_QUOTE_24]
+Birasol convirtió la producción de soles en un negocio familiar. Mejor no preguntes cómo se reparten el sueldo.
+
+[ZEN_GARDEN_TREE_QUOTE_25]
+¿Si le das una Hipnoseta a un Zombi Bailón, sus Zombis extra también lucharán por ti? Piensa... La respuesta correcta es 'sí'
+
+[ZEN_GARDEN_TREE_QUOTE_26]
+¡Gana dinero rápido jugando la Dimensión del Recuerdo y otros eventos! Y luego me pasas tus datos bancarios...
+
+[ZEN_GARDEN_TREE_QUOTE_27]
+Si crees que la Plantorcha descongela los disparos del Hielaguisantes; amigo, deja que te diga que eres un cerebrito.
+
+[ZEN_GARDEN_TREE_QUOTE_28]
+¡Esos pesados Vegezombis! ¿Qué se habrán creído? ¿Disparando a tus plantas? Ya les vendría bien una Nuez que les parara los pies.
+
+[ZEN_GARDEN_TREE_QUOTE_29]
+Los minijuegos Carrera de bobsleigh y Saltimbanquis son muy, muy, muy, pero que muy difíciles. ¿Quieres quitar un 'muy'? Pues usa Apisonaflores.
+
+[ZEN_GARDEN_TREE_QUOTE_30]
+Justo cuando pensabas que los Jalapeños no tenían más usos, va el Árbol de la sabiduría y te sopla que también deshacen los rastros de hielo!
+
+[ZEN_GARDEN_TREE_QUOTE_31]
+Cuando hayas adquirido la Imitadora, selecciona una semilla y luego a ella para tener dos plantas del mismo tipo.
+
+[ZEN_GARDEN_TREE_QUOTE_32]
+La cantidad de monedas que recibes en La bolera es directamente proporcional al número de rebotes que consigas por Nuez.
+
+[ZEN_GARDEN_TREE_QUOTE_33]
+Vigila bien las lianas de Mares Piratas. Algunos zombis pasan de caminar por las tablas y deciden volar por encima de tu defensa.
+
+[ZEN_GARDEN_TREE_QUOTE_34]
+Cuando yo aún era un bellota, mi padre me dijo: 'Hijo mío, los puzzles Rompejarrones son más fáciles si empiezas a romper por la derecha'
+
+[ZEN_GARDEN_TREE_QUOTE_35]
+Los Zombis bailones en Yo, Zombi pueden parecer caros, pero si los sitúas bien, te saldrán rentables.
+
+[ZEN_GARDEN_TREE_QUOTE_36]
+He tenido un sueño muy raro: los Rabos de gato reventaban globos y los zombis caían al suelo. No sé qué significará.
+
+[ZEN_GARDEN_TREE_QUOTE_37]
+Poner plantas acuáticas en tu Jardín Zen es misión imposible sin un Acuario Zen. Avisado quedas.
+
+[ZEN_GARDEN_TREE_QUOTE_38]
+Los zombis Pogo van contra su propia naturaleza de ir por encima de la superficie, así que usa Magnetosetas para desarmarlos.
+
+[ZEN_GARDEN_TREE_QUOTE_39]
+Cada día hay nuevos retos y nuevas oportunidades. Ah, ¡y nuevas Margaritas en la Tienda de Dave!
+
+[ZEN_GARDEN_TREE_QUOTE_40]
+¡El Jardín de Setas! ¿Para qué sirve eso? ¡Para nada! Bueno, excepto para criar seta, claro.
+
+[ZEN_GARDEN_TREE_QUOTE_41]
+¿Fatiga? ¿Depresión? ¿Superan a tus Nueces cáscara-rabias con escaleras? Una buena Magneto-seta y listos.
+
+[ZEN_GARDEN_TREE_QUOTE_42]
+La talla de la Nuez cáscara-rabias es conocida por su efectividad contra Zombis saltarines y Zombis con delfín.
+
+[ZEN_GARDEN_TREE_QUOTE_43]
+La explosión de una Petacereza o un Jalapeño es más que suficiente para derribar una escalera en una Nuez.
+
+[ZEN_GARDEN_TREE_QUOTE_44]
+Es una tentación darle todo el chocolate a Stinky el caracol. Se pone tan contento... Pero recuerda: ¡a las plantas Zen también les gusta!
+
+[ZEN_GARDEN_TREE_QUOTE_45]
+La Plantorcha quema más que la rabia, pero Zombictores, puertas, escaleras y Zombipultas resisten el calor.
+
+[ZEN_GARDEN_TREE_QUOTE_46]
+En Pantano del Jurásico, no le quites el ojo a los zombis... ni a sus vecinos gigantes, que pueden cambiarles el itinerario de un pisotón.
+
+[ZEN_GARDEN_TREE_QUOTE_47]
+Los Zombiditos de Yo, Zombi parecen poca cosa. Pero son rápidos y hábiles en alcanzar el último cerebro cuando hayas terminado con todos.
+
+[ZEN_GARDEN_TREE_QUOTE_48]
+Ese brote recién llegado aún es chiquito; mira qué te pide. Todavía no habla de corrido, pero por suerte entiende el idioma de la regadera y el abono.
+
+[ZEN_GARDEN_TREE_QUOTE_49]
+¡Gracias por cuidarme! No sé nada nuevo, ¡pero puede que aprenda más cosas si me haces crecer lo suficiente!
+
+[ZEN_GARDEN_TREE_QUOTE_50]
+Brote, pequeña, mediana y adulta. Parecen solo cuatro etapas, pero cada planta te jurará que sudó la gota gorda en todas.
+
+[ZEN_GARDEN_TREE_QUOTE_51]
+Cuando una planta crece, te regala monedas. Como no tienen bolsillos, las dejan caer ahí mismo.
+
+[ZEN_GARDEN_TREE_QUOTE_52]
+No temas perderte tus premios si te ausentas un rato. Las plantas tienen mejor memoria que Dave buscando sus llaves.
+
+[ZEN_GARDEN_TREE_QUOTE_53]
+Si una planta pide pesticida, ponerle música no sirve de nada. A los bichos quizá les guste el ritmo, pero seguirán ahí.
+
+[ZEN_GARDEN_TREE_QUOTE_54]
+Fíjate en cómo reaccionan tus plantas. Aunque no hablen, se les nota a la legua cuando están felices.
+
+[ZEN_GARDEN_TREE_QUOTE_55]
+Si quieres juntar Monedas Zen, échale un ojo a las misiones diarias.
+
+[ZEN_GARDEN_TREE_QUOTE_56]
+Las macetas sorpresa de la tienda siempre traen emoción... aunque a veces la sorpresa sea una cara muy conocida.
+
+[ZEN_GARDEN_TREE_QUOTE_57]
+Cuando desbloquees una zona nueva, pásate por la tienda. Seguro que hay macetas nuevas deseando conocerte.
+
+[ZEN_GARDEN_TREE_QUOTE_58]
+A veces caen macetas tras combatir, pero es un extra. Si quieres amueblar bien tu jardín, mejor date una vuelta por la tienda.
+
+[ZEN_GARDEN_TREE_QUOTE_59]
+Si no te cae ninguna maceta tras una batalla, no es culpa tuya. No todos los zombis pasan por la floristería antes de atacar.
+
+[ZEN_GARDEN_TREE_QUOTE_60]
+Tener oro de sobra no significa tener sitio libre. Contar macetas antes de ir de compras es una sabiduría muy discreta.
+
+[ZEN_GARDEN_TREE_QUOTE_61]
+Revisa bien el nombre antes de vender una maceta. A veces crees que vendes una repetida y resulta que era pieza única.
+
+[ZEN_GARDEN_TREE_QUOTE_62]
+También puedes quedarte las plantas repetidas para hacer pareja; total, siempre viene bien tener otro vecino.
+
+[ZEN_GARDEN_TREE_QUOTE_63]
+Las plantas adultas no se mudan al terminar de crecer. Solo maduraron, no entregaron las llaves del piso.
+
+[ZEN_GARDEN_TREE_QUOTE_64]
+No hace falta llenar todos los huecos a la carrera. A veces ese sitio vacío está reservado para tu próximo gran fichaje.
+
+[ZEN_GARDEN_TREE_QUOTE_65]
+Prueba a ordenarlas por colores. No ganan ni un punto de ataque, pero tus ojos te lo van a agradecer.
+
+[ZEN_GARDEN_TREE_QUOTE_66]
+Ordenarlas por estatura tampoco está mal, pero no escondas a las bajitas atrás o no saldrán en la foto.
+
+[ZEN_GARDEN_TREE_QUOTE_67]
+Cuando pones juntas dos plantas parecidas se notan mejor sus diferencias. Por separado, hasta yo tengo que ajustarme las gafas.
+
+[ZEN_GARDEN_TREE_QUOTE_68]
+Si te apetece cambiar la distribución, adelante. Ninguna planta firmó contrato de asiento fijo.
+
+[ZEN_GARDEN_TREE_QUOTE_69]
+Antes de mover una planta, asegúrate de que el sitio esté libre. Las macetas no son zombis: aquí no vale empujar para hacerse hueco.
+
+[ZEN_GARDEN_TREE_QUOTE_70]
+La noche en el Jardín de Setas invita a relajarse un rato. No tienes que venir siempre con una lista de tareas pendiente.
+
+[ZEN_GARDEN_TREE_QUOTE_71]
+En el Acuario hay más que ver aparte de monedas. Quedarse embobado mirando las burbujas también cuenta como visita productiva.
+
+[ZEN_GARDEN_TREE_QUOTE_72]
+Esas huellas del Jardín Jurásico son enormes. Quedan geniales para poner macetas; sobre quién las dejó... mejor cambiamos de tema.
+
+[ZEN_GARDEN_TREE_QUOTE_73]
+En el jardín no hace falta formar filas de combate. ¡Deja que Girasol se siente en primera fila, que lleva tiempo pidiéndolo!
+
+[ZEN_GARDEN_TREE_QUOTE_74]
+Elige a tu planta favorita y dale un sitio de honor. Aquí manda el gusto del casero, no las estadísticas de batalla.
+
+[ZEN_GARDEN_TREE_QUOTE_75]
+Si hoy no te apetece redecorar el jardín, no pasa nada. Tus plantas no exigen mudanza diaria.
+
+[ZEN_GARDEN_TREE_QUOTE_76]
+Deja que tu compañero recoja las monedas mientras tú disfrutas las vistas. Él se agacha, tú admiras el paisaje: reparto justo.
+
+[ZEN_GARDEN_TREE_QUOTE_77]
+El caracol viene a trabajar con la casa a cuestas. Muy práctico para salir puntual, aunque el trayecto nunca es rápido.
+
+[ZEN_GARDEN_TREE_QUOTE_78]
+Pásate por el jardín de algún amigo para sacar ideas de decoración. Eso sí, al volver mide bien tus espacios.
+
+[ZEN_GARDEN_TREE_QUOTE_79]
+Si abonas el Árbol de la Sabiduría de un amigo, no le digas que yo dije que crece lento. Son debates académicos entre árboles.
+
+[ZEN_GARDEN_TREE_QUOTE_80]
+¿Que el árbol de tu amigo es más alto que yo? Curioso. ¿Contaron también al pájaro que lleva en la copa?
+
+[ZEN_GARDEN_TREE_QUOTE_81]
+El jardín del vecino puede ser precioso y el tuyo súper acogedor. Aquí no estamos compitiendo.
+
+[ZEN_GARDEN_TREE_QUOTE_82]
+Girasol jamás se queja de madrugar. Solo se queja de lo rápido que te gastas su trabajo.
+
+[ZEN_GARDEN_TREE_QUOTE_83]
+¿Que los Birasoles nunca discuten? Ja. La última vez se pasaron hasta la noche peleando por quién vio primero el sol.
+
+[ZEN_GARDEN_TREE_QUOTE_84]
+Todo lo que presta Bumerán siempre vuelve. Sus amigos dicen que es una virtud que mete bastante presión.
+
+[ZEN_GARDEN_TREE_QUOTE_85]
+Lanzamaíz pensó en abrir un puesto de desayunos, pero los clientes querían la mantequilla en el plato y no hubo acuerdo.
+
+[ZEN_GARDEN_TREE_QUOTE_86]
+Lechuga iceberg contó un chiste el otro día. Todos tardaron horas en reírse, y ella dice que fue suspenso bien calculado.
+
+[ZEN_GARDEN_TREE_QUOTE_87]
+Bocadragón asegura tener un carácter muy templado. Le creo, aunque prefiero no estar cerca cuando estornuda.
+
+[ZEN_GARDEN_TREE_QUOTE_88]
+Seta perfumada tiene una agenda social envidiable. Algunos de sus amigos son más grandes que todo el jardín.
+
+[ZEN_GARDEN_TREE_QUOTE_89]
+Seta miedica quiso apuntarse a clases de oratoria, pero empezó por sentarse en el público. Algo es algo.
+
+[ZEN_GARDEN_TREE_QUOTE_90]
+Planta carnívora prometió no comerse a sus amigos. Luego me preguntó si los aperitivos que traen los amigos cuentan como amigos.
+
+[ZEN_GARDEN_TREE_QUOTE_91]
+Dave me preguntó si podía dar nutrientes. Yo le pregunté si podía echar hojas. Acordamos respetar nuestras especialidades.
+
+[ZEN_GARDEN_TREE_QUOTE_92]
+Penny puede viajar por el tiempo y el espacio. Yo puedo decirte exactamente dónde estuve ayer: aquí mismo.
+
+[ZEN_GARDEN_TREE_QUOTE_93]
+Los zombis buscan cerebros y yo reparto sabiduría. Digamos que tenemos conceptos distintos de "abrir la mente".
+
+[ZEN_GARDEN_TREE_QUOTE_94]
+¡Gracias! Esto es abono, ¿verdad? Qué alivio, por un segundo temí que me dieras a probar un nutriente.
+
+[ZEN_GARDEN_TREE_QUOTE_95]
+Recibido. Dame un segundo, que la sabiduría está subiendo desde las raíces.
+
+[ZEN_GARDEN_TREE_QUOTE_96]
+Buen abono. Ya siento cómo empieza a brotar un dato curioso totalmente innecesario.
+
+[ZEN_GARDEN_TREE_QUOTE_97]
+De momento no se me ocurre nada nuevo, pero sigo creciendo. No siempre pasan ambas cosas a la vez.
+
+[ZEN_GARDEN_TREE_QUOTE_98]
+Acabo de tener una idea brillante... y luego recordé que ya te la dije. Al menos soy coherente conmigo mismo.
+
+[ZEN_GARDEN_TREE_QUOTE_99]
+Los viejos consejos no pasan de moda; es solo que los zombis siguen sin hacerles caso.
+
+[ZEN_GARDEN_TREE_QUOTE_100]
+Un rato de silencio también sienta bien. Tú descansas de abonar y yo de fingir que lo sé todo.
+
+[ZEN_GARDEN_TREE_QUOTE_101]
+Mmm, cómo me apetece abono... ¡Qué rico!
+
+[ZEN_GARDEN_TREE_QUOTE_102]
+Creo que ya he visto esa nube antes.
+
+[ZEN_GARDEN_TREE_QUOTE_103]
+Como si no estuviera. Yo aquí me quedo, creciendo.
+
+[ZEN_GARDEN_TREE_QUOTE_104]
+¡Estoy metabolizando como un loco!
+
+[ZEN_GARDEN_TREE_QUOTE_105]
+Nunca entenderé por qué los animales os movéis todo el día.
+
+[ZEN_GARDEN_TREE_QUOTE_106]
+¡Para mí el tiempo pasa mucho más despacio que para ti!
+
+[ZEN_GARDEN_TREE_QUOTE_107]
+¡Creo que soy perenne!
+
+[ZEN_GARDEN_TREE_QUOTE_108]
+¡Me pican mis xilemas!
+
+[ZEN_GARDEN_TREE_QUOTE_109]
+Puedes adquirir mucha sabiduría simplemente por estar.
+
+[ZEN_GARDEN_TREE_QUOTE_110]
+Me han dicho que viene un tal 'Invierno'. No es que me apetezca mucho, la verdad.
+
+[ZEN_GARDEN_TREE_QUOTE_111]
+Papapum es una máquina jugando al escondite. Cuando la encontramos, ya ni se acordaba de que estábamos jugando.
+
+[ZEN_GARDEN_TREE_QUOTE_112]
+Coltapulta quiere aprender a tejer. Todos le recomendamos empezar por "no lanzar el ovillo lejos".
+
+[ZEN_GARDEN_TREE_QUOTE_113]
+Melonpulta pasa de ir a fiestas de macedonia. Dice que la invitación nunca deja claro su papel.
+
+[ZEN_GARDEN_TREE_QUOTE_114]
+Todo el mundo invita a Melonpulta congelada a los pícnics, aunque sospecho que es para ahorrarse la nevera portátil.
+
+[ZEN_GARDEN_TREE_QUOTE_115]
+Bocadragón gélido dice que se lleva genial con Bocadragón. Al menos ambos coinciden en que el otro debería cuidar su aliento.
+
+[ZEN_GARDEN_TREE_QUOTE_116]
+Cada vez que Junco eléctrico dice "tengo una idea", todos dan un pasito atrás por instinto.
+
+[ZEN_GARDEN_TREE_QUOTE_117]
+Apisonaflor cree que sentarse a hablar lo arregla todo. Le sugerí revisar primero que no haya nadie en la silla.
+
+[ZEN_GARDEN_TREE_QUOTE_118]
+Planta carnívora lee libros de cocina con mucha atención. Lo único que no entiende es por qué las recetas rinden para tanta gente.
+
+[ZEN_GARDEN_TREE_QUOTE_119]
+Pinchohierba no es muy fan de dar la mano. No es mala educación, es que ya recibió demasiadas quejas.
+
+[ZEN_GARDEN_TREE_QUOTE_120]
+Frijuelle solo quiere dormir de un tirón. Su mayor pesadilla es darse la vuelta en la cama.
+
+[ZEN_GARDEN_TREE_QUOTE_121]
+Magnetoseta presume de tener mucho pegue. Le dije que soltara los cubos de metal antes de repetir la encuesta.
+
+[ZEN_GARDEN_TREE_QUOTE_122]
+Seta desesporada pidió que dejaran de llamarla "pequeñaja". Empecé a decirle "pez gordo" y lleva todo el día radiante.
+
+[ZEN_GARDEN_TREE_QUOTE_123]
+Seta solar dice que al crecer podrá hacer muchas más cosas. Qué gran verdad; es mi frase favorita.
+
+[ZEN_GARDEN_TREE_QUOTE_124]
+Seta miedica lee novelas de terror empezando por la última página. Solo si todos sobreviven se atreve a leer el resto.
+
+[ZEN_GARDEN_TREE_QUOTE_125]
+Seta marina recibió un paraguas de regalo. Dio las gracias muy educada y preguntó si sirve bajo el agua.
+
+[ZEN_GARDEN_TREE_QUOTE_126]
+Nenúfar odia que digan que se pasa el día tumbado. Dice: "Túmbate tú a ver si aguantas una Nuez encima".
+
+[ZEN_GARDEN_TREE_QUOTE_127]
+Zampalga teje bufandas a velocidad récord. Todavía está investigando cómo desenredárselas de encima.
+
+[ZEN_GARDEN_TREE_QUOTE_128]
+Rabo de Gato fue a una fiesta de gatos. Nadie le preguntó qué era, pero todos se quedaron mirando su cola.
+
+[ZEN_GARDEN_TREE_QUOTE_129]
+Vaina siempre pasa lista antes de salir. Una vez los esperé y ya nunca pregunto por qué llegan tarde.
+
+[ZEN_GARDEN_TREE_QUOTE_130]
+Margarita asegura que el dinero no le importa. Le creo; nunca se ha agachado a recoger una sola moneda.
+
+[ZEN_GARDEN_TREE_QUOTE_131]
+Frustrella no es muy de recortables. Haga lo que haga, siempre dicen que hizo un autorretrato.
+
+[ZEN_GARDEN_TREE_QUOTE_132]
+Todas las plantas escuchan música muy concentradas. Bueno, a Nuez no se le nota mucho, pero esa es su cara de siempre.
+
+[ZEN_GARDEN_TREE_QUOTE_133]
+Votaron quién debería vigilar la entrada del jardín. Nuez arrasó, pero sospecha que otra vez la usan de escudo.
+
+[ZEN_GARDEN_TREE_QUOTE_134]
+Me encantaría visitar el Acuario, pero pienso en toda la tierra que habría que mover y se me pasa el entusiasmo.
+
+[ZEN_GARDEN_TREE_QUOTE_135]
+Stinky dijo que iba a dar una vuelta al otro lado del jardín. Ya me contaron tres chismes nuevos y aún no sale de mi vista.
+
+[ZEN_GARDEN_TREE_QUOTE_136]
+De pequeño no sabía que sería un Árbol de la Sabiduría. Por entonces solo me decían que tenía buena postura.
+
+[ZEN_GARDEN_TREE_QUOTE_137]
+No preguntes mi edad. No quieres saber lo que cuesta contarle los anillos a un árbol.
+
+[ZEN_GARDEN_TREE_QUOTE_138]
+Tampoco tengo respuesta para todo. Por ejemplo, por qué ese pájaro siempre elige la misma rama.
+
+[ZEN_GARDEN_TREE_QUOTE_139]
+He leído muchísimos libros. Sobre de qué están hechos... mejor hablemos de la trama.
+
+[ZEN_GARDEN_TREE_QUOTE_140]
+No me asusta el viento, aunque a veces hace que mis ideas se tambaleen un poco.
+
+[ZEN_GARDEN_TREE_QUOTE_141]
+Me preguntaron si siempre estoy de pie. Llevo rato pensándolo y no sé cómo se sienta un árbol.
+
+[ZEN_GARDEN_TREE_QUOTE_142]
+¿Mi estación favorita? Depende de cuántas orugas vengan de visita ese año.
+
+[ZEN_GARDEN_TREE_QUOTE_143]
+Hoy no hay noticias frescas, pero si te quedas a charlar, me esfuerzo por inventar algo.
+
+[ZEN_GARDEN_TREE_QUOTE_144]
+Pensé en dejarme barba, pero mis raíces dijeron que ya se encargaron de eso... aunque en el sitio equivocado.
+
+[ZEN_GARDEN_TREE_QUOTE_145]
+Si perder hojas cuenta como calvicie, paso varios meses al año sin querer salir en fotos.
+
+[ZEN_GARDEN_TREE_QUOTE_146]
+Anoche soñé que salía a pasear. Desperté cansado, pero con exactamente la misma tierra alrededor.
+
+[ZEN_GARDEN_TREE_QUOTE_147]
+Una vez me regalaron un peine. Lo probé una vez y ahí se quedó atrapado.
+
+[ZEN_GARDEN_TREE_QUOTE_148]
+Intenté contar mis hojas. A mitad de camino sopló el viento y tuve que redondear a ojo.
+
+[ZEN_GARDEN_TREE_QUOTE_149]
+Un tocón me invitó a sentarme a charlar. Sé que lo hizo con buena intención, pero viniendo de él da un poco de grima.
+
+[ZEN_GARDEN_TREE_QUOTE_150]
+Rara vez compro zapatos. No por tacaño, sino porque al ver mis pies me mandan a la tienda de alfombras.
+
+[ZEN_GARDEN_TREE_QUOTE_151]
+¿Los anillos del tronco cuentan como diario? Si es así, mi letra se hace más grande cada año.
+
+[ZEN_GARDEN_TREE_QUOTE_152]
+Antes creía que las nubes iban lentísimas. Tras años mirándolas aquí quieto, comprendí que el que no se mueve soy yo.
+
+[ZEN_GARDEN_TREE_QUOTE_153]
+Una hoja juraba ser más lista que las demás. Llegó el otoño y cayó igualita que todas.
+
+[ZEN_GARDEN_TREE_QUOTE_154]
+No me hace gracia que me digan que daría buena madera para muebles. Gracias, pero aún no tenemos tanta confianza.
+
+[ZEN_GARDEN_TREE_QUOTE_155]
+¿Que si los árboles tienen pesadillas? Claro: soñar que te mudas y tu casa nueva es una maceta.
+
+[ZEN_GARDEN_TREE_QUOTE_156]
+Quise ponerle nombre a cada rama, pero luego caí en que ninguna iba a venir cuando la llamara.
+
+[ZEN_GARDEN_TREE_QUOTE_157]
+Un pájaro carpintero dijo que necesito un chequeo. Le pregunté si tenía otro método y solo se limpió el pico.
+
+[ZEN_GARDEN_TREE_QUOTE_158]
+El secreto peor guardado del jardín es quién acaba de recibir abono. Basta una brisa para enterarse.
+
+[ZEN_GARDEN_TREE_QUOTE_159]
+A Stinky le cayó una hoja encima. Ni se enteró, así que nadie le arruinó el viaje gratis.
+
+[ZEN_GARDEN_TREE_QUOTE_160]
+La regadera siempre apunta al mismo lado y tiene que inclinarse entera para echar agua. Lanzaguisantes dice que le falta flexibilidad de cuello.
+
+[ZEN_GARDEN_TREE_QUOTE_161]
+¿Quién tiró esa tierra debajo de la maceta? Nadie dice nada, pero Papapum disimula demasiado bien.
+
+[ZEN_GARDEN_TREE_QUOTE_162]
+Vi dos macetas mirándose toda la tarde. O estaban charlando o jugaban a ver quién parpadeaba primero.
+
+[ZEN_GARDEN_TREE_QUOTE_163]
+El Jardín de Setas es ideal para contar secretos, aunque tener ese sombrerote no garantiza discreción.
+
+[ZEN_GARDEN_TREE_QUOTE_164]
+Al alinear todas las macetas, la que creció torcida destaca más... y parece encantada de la vida.
+
+[ZEN_GARDEN_TREE_QUOTE_165]
+El gramófono hace un ruidito estático. Lanzamaíz pensó que era lluvia, Stinky salió a mironear tan pronto escuchó "lluvia".
+
+[ZEN_GARDEN_TREE_QUOTE_166]
+Cuando llega una maceta nueva todos elogian su color. En cuanto se muda una planta, solo hablan de su peinado.
+
+[ZEN_GARDEN_TREE_QUOTE_167]
+Al atardecer las sombras se juntan. Vecinos separados por varias macetas parecen compartir banco en el parque.
+
+[ZEN_GARDEN_TREE_QUOTE_168]
+Ya llegaste. Hace un momento había un pájaro ahí mismo, aunque tuvo una respuesta muy poco elegante a mis consejos.
+
+[ZEN_GARDEN_TREE_QUOTE_169]
+¿Hoy prefieres algo útil o algo divertido? Déjame buscar a ver si encuentro uno que sea ambas cosas.
+
+[ZEN_GARDEN_TREE_QUOTE_170]
+Conozco un árbol de pocas palabras. Todos dicen que es un pozo de sabiduría, aunque igual solo es tímido.
+
+[ZEN_GARDEN_TREE_QUOTE_171]
+Me preguntan cómo sé tantas cosas. Cuando llevas siglos quieto en un sitio, escuchas todo lo que creen que nadie oye.
+
+[ZEN_GARDEN_TREE_QUOTE_172]
+De joven pensaba que al crecer entendería los misterios del mundo. Lo primero que entendí fue qué tejado necesitaba arreglo.
+
+[ZEN_GARDEN_TREE_QUOTE_173]
+Cuando no sé algo, digo "no lo sé". Practiqué mucho esa frase, porque llevar "Sabiduría" en el cartel pesa lo suyo.
+
+[ZEN_GARDEN_TREE_QUOTE_174]
+No hace falta traer abono cada vez que vienes. Podemos charlar con las manos vacías; no soy una máquina expendedora.
+
+[ZEN_GARDEN_TREE_QUOTE_175]
+Escuchar una historia dos veces tiene su encanto: por ejemplo, notar que la ardilla de ayer hoy se convirtió en pájaro.
+
+[ZEN_GARDEN_TREE_QUOTE_176]
+¿En qué pensabas? No tienes que contármelo si no quieres. Esta arruga de la corteza parece inquisitiva, pero es mi cara normal.
+
+[ZEN_GARDEN_TREE_QUOTE_177]
+Me pidieron una historia cortita: cayó una semilla, y aquí me tienes.
+
+[ZEN_GARDEN_TREE_QUOTE_178]
+Tenía preparada una frase de bienvenida épica, pero llegaste tan natural que me dio corte soltarla.
+
+[ZEN_GARDEN_TREE_QUOTE_179]
+Cuando deja de llover, las hojas siguen goteando un rato. Igual que las charlas: se acaban y luego se te ocurre la respuesta buena.
+
+[ZEN_GARDEN_TREE_QUOTE_180]
+¿Ya te vas? Vale. La próxima vez no busques tema de conversación; seguro que habré oído algo nuevo.
+
+[ZEN_GARDEN_TREE_QUOTE_181]
+Lanzaguisantes entró al coro. El profe dice que afina genial, pero la fila de adelante tiene que usar casco.
+
+[ZEN_GARDEN_TREE_QUOTE_182]
+Girasol tardó siglos en elegir cortinas. Le gustan las opacas, pero siente que traiciona su vocación.
+
+[ZEN_GARDEN_TREE_QUOTE_183]
+Papapum compró un manual de jardinería. Dice que el capítulo sobre remover la tierra debería consultarse con los inquilinos del subsuelo.
+
+[ZEN_GARDEN_TREE_QUOTE_184]
+Coltapulta abre los regalos con una paciencia infinita. Está acostumbrada a ir capa por capa.
+
+[ZEN_GARDEN_TREE_QUOTE_185]
+Tripitidora siempre pilla detalles ocultos en las pelis. El problema es que cada cabeza apoya a un protagonista distinto.
+
+[ZEN_GARDEN_TREE_QUOTE_186]
+Plantorcha dice que de joven tenía una melena frondosa. No quise indagar; todo peinado pasado merece respeto.
+
+[ZEN_GARDEN_TREE_QUOTE_187]
+Junco eléctrico hizo un experimento de estática. Fue todo un éxito y dejó a todo el jardín con el mismo peinado punk.
+
+[ZEN_GARDEN_TREE_QUOTE_188]
+Girasol primitivo dice que antes no había despertadores. Le pregunté cómo madrugaba y dijo: "Cuando rugía un dinosaurio".
+
+[ZEN_GARDEN_TREE_QUOTE_189]
+Papapum primitiva se siente como en casa en el museo. Varias vitrinas tienen cosas que usaba en su infancia.
+
+[ZEN_GARDEN_TREE_QUOTE_190]
+Seta miedica pegó un cartel en el timbre: "Toque suavito, por favor". El timbre aún no responde.
+
+[ZEN_GARDEN_TREE_QUOTE_191]
+Las postales que recibe Magnetoseta siempre llegan sin grapas. Ella insiste en que lo que cuenta es la intención.
+
+[ZEN_GARDEN_TREE_QUOTE_192]
+Seta marina tuvo problemas al escribir una carta. El texto iba genial, pero el sobre no aguantó la humedad.
+
+[ZEN_GARDEN_TREE_QUOTE_193]
+Frustrella se probó un sombrero redondo. Ambos pusieron todo de su parte, pero al final se pidieron disculpas mutuamente.
+
+[ZEN_GARDEN_TREE_QUOTE_194]
+Planta carnívora se alegró mucho al recibir un cepillo de dientes. Al recibir el segundo, preguntó si había talla XL.
+
+[ZEN_GARDEN_TREE_QUOTE_195]
+Pinchorroca no participa en juegos de explotar globos. Dice que hay que dejarle algo de emoción a los demás.
+
+[ZEN_GARDEN_TREE_QUOTE_196]
+Frijuelle colgó las lámparas de su casa altísimas. Tuvo que hacerlo nada más mudarse.
+
+[ZEN_GARDEN_TREE_QUOTE_197]
+Trebolador ordena el escritorio en un segundo. Encontrar los papeles después ya es trabajo de otro.
+
+[ZEN_GARDEN_TREE_QUOTE_198]
+Hierba lupa se puso junto a la ventana y llenó la pared de arcoíris. No cobró nada por la decoración.
+
+[ZEN_GARDEN_TREE_QUOTE_199]
+Raíz de bardana recibió un ramo de flores y buscó un florero al instante. Todo el jardín respiró aliviado.
+
+[ZEN_GARDEN_TREE_QUOTE_200]
+Hay rincones del jardín que lucen bien de mañana y de tarde. Con razón mueves las macetas y acabas devolviéndolas al mismo sitio.
+
+[ZEN_GARDEN_TREE_QUOTE_201]
+Mmm... Luz solar, ¡qué delicia!
+
+[ZEN_GARDEN_TREE_QUOTE_202]
+Uy, perdón... se me ha escapado un poco de oxígeno.
+
+[ZEN_GARDEN_TREE_QUOTE_203]
+¡Dios! ¡No me salen hojas!
+
+[ZEN_GARDEN_TREE_QUOTE_204]
+¡Creo que estoy dando un estirón!
+
+[ZEN_GARDEN_TREE_QUOTE_205]
+¡De momento carezco de saber mundano!
+
+[ZEN_GARDEN_TREE_QUOTE_206]
+El jardín por la tarde invita a quedarse en blanco. Hasta los bichos que pasan parecen haber olvidado adónde iban.
+
+[ZEN_GARDEN_TREE_QUOTE_207]
+No hay una bandita tocando dentro de la bocina del gramófono. Ya se lo expliqué a Seta miedica, pero quiere asomarse a comprobarlo.
+
+[ZEN_GARDEN_TREE_QUOTE_208]
+Un bichito lleva rato dando vueltas por el borde de una maceta. Seguro cree que esa muralla no tiene fin.
+
+[ZEN_GARDEN_TREE_QUOTE_209]
+Al caer la noche, el jardín diurno se calma y las setas parecen arreglarse el sombrero para salir de fiesta.
+
+[ZEN_GARDEN_TREE_QUOTE_210]
+A veces me pregunto si las semillas eligen dónde caer. Si no es así, menuda suerte tuve yo.
+
+[ZEN_GARDEN_TREE_QUOTE_211]
+Una vez intenté sacar pecho, rodó un huevo del nido y desde entonces nadie apoya mis clases de postura.
+
+[ZEN_GARDEN_TREE_QUOTE_212]
+Quise adoptar un arbolito en maceta, pero pensé que oírme dar sermones todo el día sería un castigo injusto.
+
+[ZEN_GARDEN_TREE_QUOTE_213]
+Me preguntaron en qué piso vivo. Primero dime si buscas a mí o a los vecinos de mis ramas.
+
+[ZEN_GARDEN_TREE_QUOTE_214]
+Creo que tengo favoritismos: las ramas que dan al sol definitivamente crecen más consentidas.
+
+[ZEN_GARDEN_TREE_QUOTE_215]
+¿Los árboles tenemos hombros? Si es así, el mío es esa rama donde siempre se posan los pájaros.
+
+[ZEN_GARDEN_TREE_QUOTE_216]
+Tengo una rama con forma de signo de interrogación. Cada vez que la veo siento que dejé algo sin resolver.
+
+[ZEN_GARDEN_TREE_QUOTE_217]
+Pensé en cobrarle alquiler al nido, pero luego recordé que me pagan con conciertos diarios.
+
+[ZEN_GARDEN_TREE_QUOTE_218]
+Quise aprender a asentir con la cabeza, pero los días de viento acababa aceptando cosas que ni oí.
+
+[ZEN_GARDEN_TREE_QUOTE_219]
+Soy muy amable con mis vecinos subterráneos. Al fin y al cabo, nuestras raíces comparten paredes.
+
+[ZEN_GARDEN_TREE_QUOTE_220]
+"Copa del árbol" suena muy elegante, como si llevara puesta una corona llena de pájaros desde niño.
+
+[ZEN_GARDEN_TREE_QUOTE_221]
+Mi sombrero más grande está hecho de nieve. Es precioso, aunque dura un suspiro.
+
+[ZEN_GARDEN_TREE_QUOTE_222]
+Cuando cae un fruto del árbol, ¿se va de casa o vuelve a ella? Habrá que preguntarle a la semilla.
+
+[ZEN_GARDEN_TREE_QUOTE_223]
+Nunca entendí del todo los bonsáis. Supongo que hay árboles obsesionados con el yoga desde chiquitos.
+
+[ZEN_GARDEN_TREE_QUOTE_224]
+Stinky dice que su caparazón está algo gastado. Yo digo que tiene pinta de hogar acogedor.
+
+[ZEN_GARDEN_TREE_QUOTE_225]
+Elogiaron la paciencia del caracol y él confesó que por dentro va con prisa, solo que no se le nota.
+
+[ZEN_GARDEN_TREE_QUOTE_226]
+Stinky se quedó mirando una hoja gigante durante horas. Seguro planeaba añadirle un porche.
+
+[ZEN_GARDEN_TREE_QUOTE_227]
+La mariposa nunca se queda quieta a oír mis historias. Solo colecciona mensajes cortos.
+
+[ZEN_GARDEN_TREE_QUOTE_228]
+El caracol buscaba sombra y acabó bajo mis ramas. Hoy por fin ayudé sin soltar un discurso.
+
+[ZEN_GARDEN_TREE_QUOTE_229]
+El viento entre mis hojas nunca suena igual. Será porque nunca sabemos cuántos músicos vienen al ensayo.
+
+[ZEN_GARDEN_TREE_QUOTE_230]
+Cuando las setas escuchan música, sus sombreros se mecen como paragüitas a medio abrir.
+
+[ZEN_GARDEN_TREE_QUOTE_231]
+Seta desesporada es tan bajita que no ve quién toca. Qué suerte que la música no pida buena vista.
+
+[ZEN_GARDEN_TREE_QUOTE_232]
+Cuando te sabes una canción de memoria, hasta esperas con ganas sus silencios.
+
+[ZEN_GARDEN_TREE_QUOTE_233]
+Al caracol le gustan las baladas lentas. No porque no siga el ritmo, sino para llegar a la meta justo en el estribillo.
+
+[ZEN_GARDEN_TREE_QUOTE_234]
+Cuando acaba la música no hace falta poner otra pista al segundo; el jardín se queda tarareando el eco.
+
+[ZEN_GARDEN_TREE_QUOTE_235]
+Una planta siempre entra medio compás tarde. Nadie le dijo nada y ahora parece coreografía profesional.
+
+[ZEN_GARDEN_TREE_QUOTE_236]
+Prefiero las melodías instrumentales; así, si me quedo en las nubes, no pierdo el hilo de la letra.
+
+[ZEN_GARDEN_TREE_QUOTE_237]
+Equivocarse en una estrofa no pasa nada, mientras no hagas como Dave y cantes toda la canción diciendo "taco".
+
+[ZEN_GARDEN_TREE_QUOTE_238]
+El jardín no necesita ruido constante; escuchar todos la misma canción ya es estar en buena compañía.
+
+[ZEN_GARDEN_TREE_QUOTE_239]
+En otoño las hojas se ponen todos los colores que no se atrevieron a usar el resto del año.
+
+[ZEN_GARDEN_TREE_QUOTE_240]
+A veces el viento solo va de paso y otras parece buscar las llaves por todo el jardín.
+
+[ZEN_GARDEN_TREE_QUOTE_241]
+He visto miles de amaneceres iguales, pero Girasol jamás dice: "Este capítulo ya lo vi".
+
+[ZEN_GARDEN_TREE_QUOTE_242]
+En invierno, sin tantas hojas, se ve mejor el horizonte, aunque los pájaros tienen que buscar más para resguardarse.
+
+[ZEN_GARDEN_TREE_QUOTE_243]
+La lombriz dice que tras la lluvia es buen momento para salir. Le dije que mire al cielo, porque los pájaros opinan igual.
+
+[ZEN_GARDEN_TREE_QUOTE_244]
+Una hoja dio varias vueltas antes de tocar el suelo. Tras pasar tanto tiempo arriba, querría ver las vistas.
+
+[ZEN_GARDEN_TREE_QUOTE_245]
+Aunque haya millones de estrellas en el cielo, Frustrella nunca se siente menos especial. Dice que al menos ella vive cerca.
+
+[ZEN_GARDEN_TREE_QUOTE_246]
+La sombra de una nube cruzó el jardín como si alguien bajara y subiera el regulador de luz.
+
+[ZEN_GARDEN_TREE_QUOTE_247]
+Vi un pájaro refugiándose de la lluvia en la rama equivocada. Cambió tres veces de sitio antes de aceptar que llovía de lado.
+
+[ZEN_GARDEN_TREE_QUOTE_248]
+Cuando hace buen día todos alaban al sol. Agradezcámosle también a las nubes por no ponerse en medio.
+
+[ZEN_GARDEN_TREE_QUOTE_249]
+Las hojas secas taparon el sendero, pero no lo borraron; el caracol solo nota el camino más acolchado.
+
+[ZEN_GARDEN_TREE_QUOTE_250]
+Dave dice que inventó un almuerzo nuevo. Le pregunté cuál era la novedad y dijo: "Hoy empiezo a morderlo por el otro lado".
+
+[ZEN_GARDEN_TREE_QUOTE_251]
+El mayor talento de Penny es mantener la calma cuando Dave dice "yo me sé el camino".
+
+[ZEN_GARDEN_TREE_QUOTE_252]
+Seguro que el Dr. Zombi también repara despertadores... y les pone patas mecánicas de regalo.
+
+[ZEN_GARDEN_TREE_QUOTE_253]
+Dave quiso ponerme ruedas. Le pregunté qué pasaría con mis raíces y dijo: "Primero lo fácil".
+
+[ZEN_GARDEN_TREE_QUOTE_254]
+¿Los zombis con cono sentirán vergüenza al ver a otro con el mismo sombrero? Nunca encontré a quién preguntárselo.
+
+[ZEN_GARDEN_TREE_QUOTE_255]
+El Zombi Caracubo oye la lluvia en estéreo, aunque seguro no distingue si graniza o llaman a la puerta.
+
+[ZEN_GARDEN_TREE_QUOTE_256]
+Dave dijo que sabía arreglar el gramófono. Le pedí que soltara la sartén antes de empezar.
+
+[ZEN_GARDEN_TREE_QUOTE_257]
+Dave organizó una fiesta silenciosa. Todo salió perfecto hasta que dio el discurso de bienvenida.
+
+[ZEN_GARDEN_TREE_QUOTE_258]
+Los zombis lectores caminan sin soltar el periódico. Yo les diría que terminen de leer primero, pero total ni miran por dónde pisan.
+
+[ZEN_GARDEN_TREE_QUOTE_259]
+Oí a dos Árboles de la Sabiduría debatir quién era más erudito. Acabaron discutiendo quién echó su primera hoja antes.
+
+[ZEN_GARDEN_TREE_QUOTE_260]
+Hay visitas que siempre van directo a saludar a la misma maceta. Ver que todo sigue en su sitio alegra el día.
+
+[ZEN_GARDEN_TREE_QUOTE_261]
+Mmm, huele muy nutritivo. Perdona, los árboles tenemos un vocabulario gastronómico bastante peculiar.
+
+[ZEN_GARDEN_TREE_QUOTE_262]
+No me importa si te vas a mitad de mi historia. Lo bueno de hablar con un árbol es que siempre sigo en el mismo sitio.
+
+[ZEN_GARDEN_TREE_QUOTE_263]
+No tienes que darme la razón en todo. Solo soy un árbol con experiencia, no el bosque entero.
+
+[ZEN_GARDEN_TREE_QUOTE_264]
+Iba a decir esto de forma muy filosófica, pero preferí que se entendiera a la primera.
+
+[ZEN_GARDEN_TREE_QUOTE_265]
+Cuando digo "déjame pensar", casi siempre estoy pensando... y a veces es que no te oí bien.
+
+[ZEN_GARDEN_TREE_QUOTE_266]
+A veces dejo una historia a medias, no por crear intriga, sino porque olvidé el final.
+
+[ZEN_GARDEN_TREE_QUOTE_267]
+Quise aprender arte floral, pero la gente mete flores en jarrones y a mí me salen en la cabeza. No nos entendimos.
+
+[ZEN_GARDEN_TREE_QUOTE_268]
+Cuando llueve la regadera por fin descansa, aunque se queda mirando bajo la lluvia como desconfiando de su relevo.
+
+[ZEN_GARDEN_TREE_QUOTE_269]
+Diente de león dice que sus hijos se fueron de viaje. Le pregunté la dirección y me mandó a preguntarle al viento.
+
+[ZEN_GARDEN_TREE_QUOTE_270]
+Soy buenísimo al escondite, siempre y cuando me dejes fingir que soy otro árbol.
+
+[ZEN_GARDEN_TREE_QUOTE_271]
+El agujero del fondo de la maceta no es un defecto; tener las raíces encharcadas es como dormir con calcetines mojados.
+
+[ZEN_GARDEN_TREE_QUOTE_272]
+Lanzaguisantes intentó soplar las velas de cumpleaños. Las apagó, sí, pero mandó la tarta al otro lado de la mesa.
+
+[ZEN_GARDEN_TREE_QUOTE_273]
+Quise dibujar un mapa del jardín, pero todo el papel quedaba bajo mi sombra, así que acabé rápido.
+
+[ZEN_GARDEN_TREE_QUOTE_274]
+Antes de podar, aclara cuánto vas a cortar. "Un despunte" no significa lo mismo para el jardinero que para el árbol.
+
+[ZEN_GARDEN_TREE_QUOTE_275]
+En los sobres de semillas todos salen guapísimos. Cuando yo broté tenía un terrón de tierra en toda la frente.
+
+[ZEN_GARDEN_TREE_QUOTE_276]
+Nadie le regala globos a Cactus. No por despiste, sino por pura memoria.
+
+[ZEN_GARDEN_TREE_QUOTE_277]
+No me opongo a ponerle lazos a las macetas, siempre que le expliques a las mariposas que no es un pariente atrapado.
+
+[ZEN_GARDEN_TREE_QUOTE_278]
+Bajo tierra hay mucho movimiento. Las lombrices entran sin llamar, pero al menos dejan la tierra bien esponjosa.
+
+[ZEN_GARDEN_TREE_QUOTE_279]
+Quise doblar un poco de mi sombra para enviársela por correo a un amigo, pero se nubló y perdí el paquete.
+
+[ZEN_GARDEN_TREE_QUOTE_280]
+Las gotas de rocío sobre el nenúfar parecen toboganes divertidos, pero no dejes que Papapum ruede por ahí.
+
+[ZEN_GARDEN_TREE_QUOTE_281]
+Intenté ponerle nombre a cada gota de lluvia. A la quinta gota perdí totalmente el control.
+
+[ZEN_GARDEN_TREE_QUOTE_282]
+Habría que poner un cartel de "No pisar el césped", aunque primero habría que pedirle permiso a las papas de abajo.
+
+[ZEN_GARDEN_TREE_QUOTE_283]
+Las Petacerezas querían separarse para cubrir más terreno. Les recordé que siguen unidas por el tallo.
+
+[ZEN_GARDEN_TREE_QUOTE_284]
+Siempre quise criar un arbolito, aunque decirle "ya lo entenderás cuando crezcas" llevaría demasiadas décadas.
+
+[ZEN_GARDEN_TREE_QUOTE_285]
+Cuando una hoja cae en una maceta y se queda ahí, supongo que cuenta como independizarse.
+
+[ZEN_GARDEN_TREE_QUOTE_286]
+La bocina del gramófono parece una flor, con la diferencia de que las flores no despiertan a todo el vecindario.
+
+[ZEN_GARDEN_TREE_QUOTE_287]
+Dicen que Girasol siempre roba cámara en las fotos grupales. Ella se pone a un lado, pero con esa cara tan brillante es imposible.
+
+[ZEN_GARDEN_TREE_QUOTE_288]
+Me agaché para oler mis propias flores y recordé a mitad de camino que no tengo nariz.
+
+[ZEN_GARDEN_TREE_QUOTE_289]
+Cuando tienden guantes en mis ramas parece que tengo manos, pero sigo sin llegar a rascarme la espalda.
+
+[ZEN_GARDEN_TREE_QUOTE_290]
+Melonpulta congelada se ofreció a traer bebidas frías a la fiesta. Solo le pedí una cosa: que las traiga en mano, no lanzadas.
+
+[ZEN_GARDEN_TREE_QUOTE_291]
+Las macetas decoradas siempre ponen su lado bonito hacia afuera. Las entiendo: si yo tuviera flores dibujadas en el tronco, también presumiría.
+
+[ZEN_GARDEN_TREE_QUOTE_292]
+Me preguntaron por qué no hay sillas en el jardín. Mejor no pedirle opinión sobre muebles de madera a un árbol.
+
+[ZEN_GARDEN_TREE_QUOTE_293]
+Hoy toca descanso de grandes filosofías. Hay dos pájaros peleando por una ramita; veamos qué moraleja sacan.
+
+[ZEN_GARDEN_TREE_QUOTE_294]
+Quise verme la espalda con dos espejos, hasta que caí en que necesitaba a alguien que los sostuviera.
+
+[ZEN_GARDEN_TREE_QUOTE_295]
+Si entierras un secreto, ¿lo sabrán antes las raíces? Nunca lo hagas bajo un árbol frutal, porque luego dan frutos del chisme.
+
+[ZEN_GARDEN_TREE_QUOTE_296]
+Me apunté a tirar de la cuerda, pero el equipo rival exigió inspeccionar primero el subsuelo.
+
+[ZEN_GARDEN_TREE_QUOTE_297]
+Pensé en crecer al revés: raíces mirando el paisaje y hojas buscando agua. El problema es llevar sol al sótano.
+
+[ZEN_GARDEN_TREE_QUOTE_298]
+¿Desde dónde se mide un árbol? Si cuentas desde el suelo, parece que todo lo de abajo no vale nada.
+
+[ZEN_GARDEN_TREE_QUOTE_299]
+Quise ponerle puerta a mi hueco del tronco. La ardilla aceptó, pero se quedó la llave; ya no sé quién es el casero.
+
+[ZEN_GARDEN_TREE_QUOTE_300]
+Si me saliera un coco, ¿pediría mudarse a la playa? Mejor repaso mi árbol genealógico por si acaso.
+
+[ZEN_GARDEN_TREE_QUOTE_301]
+Soy ideal para guardar marcapáginas. No sé en qué libro, pero hojas alargadas me sobran.
+
+[ZEN_GARDEN_TREE_QUOTE_302]
+Intenté aprender a silbar. Esperé al viento con paciencia, pero el muy terco solo toca sus propias canciones.
+
+[ZEN_GARDEN_TREE_QUOTE_303]
+Si le escribo una carta a mis raíces, ¿qué profundidad pongo en la dirección? Temo que el cartero se rinda y se la dé a una lombriz.
+
+[ZEN_GARDEN_TREE_QUOTE_304]
+Me apunté a clases de natación. El monitor me miró y preguntó si venía a nadar o a hacer de muelle.
+
+[ZEN_GARDEN_TREE_QUOTE_305]
+Si cada hoja mía pudiera hablar, jamás terminaría una frase. Qué suerte que solo sepan susurrar.
+
+[ZEN_GARDEN_TREE_QUOTE_306]
+Pensé en ponerme pendientes, pero más allá de no tener orejas, creerían que ya me decoré para Navidad.
+
+[ZEN_GARDEN_TREE_QUOTE_307]
+Cuando una piña se cierra, ¿tiene muchas habitaciones chiquitas? La ardilla pasa de arquitectura; solo quiere almorzar.
+
+[ZEN_GARDEN_TREE_QUOTE_308]
+Quise hacer guardia nocturna en el jardín, pero sin párpados nadie me cree que estuve despierto.
+
+[ZEN_GARDEN_TREE_QUOTE_309]
+Si guardo las hojas de otoño, ¿me ahorro trabajo en primavera? Se lo pregunté a un roble viejo y me mandó a hacer la fotosíntesis.
+
+[ZEN_GARDEN_TREE_QUOTE_310]
+Busqué un seudónimo literario, pero todos sonaban a marca de tablones, así que lo dejé.
+
+[ZEN_GARDEN_TREE_QUOTE_311]
+¿Y si cuelgo una campanita en una rama? Así sabría cuándo viene el viento, aunque los días calmos me pondría nervioso.
+
+[ZEN_GARDEN_TREE_QUOTE_312]
+Le ofrecí mi rama más alta a la luna para que descanse. Pasa todas las noches, pero nunca baja a firmar contrato.
+
+[ZEN_GARDEN_TREE_QUOTE_313]
+Si viene una jirafa de visita, ¿le miro la cara o dónde pisa? Normalmente ambas cosas están más cerca.
+
+[ZEN_GARDEN_TREE_QUOTE_314]
+Quise practicar nudos con dos ramitas flexibles, pero si se atascan voy a crecer con un lazo eterno.
+
+[ZEN_GARDEN_TREE_QUOTE_315]
+Si me cuelgan un reloj en el tronco, ¿sabré la hora? Lo dudo, las manecillas siempre miran hacia ustedes.
+
+[ZEN_GARDEN_TREE_QUOTE_316]
+Le dejé una nota al viento, pero en cuanto llega sale corriendo con el papel y nunca sé si la leyó.
+
+[ZEN_GARDEN_TREE_QUOTE_317]
+Si los árboles tuviéramos dientes de leche, ¿dónde saldrían? Llevo rato mirando las piedritas de mis raíces con sospecha.
+
+[ZEN_GARDEN_TREE_QUOTE_318]
+Quise practicar caligrafía mojando una rama en agua, pero si me equivoco tengo que esperar al sol para borrar.
+
+[ZEN_GARDEN_TREE_QUOTE_319]
+Cuando trepa una enredadera por mi tronco, ¿sentirá que escala el Everest? Debería dejarle una banderita en la cima.
+
+[ZEN_GARDEN_TREE_QUOTE_320]
+Quise organizar una cena solo para árboles. Escribir las invitaciones fue fácil; lo difícil es que alguien llegue.
+
+[ZEN_GARDEN_TREE_QUOTE_321]
+Si diera dos tipos de fruta distintos, seguro discutirían por ver cuál se parece más a mí. Mejor me ahorro el drama.
+
+[ZEN_GARDEN_TREE_QUOTE_322]
+Quise usar una hoja como abanico, pero en los días de calor todas las demás piden turno.
+
+[ZEN_GARDEN_TREE_QUOTE_323]
+Si mis raíces topan con un espejo, ¿creerán que hay otro árbol? Espero que no se pongan a ceder el paso.
+
+[ZEN_GARDEN_TREE_QUOTE_324]
+Le hice un carné de inquilina a la ardilla. Me pagó con una bellota; creo que me confunde con una despensa.
+
+[ZEN_GARDEN_TREE_QUOTE_325]
+Si un árbol se perdiera, los primeros en notarlo serían los pájaros al ver que su barrio se mudó.
+
+[ZEN_GARDEN_TREE_QUOTE_326]
+Quise probar el salto de longitud, pero las macetas de al lado exigieron evacuación inmediata.
+
+[ZEN_GARDEN_TREE_QUOTE_327]
+Cuando se congela el rocío, ¿cuenta como joyas para las hojas? Brillan mucho, aunque deben dar un frío terrible.
+
+[ZEN_GARDEN_TREE_QUOTE_328]
+Quise hacer barquitos de papel, pero al ver el cubo de agua me entraron ganas de bebermelo primero.
+
+[ZEN_GARDEN_TREE_QUOTE_329]
+¿Un árbol puede tener una piedra como mascota? No se escapa, no ladra y escucha en silencio. Hacemos buena pareja.
+
+[ZEN_GARDEN_TREE_QUOTE_330]
+Si crecen setas en círculo a mi alrededor, ¿cuenta como collar? Aunque me queda un poco bajo.
+
+[ZEN_GARDEN_TREE_QUOTE_331]
+Intenté dibujar un retrato mío de bebé. Pinté una semilla, pero nadie me cree que soy yo.
+
+[ZEN_GARDEN_TREE_QUOTE_332]
+Si dos árboles se dan la mano, ¿cuándo se sueltan? Si se enredan las ramas, la despedida se vuelve eterna.
+
+[ZEN_GARDEN_TREE_QUOTE_333]
+Quise aprender a tejer nidos. El primer paso parece fácil, hasta que ves que los materiales salen de tu propio pelo.
+
+[ZEN_GARDEN_TREE_QUOTE_334]
+¿Qué aventuras vivirán mis raíces allá lejos? Se estiran sin parar, pero nunca vuelven a contarme nada.
+
+[ZEN_GARDEN_TREE_QUOTE_335]
+Quise clasificar la lluvia: los pájaros dicen que es llovizna y las hormigas dicen que es diluvio. Necesito varias tablas.
+
+[ZEN_GARDEN_TREE_QUOTE_336]
+Si tuviera hipo, ¿los pájaros creerían que hay terremoto? Por suerte el abono aún no me hace pasar esa vergüenza.
+
+[ZEN_GARDEN_TREE_QUOTE_337]
+Quise usar monóculo. No por parecer intelectual, sino porque las patillas de las gafas normales no me llegan.
+
+[ZEN_GARDEN_TREE_QUOTE_338]
+Como el bambú es hueco por dentro, ¿tendrá eco al hablar? Se lo pregunté, pero quizá la respuesta sigue rebotando ahí adentro.
+
+[ZEN_GARDEN_TREE_QUOTE_339]
+Quise poner turnos para que caigan los frutos, pero el que madura primero nunca respeta la fila.
+
+[ZEN_GARDEN_TREE_QUOTE_340]
+¿Crecería más ligero si me atan globos a las ramas? En cuanto lo oyeron, mis raíces se agarraron más fuerte al suelo.
+
+[ZEN_GARDEN_TREE_QUOTE_341]
+Quise hacerles un puente a las hormigas con una ramita, pero para ellas debió parecer un meteorito.
+
+[ZEN_GARDEN_TREE_QUOTE_342]
+¿A una gota de agua se le hará pesado subir desde la raíz hasta la punta? Con razón las hojas esperan arriba.
+
+[ZEN_GARDEN_TREE_QUOTE_343]
+Pensé en tumbarme a mirar las nubes, pero por la seguridad del jardín mejor me quedo como estoy.
+
+[ZEN_GARDEN_TREE_QUOTE_344]
+Si hubiera que peinarle trencitas a cada hoja, la primavera no acabaría nunca. Qué suerte que se planchen solas.
+
+[ZEN_GARDEN_TREE_QUOTE_345]
+Quise darles mapas a los caracoles, aunque creo que les sirve más una guía de áreas de descanso.
+
+[ZEN_GARDEN_TREE_QUOTE_346]
+¿Una rama cuenta como carretera? La ardilla dice que sí, el pájaro dice que sobra y la oruga pide que sea comestible.
+
+[ZEN_GARDEN_TREE_QUOTE_347]
+Quise plantar una flor minúscula que requiriera lupa, pero temí que creyeran que la maceta estaba vacía.
+
+[ZEN_GARDEN_TREE_QUOTE_348]
+Si transcribiera el canto de los pájaros, ¿dónde irían los puntos? Ese gorrión no respira ni para poner comas.
+
+[ZEN_GARDEN_TREE_QUOTE_349]
+Quise aplaudirle a los truenos, pero cuando reacciono ya van rodando por otro barrio.
+
+[ZEN_GARDEN_TREE_QUOTE_350]
+Si las piedras brotaran, ¿qué necesitaría el jardinero? Seguro que no una regadera, sino una pala reforzada.
+
+[ZEN_GARDEN_TREE_QUOTE_351]
+Acércate sin miedo, que no muerdo. Ese agujero del tronco tampoco es mi boca.
+
+[ZEN_GARDEN_TREE_QUOTE_352]
+A veces hablo despacio; no por hacerme el profundo, sino porque las palabras se me escapan en la punta de la lengua.
+
+[ZEN_GARDEN_TREE_QUOTE_353]
+Una urraca se llevó una ramita mía y al rato la devolvió. Que un pájaro te rechace el material de obra deja un sabor raro.
+
+[ZEN_GARDEN_TREE_QUOTE_354]
+En primavera los brotes nacen apiñados y en verano se quejan de que el de al lado les tapa el sol. Ni los árboles libramos de líos vecinales.
+
+[ZEN_GARDEN_TREE_QUOTE_355]
+¿Has visto brotar una semilla? Tan chiquita y con qué fuerza empuja la tierra para salir.
+
+[ZEN_GARDEN_TREE_QUOTE_356]
+Tengo un primo que crece junto a la carretera. Sabe mil historias, pero siempre empieza imitando el claxon.
+
+[ZEN_GARDEN_TREE_QUOTE_357]
+No gires tanto la maceta; tú buscas el ángulo perfecto, pero la planta de adentro ya dio toda la vuelta turística.
+
+[ZEN_GARDEN_TREE_QUOTE_358]
+Me contaron una adivinanza cuya respuesta estaba "justo delante de mí". Busqué horas y la respuesta era "un árbol". Qué gracioso.
+
+[ZEN_GARDEN_TREE_QUOTE_359]
+Vi un pájaro perfeccionista redecorando su nido diez veces. La ardilla lo miró un rato y prefirió quedarse en su hueco.
+
+[ZEN_GARDEN_TREE_QUOTE_360]
+No hace falta que estés tan firme; yo estoy recto porque no me queda otra, no por etiqueta.
+
+[ZEN_GARDEN_TREE_QUOTE_361]
+Confundí una hoja seca con una mariposa. Cayó al suelo sin volar y me preocupé pensando que estaba deprimida.
+
+[ZEN_GARDEN_TREE_QUOTE_362]
+Cuando salen ramas nuevas pica un poco. Lo malo es que la rama que debería rascarme también está brotando.
+
+[ZEN_GARDEN_TREE_QUOTE_363]
+Soy pésimo guardando secretos en voz baja; basta un poco de viento para que mis hojas lo chismeen todo.
+
+[ZEN_GARDEN_TREE_QUOTE_364]
+La ardilla mira a todos lados antes de esconder bellotas, menos a mí. Sabe que aunque lo vea no voy a ir a robárselas.
+
+[ZEN_GARDEN_TREE_QUOTE_365]
+Elogian que siempre esté firme todo el año. Suena muy responsable, pero no me deja pedir ni un día libre.
+
+[ZEN_GARDEN_TREE_QUOTE_366]
+Si no sabes de qué hablar, cuéntame qué almorzaste. Los árboles sentimos curiosidad por eso de comer tres veces al día.
+
+[ZEN_GARDEN_TREE_QUOTE_367]
+No entendía qué era "ir de visita" hasta que vi a dos ardillas cruzar por mis ramas a saludar al árbol de al lado.
+
+[ZEN_GARDEN_TREE_QUOTE_368]
+Un pajarito cantó frente a mi hueco, oyó el eco y volvió a cantar inspirado. Se nota que el de adentro tiene buena voz.
+
+[ZEN_GARDEN_TREE_QUOTE_369]
+A veces envidio al césped por poder agacharse con el viento, pero él me envidia por no soportar manteles de pícnic encima.
+
+[ZEN_GARDEN_TREE_QUOTE_370]
+Florecer temprano tiene su encanto, pero florecer tarde te deja todo el escenario para ti solo.
+
+[ZEN_GARDEN_TREE_QUOTE_371]
+Dicen que en otoño "cambiamos de ropa". Suena muy elegante, aunque después hace un fresco terrible.
+
+[ZEN_GARDEN_TREE_QUOTE_372]
+Vi una oruga detenerse al llegar al nervio de la hoja. Seguro no le gusta el tallo, pero no quise incomodarla.
+
+[ZEN_GARDEN_TREE_QUOTE_373]
+Los árboles de esquina son muy educados; mi primo lleva años creciendo junto a un muro y jamás lo ha empujado.
+
+[ZEN_GARDEN_TREE_QUOTE_374]
+A veces se me acaba la paciencia, sobre todo cuando la ardilla mete cáscaras en mi hueco diciendo que "así está más ordenado".
+
+[ZEN_GARDEN_TREE_QUOTE_375]
+Vino alguien a verme con prismáticos. Le dije que podía dar tres pasos adelante, pero quería estrenarlos.
+
+[ZEN_GARDEN_TREE_QUOTE_376]
+La araña teje su red con calma; si el viento la rompe, la remienda sin pedirme que junte las ramas.
+
+[ZEN_GARDEN_TREE_QUOTE_377]
+A veces aplico lo de "mañana lo pienso". Para un árbol funciona genial; para una olla hirviendo, no tanto.
+
+[ZEN_GARDEN_TREE_QUOTE_378]
+Una ráfaga mueve mil hojas, pero ninguna hacia el mismo lado. Si ya cuesta coordinar un árbol, imagina el mundo.
+
+[ZEN_GARDEN_TREE_QUOTE_379]
+No me da miedo la oscuridad; aunque no vea nada, siento la tierra de mis raíces y sé que sigo en casa.
+
+[ZEN_GARDEN_TREE_QUOTE_380]
+Un pájaro dijo que soy un gran oyente. La verdad es que estaba tan alto que no le oí ni pío y no pude interrumpir.
+
+[ZEN_GARDEN_TREE_QUOTE_381]
+No reconozco visitas por sus pisadas: el caracol no tiene pies y la hormiga tiene demasiados. Sería injusto.
+
+[ZEN_GARDEN_TREE_QUOTE_382]
+Alguien colgó su sombrero en mi rama y dijo que me quedaba genial. Tuve que recordarle que se lo llevara al irse.
+
+[ZEN_GARDEN_TREE_QUOTE_383]
+Cuando era pequeño, una hierba alta crecía a mi lado y disimulaba muy bien para que no notara que me tapaba el sol.
+
+[ZEN_GARDEN_TREE_QUOTE_384]
+Cuando alguien cuenta una historia repetida, déjalo seguir; cada quien imita la voz de Dave a su manera.
+
+[ZEN_GARDEN_TREE_QUOTE_385]
+Evito discutir con las enredaderas. No porque tengan razón, sino porque se te quedan pegadas horas.
+
+[ZEN_GARDEN_TREE_QUOTE_386]
+Si oyes ruiditos en mi tronco, tranquilo: es la ardilla redecorando otra vez porque no le gustó cómo quedó ayer.
+
+[ZEN_GARDEN_TREE_QUOTE_387]
+Una mariquita caminó hasta la punta de la hoja y volvió atrás. Creí que olvidó algo, pero solo buscaba pista de despegue.
+
+[ZEN_GARDEN_TREE_QUOTE_388]
+Dicen que hay gente que colecciona hojas secas bonitas. Qué bien, mucho mejor que acabar bajo la escoba.
+
+[ZEN_GARDEN_TREE_QUOTE_389]
+Preguntar no da vergüenza. La ardilla me preguntó por qué no doy fruta y yo por qué esconde comida en casa ajena.
+
+[ZEN_GARDEN_TREE_QUOTE_390]
+Con la niebla matinal todos los árboles parecemos misteriosos, hasta el viejo gruñón que solo habla de plagas.
+
+[ZEN_GARDEN_TREE_QUOTE_391]
+Sé que mi nombre suena a enciclopedia viviente, pero si perdiste tus llaves, busca primero en tus bolsillos.
+
+[ZEN_GARDEN_TREE_QUOTE_392]
+Dicen que hablar con un árbol es raro, pero más curioso es decirlo mientras esperas mi respuesta.
+
+[ZEN_GARDEN_TREE_QUOTE_393]
+Una semilla parece poca cosa, pero lleva dentro todo el plano de obra, aunque no se vea dónde van las ramas.
+
+[ZEN_GARDEN_TREE_QUOTE_394]
+Prefiero las preguntas concretas: "¿qué bicho es ese?" es mucho más fácil que "¿por qué existen los bichos?".
+
+[ZEN_GARDEN_TREE_QUOTE_395]
+Un pájaro limpia su nido tirando todo afuera. La rama de abajo tiene una opinión muy distinta sobre su limpieza.
+
+[ZEN_GARDEN_TREE_QUOTE_396]
+Tómate tu tiempo para responder; a mí también se me olvida la mitad de la frase a medio camino.
+
+[ZEN_GARDEN_TREE_QUOTE_397]
+Un manzano amigo dice que este año dio poca cosecha. La ardilla, con los cachetes llenos, opina lo contrario.
+
+[ZEN_GARDEN_TREE_QUOTE_398]
+Me preguntan si no me desespera crecer tan lento. Ni idea: nunca probé crecer rápido para comparar.
+
+[ZEN_GARDEN_TREE_QUOTE_399]
+Una misma hoja tiene distinto color por arriba que por abajo. Las orugas lo saben mucho antes que yo.
+
+[ZEN_GARDEN_TREE_QUOTE_400]
+Me temo que no tengo nada más que comentar
+
+[ZEN_GARDEN_TREE_SPECIAL_PEASHOOTER]
+Saluda de mi parte a Lanzaguisantes. ¡Si interactúas hoy con esta planta, se pondrá súper contenta!
+
+[ZEN_GARDEN_TREE_SPECIAL_WALLNUT]
+Saluda de mi parte a Nuez. ¡Si interactúas hoy con esta planta, se pondrá súper contenta!
+
+[ZEN_GARDEN_TREE_SPECIAL_SUNFLOWER]
+Saluda de mi parte a Girasol. ¡Si interactúas hoy con esta planta, se pondrá súper contenta!
+
+[ZEN_GARDEN_TREE_SPECIAL_PUFFSHROOM]
+Saluda de mi parte a Seta desesporada. ¡Si interactúas hoy con esta planta, se pondrá súper contenta!
+
+[ZEN_GARDEN_TREE_SPECIAL_POTATOMINE]
+Saluda de mi parte a Papapum. ¡Si interactúas hoy con esta planta, se pondrá súper contenta!
+
+[ZEN_GARDEN_TREE_QUOTE_FINAL]
+¡Gracias por cuidar de mí! Ya te he enseñado todo lo que sé, ¡pero aún puedo crecer más!
+
+[ZEN_GARDEN_ENTRY_ORDERS]
+Tareas
+
+[ZEN_GARDEN_ORDERS_TITLE]
+Tareas del Jardinero
+
+[ZEN_GARDEN_ENTRY_FRIENDS]
+Amigos
+
+[ZEN_GARDEN_ENTRY_PENDING]
+{NAME} próximamente
+
+[ZEN_GARDEN_AREA_FLOOR]
+{AREA} (Planta {FLOOR})
+
+[ZEN_GARDEN_BATTLE_DROP_WEEK]
+Macetas esta semana: {COUNT}/10
+
+[ZEN_GARDEN_FULL_NOTICE]
+El Vivero está lleno; la maceta obtenida se guardó en tu mochila.
+
+[ZEN_GARDEN_LOCKED]
+Bloqueado
+
+[ZEN_GARDEN_CURRENT_AREA]
+Zona actual
+
+[ZEN_GARDEN_SELECTED]
+Seleccionado
+
+[ZEN_GARDEN_SELECT_AREA_TITLE]
+Cambiar de jardín
+
+[ZEN_GARDEN_ENTER_AREA]
+IR
+
+[ZEN_GARDEN_COMPANION_EQUIPPED]
+Activo
+
+[ZEN_GARDEN_COMPANION_AVATAR_EQUIP]
+Poner atuendo
+
+[ZEN_GARDEN_COMPANION_AVATAR_REMOVE]
+Quitar atuendo
+
+[ZEN_GARDEN_SHOP_GIFT_TITLE]
+Lotes limitados
+
+[ZEN_GARDEN_SHOP_GIFT_FOX]
+Lote del zorro
+
+[ZEN_GARDEN_SHOP_GIFT_SHINY_FOX]
+Lote zorro radiante
+
+[ZEN_GARDEN_SHOP_GIFT_BUY]
+Comprar
+
+[ZEN_GARDEN_SHOP_GIFT_INFO_UNAVAILABLE]
+Info del pack no disponible
+
+[ZEN_GARDEN_SHOP_GIFT_UPGRADE]
+Pack Mej. zorro radiante
+
+[ZEN_GARDEN_SHOP_GIFT_CONTENT_18]
+Mascota exótica
+
+[ZEN_GARDEN_SHOP_GIFT_CONTENT_68]
+Zorro mascota y aspecto
+
+[ZEN_GARDEN_SHOP_GIFT_CONTENT_50]
+Zorro mascota y aspecto
+
+[ZEN_GARDEN_SHOP_GIFT_LIMIT]
+Límite: {COUNT}
+
+[ZEN_GARDEN_SHOP_GIFT_UNAVAILABLE]
+No disponible por ahora
+
+[ZEN_GARDEN_SHOP_GIFT_PURCHASED]
+Comprado
+
+[ZEN_GARDEN_SHOP_GIFT_PENDING]
+Tienes un pedido pendiente de cierre
+
+[ZEN_GARDEN_SHOP_GIFT_EMPTY]
+No hay packs disponibles por ahora
+
+[ZEN_GARDEN_SHOP_GIFT_LOAD_FAILED]
+Error al cargar los packs. Inténtalo más tarde.
+
+[ZEN_GARDEN_COMPANION_DESCRIPTION_TITLE]
+Sobre esta mascota
+
+[ZEN_GARDEN_COMPANION_TALENT_TITLE]
+Talento
+
+[ZEN_GARDEN_COMPANION_NONE]
+Sin mascotas
+
+[ZEN_GARDEN_COMPANION_EMPTY_PREVIEW]
+No hay mascotas para mostrar
+
+[ZEN_GARDEN_COMPANION_PREVIEW_UNAVAILABLE]
+Animación no disponible
+
+[ZEN_GARDEN_COMPANION_PAGE_UNAVAILABLE]
+No se puede desplegar aquí
+
+[ZEN_GARDEN_COMPANION_AREA_UNAVAILABLE]
+Zona no disponible
+
+[ZEN_GARDEN_COMPANION_AREA_UNAVAILABLE_TIP]
+La mascota no puede vivir en ese hábitat
+
+[ZEN_GARDEN_COMPANION_RESULT_TITLE]
+Aviso
+
+[ZEN_GARDEN_COMPANION_RESULT_CONFIRM]
+ACEPTAR
+
+[ZEN_GARDEN_COMPANION_EQUIP_SUCCESS]
+¡Mascota seleccionada!
+
+[ZEN_GARDEN_COMPANION_EQUIP_FAILED]
+Error al seleccionar la mascota. Inténtalo más tarde.
+
+[ZEN_GARDEN_CARE_WATER_DONE]
+¡Regada!
+
+[ZEN_GARDEN_CARE_FERTILIZER_DONE]
+¡Fertilizada!
+
+[ZEN_GARDEN_CARE_MUSIC_DONE]
+¡Música puesta!
+
+[ZEN_GARDEN_CARE_PEST_CONTROL_DONE]
+¡Sin bichos!
+
+[ZEN_GARDEN_CARE_CHOCOLATE_DONE]
+¡Chocolate dado!
+
+[ZEN_GARDEN_CARE_TURN_DONE]
+¡Orientación cambiada!
+
+[ZEN_GARDEN_CARE_SEEDLING_TURN]
+Los brotes aún no pueden girar.
+
+[ZEN_GARDEN_CARE_NOT_MATURE]
+Solo las plantas adultas comen chocolate.
+
+[ZEN_GARDEN_CARE_NOT_HAPPY]
+La planta debe estar contenta para darle chocolate.
+
+[ZEN_GARDEN_HAPPY]
+Contenta
+
+[ZEN_GARDEN_WAITING_NEED]
+Sin peticiones
+
+[ZEN_GARDEN_CARE_SLEEPING]
+La planta está durmiendo
+
+[ZEN_GARDEN_CARE_WRONG_ENVIRONMENT]
+Muévela a una zona adecuada para cuidarla.
+
+[ZEN_GARDEN_CARE_NO_NEED]
+No necesita cuidados ahora mismo.
+
+[ZEN_GARDEN_CARE_WRONG_TOOL]
+Eso no es lo que pide ahora.
+
+[ZEN_GARDEN_CARE_BUSY]
+Espera un momento antes de volver a actuar.
+
+[ZEN_GARDEN_CARE_NO_STOCK]
+No te quedan objetos de este tipo.
+
+[ZEN_GARDEN_CARE_MISSING_PLANT]
+Esa planta ya no está aquí.
+
+[ZEN_GARDEN_CARE_DONE]
+¡Cuidado completado!
+
+[ZEN_GARDEN_FOOD_PLACED]
+¡Comida servida!
+
+[ZEN_GARDEN_FOOD_FAILED]
+No se pudo servir la comida.
+
+[ZEN_GARDEN_ACTION_UNAVAILABLE]
+Esta acción aún no está disponible.
+
+[CHRISTMAS_2026_CAMPS_SPEED]
+Demonio navideño
+
+[CHRISTMAS_2026_CAMPS_SPEED_DESCRIPTION]
+La velocidad de Krampus aumenta un 50 %
+
+[CHRISTMAS_2026_SNOW_MAKER_REDUCTION]
+Fría e implacable
+
+[CHRISTMAS_2026_SNOW_MAKER_REDUCTION_DESCRIPTION]
+La Máquina de nieve recibe un 25 % menos de daño
+
+[NEW_AVATAR_SHORT_DESCRIPTION_PEASHOOTER_4]
+Guisante dulce
+
+[NEW_AVATAR_DESCRIPTION_PEASHOOTER_4]
+Daño +25%
+
+[NARRATIVE_TUTORIAL_ZENGARDEN_SHOP_1]
+{NPC_ENTER:crazydave}{PLAYFUL}¡Bienvenido al Jardín Zen! Todas estas plantas se mueren por recibir tus mimos.
+
+[NARRATIVE_TUTORIAL_ZENGARDEN_SHOP_2]
+{SAY}¡Pásate primero por la tienda para comprar lo necesario y cuidarlas bien!
+
+[ZENGARDEN_SHOP_TUTORIAL_DESC]
+Esta es la Tienda Zen; aquí puedes comprar artículos con Monedas Zen u oro. ¡Toca algo del estante para probar!
+
+[NARRATIVE_TUTORIAL_ZENGARDEN_PLANT_STEP1_1]
+{NPC_ENTER:zengardencrazydaveright}{SAY}Esta planta tiene sed. Tócala para regarla.
+
+[NARRATIVE_TUTORIAL_ZENGARDEN_PLANT_STEP2_1]
+{NPC_ENTER:crazydave}{SAY}Cuidar tus plantas suelta monedas; tócalas para guardártelas en el bolsillo.
+
+[NARRATIVE_TUTORIAL_ZENGARDEN_PLANT_STEP3_1]
+{NPC_ENTER:crazydave}{SAY}Tras el agua toca darle vitaminas. ¡Toca la planta para fertilizarla!
+
+[NARRATIVE_TUTORIAL_ZENGARDEN_PLANT_STEP4_1]
+{NPC_ENTER:crazydave}{PLAYFUL}¡Mira, llegó nuestro compañero del jardín!
+
+[NARRATIVE_TUTORIAL_ZENGARDEN_PLANT_STEP4_2]
+{SAY}Él solito irá a recoger las monedas que suelten tus plantas.
+
+[ZEN_GARDEN_ORDER_TUTORIAL_TITLE]
+Tareas del novato
+
+[ZEN_GARDEN_ORDER_TUTORIAL_DESCRIPTION]
+Cuida las plantas del jardín y completa tu primera tarea
+
+[NARRATIVE_TUTORIAL_ZENGARDEN_ORDER_STEP1_1]
+{NPC_ENTER:crazydave}{SAY}Cuidar tus plantas también completa tareas. ¡Toca el botón 'Tareas' para echar un vistazo!
+
+[NARRATIVE_TUTORIAL_ZENGARDEN_ORDER_STEP2_1]
+{NPC_ENTER:crazydave}{PLAYFUL}¡Genial, recibiste un premio! Toca 'cerrar' para volver al jardín.
+
+[NARRATIVE_TUTORIAL_ZENGARDEN_ORDER_STEP3_1]
+{NPC_ENTER:crazydave}{SAY}¡Completa las tareas para ser un gran jardinero y ganar premios!
+
+[PRODUCT_NEW_LIMITEDSUMMON_648_NAME]
+Lote supremo
+
+[PRODUCT_NEW_LIMITEDSUMMON_648_DESC]
+Compra el Lote supremo
+
+[PRODUCT_NEW_WONDERFULNIGHT_328_NAME]
+Lote azul
+
+[PRODUCT_NEW_WONDERFULNIGHT_328_DESC]
+Compra el Lote azul
+
+[PRODUCT_NEW_WONDERFULNIGHT_648_NAME]
+Superlote celeste
+
+[PRODUCT_NEW_WONDERFULNIGHT_648_DESC]
+Compra el Superlote celeste
+
+[PRODUCT_NEW_HARVESTBATTLE_328_NAME]
+Súper Pack
+
+[PRODUCT_NEW_HARVESTBATTLE_328_DESC]
+Compra el Súper Pack
+
+[PRODUCT_NEW_HARVESTBATTLE_648_NAME]
+Pack supremo
+
+[PRODUCT_NEW_HARVESTBATTLE_648_DESC]
+Compra el Pack supremo
+
+[PRODUCT_NEW_LOTTERY_648_NAME]
+Pack supremo
+
+[PRODUCT_NEW_LOTTERY_648_DESC]
+Compra el Pack supremo
+
+[LIMIT_LOTTERY_PACKETS_SUPREME]
+648 元
+
+[CACHED_REWARD_CLAIM_ERROR]
+Error al reclamar la recompensa. Tu solicitud quedó guardada y se reintentará al recuperar conexión.
+
+[S34_W6_L3_BRAMBLE_HINT]
+¡Pisada gigante!
+
+[S34_MEMORY_050_DRAGONROAR_NAME]
+T33-S7-2: Hibernación criogénica
+
+[S34_MEMORY_050_DRAGONROAR_DESC]
+Hibernación criogénica
+
+[S34_MEMORY_050_DRAGONROAR_MODE]
+Deshielo a la carta
+
+[S34_MEMORY_050_DRAGONROAR_MODE_DESC]
+Usa a Papa caliente para descongelar tus plantas
+
+[S34_MEMORY_051_REVIEW2_NAME]
+T33-S7-3-RV2: Sin marcha atrás
+
+[S34_MEMORY_051_REVIEW2_DESC]
+Sin marcha atrás
+
+[S34_MEMORY_051_REVIEW2_MODE]
+Aguacate feroz
+
+[S34_MEMORY_051_REVIEW2_MODE_DESC]
+Usa la embestida de Guacadrilo para acabar con el Zombi bufón
+
+[S34_MEMORY_052_REVIEW2_NAME]
+T33-S7-4-RV2: Ruleta rusa
+
+[S34_MEMORY_052_REVIEW2_DESC]
+Ruleta rusa
+
+[S34_MEMORY_052_REVIEW2_MODE]
+Sombreros de suspenso
+
+[S34_MEMORY_052_REVIEW2_MODE_DESC]
+Aparecen plantas aleatorias en el sombrero mágico
+
+[S34_MEMORY_053_REVIEW2_NAME]
+T33-S7-5-RV2: Hibiscos en peligro
+
+[S34_MEMORY_053_REVIEW2_DESC]
+Hibiscos en peligro
+
+[S34_MEMORY_053_REVIEW2_MODE]
+Flujo de chi
+
+[S34_MEMORY_053_REVIEW2_MODE_DESC]
+Sobrevive sin productoras de sol y protege 15 Hibiscos; la 9° columna destruye todo lo que haya
+
+[S34_MEMORY_054_REVIEW2_NAME]
+T33-S7-6-RV2: Césped congelado
+
+[S34_MEMORY_054_REVIEW2_DESC]
+Césped congelado
+
+[S34_MEMORY_054_REVIEW2_MODE]
+Producción suspendida
+
+[S34_MEMORY_054_REVIEW2_MODE_DESC]
+Aparecen casillas doradas, dejan de dar sol si las pierdes
+
+[S34_MEMORY_055_REVIEW2_NAME]
+T33-S7-7-RV2: Verdes e inmortales
+
+[S34_MEMORY_055_REVIEW2_DESC]
+Verdes e inmortales
+
+[S34_MEMORY_055_REVIEW2_MODE]
+Plan de escape
+
+[S34_MEMORY_055_REVIEW2_MODE_DESC]
+Usa a Raíz de escape para reubicar tus plantas
+
+[S34_MEMORY_056_REVIEW2_NAME]
+T33-S7-8-RV2: El Juego del Pulpo
+
+[S34_MEMORY_056_REVIEW2_DESC]
+El Juego del Pulpo
+
+[S34_MEMORY_056_REVIEW2_MODE]
+Pulpozombi
+
+[S34_MEMORY_056_REVIEW2_MODE_DESC]
+El Pulpozombi hace su entrada
+
+[S34_MEMORY_LEVEL_NAME_049]
+T33-S7-1: Escoltas de baile
+
+[S34_MEMORY_LEVEL_DESC_049]
+Escoltas de baile
+
+[S34_MEMORY_MODE_049]
+Purpurina
+
+[S34_MEMORY_MODE_DESC_049]
+La Zombi purpurina hace su aparición
+
+[S34_MEMORY_054_GOLD_ONLY_MODE_DESC]
+No cae sol del cielo ni puedes usar productores, solo casillas doradas que dejan de producir si las pierdas
+
+[S34_MEMORY_050_TWO_DRAGONROAR_MODE_DESC]
+Usa a Papa caliente para descongelar tus plantas
+
+[S34_MEMORY_052_RADIATION_MODE_DESC]
+Aparecen sombreros mágicos con plantas dentro; alerta de cristales radioactivos
+
+[S34_MEMORY_051_BRONZE_BOMB_NAME]
+T33-S7-3: Caos milenario
+
+[S34_MEMORY_051_BRONZE_BOMB_MODE]
+Bronce y pólvora
+
+[S34_MEMORY_051_BRONZE_BOMB_RULES]
+Derrota a los zombis de bronce mientras evitas que los barriles exploten
+
+[S34_MEMORY_056_ONMYOJI_NAME]
+T33-S7-8: Batalla de élite
+
+[S34_MEMORY_056_ONMYOJI_MODE]
+Onmyoji celestial
+
+[S34_MEMORY_056_ONMYOJI_RULES]
+Su abanico sopla ráfagas que impulsan zombis y liberan un tornado devastador
+
+[S34_MEMORY_LEVEL_NAME_BOSS_7]
+T33-S7: Onmyoji celestial
+
+[S34_MEMORY_LEVEL_DESC_BOSS_7]
+Onmyoji celestial
+
+[S34_W7_L9_CHERRY_KILL]
+Derrota a {NUMBER} zombis con Petacereza
+
+[S34_MEMORY_GLITTER_WARNING_049]
+Tip: elimina los zombis para romper el aura invencible
+
+[S34_MEMORY_050_SUPPORT_WARNING]
+Tip: toca a Muérdago misil y una casilla para disparar
+
+[S34_MEMORY_052_CHERRY_KILL]
+Derrota a {NUMBER} zombis con Petacereza
+
+[S34_MEMORY_051_TERRACOTTA_NAME]
+T33-S7-3: El Lado Oscuro
+
+[S34_MEMORY_051_TERRACOTTA_DESC]
+El Lado Oscuro
+
+[S34_MEMORY_051_TERRACOTTA_MODE]
+Convento taoísta
+
+[S34_MEMORY_051_TERRACOTTA_RULES]
+Los primeros taoístas potenciados convierten estatuas de terracota en mas taoístas
+
+[S34_MEMORY_053_SHROOM_KILL]
+Derrota a {NUMBER} zombis con Seta miedica
+
+[S34_MEMORY_053_COUNTER_NOTICE]
+Tip: usa los carros de mina para mover tus Lanzaguisantes primitivos
+
+[S34_MEMORY_054_FROZEN_MODE_DESC]
+El sol viene solo de casillas doradas; aparecen bloques de hielo con zombis dentro
+
+[S34_MEMORY_054_FROZEN_NOTICE]
+Tip: elimina los zombis congelados y ojo con las casillas doradas
+
+[S34_MEMORY_054_MIRROR_NOTICE]
+¡Espejos mágicos!
+
+[NEW_PVP_MATCH_CONFIRMING]
+Confirmando estado del emparejamiento, espera...
+
+[NEW_PVP_MATCH_CONFIRM_RETRY]
+No se pudo confirmar la partida. Toca para reintentar.
+
+[NEW_PVP_MATCH_WAITING]
+Buscando rival, espera un momento...
+
+[NEW_PVP_MATCH_RECOVERY_ENDED]
+No se pudo retomar la partida anterior. Vuelve a la sala doble para revisar el estado.
+
+[NEW_PVP_PRESTART_FAILED]
+Error al iniciar el combate. Sal y vuelve a buscar partida.
+
+[S34_MEMORY_LEVEL_NAME_060]
+T33-S8-4: Parqueadero lleno
+
+[S34_MEMORY_LEVEL_DESC_060]
+Parqueadero lleno
+
+[S34_060_MODE_NAME]
+¡Despeja el parqueo!
+
+[S34_060_MODE_DESC]
+Arrastra los autos y despeja el área para que Dave regrese a casa
+
+[NARRATIVE_S34_060_KLOTSKI_HINT_1]
+{NPC_ENTER:winnieicon}{SAY}Desliza los coches del tablero para empujar los neumáticos.
+
+[S34_MEMORY_LEVEL_NAME_BOSS_8]
+T33-S8: Maestro del colmillo
+
+[S34_MEMORY_LEVEL_DESC_BOSS_8]
+Maestro del colmillo
+
+[S34_058_ARMOR_NAME]
+T33-S8-2: Barrido implacable
+
+[S34_058_ARMOR_MODE]
+Armadura medieval
+
+[S34_058_ARMOR_RULES]
+Una armadura ataca plantas o zombis frente a ella, y se desplaza tras cada espadazo
+
+[S34_059_HAMSTER_NAME]
+T33-S8-3: A trompicones
+
+[S34_059_HAMSTER_DESC]
+A trompicones
+
+[S34_059_HAMSTER_MODE]
+Carreras de hámsters
+
+[S34_059_HAMSTER_MODE_DESC]
+Bolas de hámster, barriles y casillas turbo en un solo nivel
+
+[S34_MEMORY_059_HAMSTER_NOTICE]
+¡Casillas turbo!
+
+[S34_MEMORY_061_MANGO_NAME]
+T33-S8-5: Convergencia solar
+
+[S34_MEMORY_061_MANGO_MODE]
+Feria del mango
+
+[S34_MEMORY_061_MANGO_MODE_DESC]
+Usa los carros de mina para mover tus Mangólvoras
+
+[S34_MEMORY_061_MANGO_FOCUS_NOTICE]
+Tip: Dispersión concentrada de Mangólvora se activa de cerca
+
+[S34_MEMORY_061_MANGO_BUDGET_NOTICE]
+Tip: no cae sol, protege tus Mangólvoras
+
+[S34_MEMORY_063_PLUSHIE_NAME]
+T33-S8-7: Peluches del tianguis
+
+[S34_MEMORY_063_PLUSHIE_MODE]
+Girasol de peluche
+
+[S34_MEMORY_063_PLUSHIE_RULES]
+Gasta sol para agotar existencia y recuperar tus semillas, destruye los peluches para obtener sol
+
+[S34_MEMORY_063_PLUSHIE_GOAL]
+Destruye {GRID_ITEMS} peluches
+
+[S34_MEMORY_064_ROMAN_NAME]
+T33-S8-8: Duelo romano
+
+[S34_MEMORY_064_ROMAN_DESC]
+Duelo romano
+
+[S34_MEMORY_064_ROMAN_MODE]
+Coliseo y catapultas
+
+[S34_MEMORY_064_ROMAN_RULES]
+El Zomi ezcorpión te espera en el coliseo
+
+[S34_MEMORY_064_ROMAN_NOTICE]
+¡Zombi zcorpión en el coliseo!
+
+[S34_MEMORY_058_ARMOR_NOTICE]
+Tip: la armadura destroza plantas y zombis, ¡cuidado!
+
+[S34_MEMORY_058_ARMOR_LURE_NOTICE]
+Tip: agrupa zombis con Boniato y luego pon un señuelo al frente
+
+[S34_MEMORY_058_ARMOR_REAR_NOTICE]
+¡Nigromancia!
+
+[S34_MEMORY_058_ARMOR_CONTROL_NOTICE]
+Tip: ¡frénalos con Cebollas aturdidoras!
+
+[S34_MEMORY_058_ARMOR_UPPER_REAR_NOTICE]
+¡Nigromancia!
+
+[S34_MEMORY_058_ARMOR_LOWER_REAR_NOTICE]
+¡Nigromancia!
+
+[S34_MEMORY_058_ARMOR_GIANT_NOTICE]
+Tip: acaba los Zombistein con espadazos
+
+[S34_MEMORY_063_PLUSHIE_NOTICE]
+Tip: revienta peluches para ganar sol
+
+[S34_MEMORY_063_PLUSHIE_UNLOCK_NOTICE]
+Tip: gasta sol para agotar los peluches
+
+[S34_MEMORY_057_SUN_NAME]
+T33-S8-2: Arsenal solar
+
+[S34_MEMORY_057_SUN_MODE]
+Bombas solares
+
+[S34_MEMORY_057_SUN_MODE_DESC]
+Sobrevive mientras caen bombas del cielo
+
+[S34_MEMORY_057_SUN_NOTICE]
+Tip: espera a que el sol aterrice para recogerlo
+
+[S34_MEMORY_057_SUN_KILL_GOAL]
+Derrota a 20 zombis con Hierba lupa
+
+[S34_MEMORY_062_IMPS_NAME]
+A la Mesa de los Niños
+
+[S34_MEMORY_062_IMPS_MODE]
+Túnel de Gulliver
+
+[S34_MEMORY_062_IMPS_RULES]
+1. Los zombis pequeños se vuelven gigantes y viceversa.
+2. Reduce los proyectiles, los cuales, hacen menos daño.
+
+[S34_MEMORY_058_BALLET_NOTICE]
+¡Hora de ballet!
+
+[S34_MEMORY_062_CRUISER_SUN_RULE]
+El crucero despliega Zombiditos fans; destruirlo suelta sol
+
+[S35_MEMORY_HARD_NAME_009]
+T34-D-09: Sub zero
+
+[S35_MEMORY_HARD_DESC_009]
+Sub zero
+
+[S35_MEMORY_HARD_MODE_009]
+Hielo extremo
+
+[S35_MEMORY_HARD_MODE_DESC_009]
+Solo puedes elegir plantas de hielo. Las pociones congelan a los zombis y los Trogloditas empujan los bloques de hielo.
+
+[S35_H02_SNOWBALL_NAME]
+¡Ni Se Te Ocurra Acercarte!
+
+[S35_H02_SNOWBALL_DESC]
+¡Ni Se Te Ocurra Acercarte!
+
+[S35_H02_SNOWBALL_MODE]
+Guerra de Bolas de Nieve
+
+[S35_H02_SNOWBALL_RULE]
+Los disparos y los Zombis Tofu empujan la bola de nieve hacia la derecha.
+
+[S35_H02_SNOWBALL_ADVICE]
+Los zombis enemigos empujarán la bola de nieve hacia la izquierda.
+
+[S35_MEMORY_H04_NAME]
+Pequeños pero Matones
+
+[S35_MEMORY_H04_MODE]
+Mutador de Zombis
+
+[S35_MEMORY_H04_RULES]
+La máquina transforma al azar a los zombis pequeños que entran y solo recibe daño mientras procesa.
+
+[S35_H3_WITCH_NAME]
+Solo Ida, Sin Devoluciones
+
+[S35_H3_WITCH_DESC]
+Solo Ida, Sin Devoluciones
+
+[S35_H3_WITCH_MODE]
+Transporte de Ranas
+
+[S35_H3_WITCH_MODE_DESC]
+La bruja se detiene y lanza un único hechizo que convierte en rana a Bonk Choy, Bocadragón o Nuez; dale un nutriente a Apisonaflor para cortar el traslado.
+
+[S35_H1_ASSASSIN_NAME]
+¡Nos Robaron la Retaguardia!
+
+[S35_H1_ASSASSIN_DESC]
+¡Nos Robaron la Retaguardia!
+
+[S35_H1_ASSASSIN_MODE]
+Daga Oculta
+
+[S35_H1_ASSASSIN_MODE_DESC]
+Al perder su mapa, el asesino se teletransporta al fondo de su fila y ataca hacia la derecha.
+
+[S35_H1_ASSASSIN_KILLS]
+Derrota a {NUMBER} zombis con {NAME}
+
+[S35_H1_ASSASSIN_CART_RULE]
+Desliza la vagoneta para cubrir cada fila y protege a la Repetidora Bidireccional que va encima.
+
+[S35_H1_ASSASSIN_POLE_RULE]
+El Zombi Saltador de Pértiga salta plantas bajas y puede lanzar su pértiga tras perder un brazo.
+
+[S35_N41_OUTER_BEND_NAME]
+Por el Exterior de la Curva
+
+[S35_N41_OUTER_BEND_MODE]
+Pista Direccional
+
+[S35_N41_OUTER_BEND_MODE_DESC]
+Los zombis en la carretera siguen el sentido de las flechas. No se puede plantar sobre el asfalto.
+
+[S35_MEMORY_N08_V3_MODE]
+Refuerzos de Tumba
+
+[S35_MEMORY_N08_V3_RULES]
+Destruir lápidas libera Zombis Caracubo; las que queden en pie invocan Zombis Lectores y Caballeros.
+
+[S35_MEMORY_N48_NAME]
+Mira a la Izquierda Antes de Romper
+
+[S35_MEMORY_N48_V3_MODE]
+Refuerzos de Tumba
+
+[S35_MEMORY_N48_V3_RULES]
+Destruir lápidas libera Zombis Caracubo; las que queden en pie invocan Zombis Lectores y Caballeros.
+
+[S35_MEMORY_N48_V4_MODE]
+Legión Oscura de las Tumbas
+
+[S35_MEMORY_N48_V4_RULES]
+Romper lápidas libera Bufones; dejarlas invoca Magos y Zombisteins Oscuros. La caballería carga por oleadas y las lápidas iniciales con nutrientes sirven de emergencia.
+
+[S35_MEMORY_N48_V4_SUMMON]
+¡Las lápidas tiemblan, están brotando Magos!
+
+[S35_MEMORY_N48_V4_GIANT]
+¡Las lápidas intactas invocaron a un Zombistein Oscuro!
+
+[S35_MEMORY_N046_ROCKET_NAME]
+¿A Quién Le Toca Subir?
+
+[S35_MEMORY_N046_ROCKET_DESC]
+¿A Quién Le Toca Subir?
+
+[S35_MEMORY_N046_ROCKET_MODE]
+Carrera Espacial
+
+[S35_MEMORY_N046_ROCKET_MODE_DESC]
+Las plantas cósmicas embarcan y salen disparadas como misiles; si un zombi roba el cohete, irrumpe en tu retaguardia. Solo tienes tres Nueces al inicio.
+
+[S35_N46_SURFTIDE_NAME]
+Espera a Que Suelte la Tabla
+
+[S35_N46_SURFTIDE_DESC]
+Espera a Que Suelte la Tabla
+
+[S35_N46_SURFTIDE_MODE]
+Marea y Tablas de Surf
+
+[S35_N46_SURFTIDE_RULES]
+La marea alta permite a los surfistas desembarcar muy adentro; los pescadores atraen tus plantas. Usa Nenúfares en el agua; solo cuentan para el objetivo las tablas clavadas en tierra.
+
+[S35_N46_SURFTIDE_W1]
+¡Espera a que los surfistas pisen tierra y claven sus tablas antes de destruirlas!
+
+[S35_N46_SURFTIDE_W3]
+¡La próxima marea llega a la columna 5 y un pescador tirará desde la fila superior!
+
+[S35_N46_SURFTIDE_W4]
+¡Pescador en la fila 2! Acaba con él rápido para proteger la línea tras las tablas.
+
+[S35_N46_SURFTIDE_W5]
+¡Viene un pescador en la fila 4! En la siguiente oleada bajará la marea hasta la columna 7.
+
+[S35_N46_SURFTIDE_W6]
+¡Bajó la marea! Reconstruye la orilla antes de que vuelva a subir el agua.
+
+[S35_N46_SURFTIDE_W7]
+¡Pescador en la fila 3! La próxima marea volverá a subir hasta la columna 5.
+
+[S35_N46_SURFTIDE_W8]
+¡Sube la marea otra vez! Un pescador de la fila 1 está jalando tus plantas.
+
+[S35_N46_SURFTIDE_W9]
+¡Pescador en la fila 5! Limpia las tablas clavadas y aguanta el último asalto.
+
+[S35_MEMORY_H03_NAME]
+Resurrección Impura
+
+[S35_MEMORY_H03_V4_MODE]
+Refuerzos de Tumba
+
+[S35_MEMORY_H03_V4_RULES]
+Destruir lápidas con cadáveres libera Bufones, pero dejarlas en pie invoca refuerzos.
+
+[S35_MEMORY_H03_V4_SUMMON]
+¡Las lápidas tiemblan, están brotando Magos!
+
+[S35_MEMORY_H03_V4_GIANT]
+¡Las lápidas intactas invocaron a un Zombistein Oscuro!
+
+[S35_MEMORY_H005_ROCKET_NAME]
+¿A Quién Le Toca Subir?
+
+[S35_MEMORY_H005_ROCKET_DESC]
+¿A Quién Le Toca Subir?
+
+[S35_MEMORY_H005_ROCKET_MODE]
+Carrera Espacial
+
+[S35_MEMORY_H005_ROCKET_MODE_DESC]
+Cuando el cohete aterrice, cárgalo con plantas cósmicas para bombardear primero a los zombis más a la izquierda; si lo captura un zombi, saltará a tu retaguardia.
+
+[S35_MEMORY_H007_MIRROR_NAME]
+Los Espejos de la Dama Roja
+
+[S35_MEMORY_H007_MIRROR_DESC]
+Los Espejos de la Dama Roja
+
+[S35_MEMORY_H007_MIRROR_MODE]
+Relevo de Espejos
+
+[S35_MEMORY_H007_MIRROR_MODE_DESC]
+Tanto zombis como ciertos proyectiles atraviesan los espejos mágicos para cambiar de fila.
+
+[S35_MEMORY_H008_JUGGLER_NAME]
+¡Atrás! ¡Atrás! ¡Atrás!
+
+[S35_MEMORY_H008_JUGGLER_MODE]
+Zombi Bufón Élite
+
+[S35_MEMORY_H008_JUGGLER_RULES]
+El Bufón Élite absorbe periódicamente los proyectiles devolvibles de todo el patio y no cambia de fila si está vacío.
+
+[S35_MEMORY_H008_JUGGLER_NOTICE]
+Rebota gran variedad de disparos mientras hace malabares; elige bien tus plantas y deja sitio para los zombis que trae la ventisca.
+
+[S35_H16_QUEEN_NAME]
+Trono Helado
+
+[S35_H16_QUEEN_DESC]
+Trono Helado
+
+[S35_H16_QUEEN_MODE]
+Tormenta Ártica
+
+[S35_H16_QUEEN_RULE]
+La tormenta de arena helada trae zombis y cubre de escarcha las plantas a su paso.
+
+[S35_H16_QUEEN_GUARD_RULE]
+En este nivel los guardias reciben el cuádruple de daño de plantas.
+
+[S35_H16_QUEEN_ESCAPE_RULE]
+Al escapar, la Reina Blanca invoca caballería y cambia de guardia.
+
+[S35_MEMORY_H008_CHRISTMAS_MODE]
+Tormenta artica
+
+[S35_MEMORY_H008_CHRISTMAS_RULES]
+La tormenta helada trae zombis y cubre de escarcha las plantas a su paso.
+
+[S35_MEMORY_H008_CHRISTMAS_NOTICE]
+El Bufón Élite devuelve proyectiles.
+
+[S35_H16_QUEEN_BATTLE_RULE]
+Derriba al guardia para poder atacar a la Reina Blanca.
+
+[S35_H15_SHADOW_NAME]
+¡A la Luna Le Salieron Patas!
+
+[S35_H15_SHADOW_DESC]
+¡A la Luna Le Salieron Patas!
+
+[S35_H15_SHADOW_MODE]
+Hechizo Lunar
+
+[S35_H15_SHADOW_MODE_DESC]
+La bruja transforma a Flor Lunar en una rana que salta a la derecha y corta el potenciación sombría.
+
+[S35_H15_SHADOW_RULE]
+Tras derrotar a la bruja, Flor Lunar necesita un hueco libre cerca de la rana para recuperarse.
+
+[S35_MEMORY_H014_ZCORP_NAME]
+Prohibido Correr en Recepción
+
+[S35_MEMORY_H014_ZCORP_DESC]
+Prohibido Correr en Recepción
+
+[S35_MEMORY_H014_ZCORP_MODE]
+Tras el Choque
+
+[S35_MEMORY_H014_ZCORP_MODE_DESC]
+Al chocar contra una planta, la silla de oficina lanza al piloto directo hacia tu casa.
+
+[S35_MEMORY_H014_ZCORP_SUPPLY]
+Solo puede haber un máximo de dos Bonk Choy entre el tablero y la cinta transportadora.
+
+[S35_MEMORY_H014_ZCORP_CONSULTANT]
+La Consultora empuja a los empleados cercanos hacia tu casa y hacia las filas vecinas.
+
+[S35_H1_BARRACKS_MODE]
+Cuartel General
+
+[S35_H1_BARRACKS_MODE_DESC]
+Destruye los barracones que generan tropas sin parar para ganar el combate.
+
+[S35_H1_BARRACKS_RULE]
+Al perder su mapa, el asesino rodea hasta el fondo y ataca hacia la derecha.
+
+[S35_H6_ROAD_PRESSURE_MODE]
+Desvío Vial
+
+[S35_H6_ROAD_PRESSURE_DESC]
+Los zombis giran siguiendo las flechas de la carretera; no se puede plantar en el camino.
+
+[S35_MEMORY_H005_ROCKET_SUPPLY]
+El suministro de Guisante Cósmico se pausa si hay dos entre tablero y cinta; desentierra uno si te quedas sin espacio.
+
+[S35_MEMORY_H005_ROCKET_TARGET]
+El cohete apunta a objetivos de todo el mapa, no solo de su fila; espera a que caiga el primer misil antes de cargar otro.
+
+[S35_H14_FORMATION_NAME]
+¿Qué Fila Cubres Cuando Sopla el Viento?
+
+[S35_H14_FORMATION_DESC]
+¿Qué Fila Cubres Cuando Sopla el Viento?
+
+[S35_H14_FORMATION_MODE]
+Formación Defensiva Subterránea
+
+[S35_H14_FORMATION_RULE]
+Los torbellinos desvían los guisantes que cruzan el núcleo. Abre el plano espiritual para que Chile Fantasma dañe la formación de cerca.
+
+[S35_H14_FORMATION_ADVICE]
+Los torbellinos frenan los guisantes en el centro. Usa Loto Sombrío para abrir el plano espiritual y deja que Chile Fantasma ataque cuerpo a cuerpo.
+
+[S35_H05_SURFTIDE_NAME]
+Espera a Que Suelte la Tabla
+
+[S35_H05_SURFTIDE_DESC]
+Espera a Que Suelte la Tabla
+
+[S35_H05_SURFTIDE_MODE]
+Marea y Tablas de Surf
+
+[S35_H05_SURFTIDE_RULES]
+La marea alta deja desembarcar a los surfistas dentro de tus líneas, mientras los pescadores arrastran tus plantas al agua.
+
+[S35_H05_SURFTIDE_W1]
+Solo cuentan para el objetivo las tablas de surf clavadas en tierra.
+
+[S35_H14_TOWER_NAME]
+¿A Quién Espera Esta Torre?
+
+[S35_H14_TOWER_DESC]
+¿A Quién Espera Esta Torre?
+
+[S35_H14_TOWER_MODE]
+Torre Devorazombis
+
+[S35_H14_TOWER_RULE]
+Los Caracubos blindados solo van por las filas 2 y 4. Toca una Torre libre para atrapar zombis de su casilla y de las adyacentes a izquierda y derecha.
+
+[S35_H14_TOWER_ADVICE]
+¡Espera a que se acerquen los Caracubos blindados antes de tocar la Torre! Puedes atrapar dos a la vez y cambiar de planta mientras los digiere.
+
+[S35_H14_GHOSTBELT_NAME]
+La Cinta Embrujada 2
+
+[S35_H14_GHOSTBELT_DESC]
+La Cinta Embrujada 2
+
+[S35_H14_GHOSTBELT_MODE]
+Visitantes del Más Allá
+
+[S35_H14_GHOSTBELT_RULE]
+Loto Sombrío abre el plano espiritual; Chile Fantasma devuelve a los hombres lobo a su forma normal.
+
+[S35_H14_GHOSTBELT_SPIRIT_HINT]
+Planta Loto Sombrío cuando salgan espectros y ten cuidado con los fuegos fatuos borrachos.
+
+[S35_H14_GHOSTBELT_GOAL_KILLS]
+Elimina al menos 12 zombis con Chile Fantasma
+
+[S35_MEMORY_HARD_NAME_04]
+¡Link, Deja de Romper Jarrones!
+
+[S35_MEMORY_HARD_MODE_013]
+Rompejarrones
+
+[S35_MEMORY_HARD_MODE_DESC_013]
+Rompe los jarrones y derrota a los zombis
+
+[S35_MEMORY_HARD_NAME_016]
+¡Préstame la Tarea para Copiar!
+
+[S35_MEMORY_HARD_MODE_016]
+Calco Botánico
+
+[S35_MEMORY_HARD_MODE_DESC_016]
+Planta las especies indicadas siguiendo las siluetas del suelo para ganar.
+
+[S35_H06_COPY_RULE]
+Calabaza no frena los pulpos; si Apisonaflor se gasta al atacar, también cuenta como baja.
+
+[S35_MEMORY_HARD_NAME_010]
+Química Pura y Dura
+
+[S35_MEMORY_HARD_MODE_010]
+Poción Venenosa
+
+[S35_MEMORY_HARD_MODE_DESC_010]
+Solo puedes elegir plantas venenosas. Las pociones envenenan a los zombis que las beben.
+
+[S35_MEMORY_HARD_NAME_011]
+¡Prenderé Fuego al Océano!
+
+[S35_MEMORY_HARD_MODE_011]
+Poción Ígnea
+
+[S35_MEMORY_HARD_MODE_DESC_011]
+Solo puedes elegir plantas de fuego. Las pociones prenden fuego a los zombis que las beben.
+
+[S35_MEMORY_HARD_NAME_015]
+¡Renuncio a Mi Humanidad!
+
+[S35_MEMORY_HARD_MODE_015]
+Yo, Zombi
+
+[S35_MEMORY_HARD_MODE_DESC_015]
+Envía zombis para devorar todas las plantas del tablero.
+
+[S35_MEMORY_HARD_NAME_012]
+Qué Solitaria Es la Invencibilidad
+
+[S35_MEMORY_HARD_MODE_012]
+Poción de Invulnerabilidad
+
+[S35_MEMORY_HARD_MODE_DESC_012]
+Las pociones vuelven invencibles a los zombis; usa Patata Levitadora para contrarrestarlo.
+
+[S35_H06_MEME_TITLE]
+Rey del Derrape
+
+[S35_H15_MEME_TITLE]
+Era Glacial
+
+[S35_N06_SNOW_LAND_NAME]
+Dame un Metro Cuadrado
+
+[S35_N06_MODE_NAME]
+Despeje en la Nieve
+
+[S35_N06_MODE_DESC]
+Solo queda una casilla central; usa nutrientes para abrir espacio y derriba rápido los farolillos voladores antes de que caigan y prendan fuego.
+
+[S35_N06_OPENING_HINT]
+¡Dale un nutriente a tu primera planta para abrirte hueco!
+
+[S35_N06_FLANK_HINT]
+Mineros por detrás y pulpos bloqueando: ¡deja espacio para relevar defensas!
+
+[S35_N06_DESTROY_SNOW]
+Destruye {GRID_ITEMS} muñecos de nieve
+
+[S35_N07_GRAVE_TRIAL_NAME]
+Fiesta en el Cementerio
+
+[S35_N07_GRAVE_TRIAL_DESC]
+Fiesta en el Cementerio
+
+[S35_N07_GRAVE_TRIAL_MODE]
+Plaga de Lápidas
+
+[S35_N07_GRAVE_TRIAL_RULE]
+Las lápidas brotan sin parar y sueltan zombis.
+
+[S35_N07_GRAVE_TRIAL_NOTICE]
+Comepiedras elimina las lápidas recién salidas.
+
+[S35_N06_LANTERN_HINT]
+¡Los farolillos entran por el centro, derríbalos pronto para evitar incendios!
+
+[S35_N07_LATE_MUSHROOM_RULE]
+Petaseta adulta explota al recibir daño letal; toca Seta Congelada cuando esté lista para congelar.
+
+[S35_H15_SNOW_MODE]
+Oro bajo la Nieve
+
+[S35_H15_SNOW_MODE_DESC]
+Despeja obstáculos para activar las casillas doradas; si las pierdes, dejan de dar sol.
+
+[S35_H15_SNOW_OPENING_HINT]
+Si una casilla dorada pierde su planta, no volverá a generar sol.
+
+[S35_H15_QIGONG_HINT]
+El Zombi Qi Gong atrae tus plantas hacia él.
+
+[S35_H15_LANTERN_HINT]
+Los farolillos encienden hogueras al caer; no se puede plantar sobre el fuego.
+
+[S35_H15_CLOCKWORK_HINT]
+El Zombistein Cascanueces es inmune al control mientras embiste.
+
+[S35_H15_DESTROY_SNOW]
+Destruye {GRID_ITEMS} muñecos de nieve
+
+[S35_N06_REGROWTH_NAME]
+Brote Eterno
+
+[S35_N06_REGROWTH_DESC]
+Brote Eterno
+
+[S35_N06_REGROWTH_MODE]
+Rebrote Aleatorio
+
+[S35_N06_REGROWTH_RULE]
+Al caer una planta deja una semilla que bloquea la casilla hasta brotar como una especie aleatoria.
+
+[S35_N06_REGROWTH_HINT]
+El objetivo "Congelar" cuenta efectos de frío; toca Nuez Cósmica para moverla a un hueco libre.
+
+[S35_W01_V21_L3_PROSPECTOR_KILL]
+Derrota a {NUMBER} Zombis Buscadores de Oro
+
+[S35_N8_MOON_WITCH_MODE]
+Hechizo Lunar
+
+[S35_N8_MOON_WITCH_DESC]
+La bruja solo convierte en rana a Flor Lunar.
+
+[S35_W01_V21_L1_NAME]
+El Credo del Apio
+
+[S35_W01_V21_L1_DESC]
+El Credo del Apio
+
+[S35_W01_V21_L1_KILL]
+Derrota a {NUMBER} zombis con {NAME}
+
+[S35_W01_V21_L1_MODE_NAME]
+Golpe por la Espalda
+
+[S35_W01_V21_L1_MODE_DESC]
+Apio Furtivo ataca únicamente por la espalda a los zombis.
+
+[S35_W01_V21_L2_NAME]
+Al Cocodrilo Le Gusta el Baño
+
+[S35_W01_V21_L2_DESC]
+Al Cocodrilo Le Gusta el Baño
+
+[S35_W01_V21_L2_MODE_NAME]
+Anfibio
+
+[S35_W01_V21_L2_MODE_DESC]
+Guacadrilo necesita un Nenúfar en el agua para poder disparar.
+
+[S35_W01_V21_L3_NAME]
+Giro Sorpresa
+
+[S35_W01_V21_L3_DESC]
+Giro Sorpresa
+
+[S35_W01_V21_L3_KILL]
+Derrota a {NUMBER} zombis con {NAME}
+
+[S35_W01_V21_L3_MODE_NAME]
+Visitas por Atrás
+
+[S35_W01_V21_L3_MODE_DESC]
+Los Buscadores de Oro saltan al fondo y Bipartidora dispara hacia atrás.
+
+[S35_W01_V21_L4_NAME]
+Nueces Furiosas
+
+[S35_W01_V21_L4_DESC]
+Nueces Furiosas
+
+[S35_W01_V21_L4_MODE_NAME]
+Bolos de Nuez
+
+[S35_W01_V21_L4_MODE_DESC]
+Las Nueces comunes rebotan hacia filas vecinas tras impactar.
+
+[S35_W01_V21_L6_NAME]
+Minero del Oro
+
+[S35_W01_V21_L6_DESC]
+Minero del Oro
+
+[S35_W01_V21_L6_CLEAR]
+Destruye {GRID_ITEMS} lápidas solares
+
+[S35_W01_V21_L6_KILL]
+Derrota a {NUMBER} zombis con {NAME}
+
+[S35_W01_V21_L6_MODE_NAME]
+Tumbas Doradas
+
+[S35_W01_V21_L6_MODE_DESC]
+Destruir lápidas solares te otorga sol.
+
+[S35_W01_V21_L7_NAME]
+Súper Fontanero
+
+[S35_W01_V21_L7_DESC]
+Súper Fontanero
+
+[S35_W01_V21_L7_KILL]
+Derrota a {NUMBER} zombis con {NAME}
+
+[S35_W01_V21_L7_MINE_KILL]
+Derrota a {NUMBER} zombis con {NAME}
+
+[S35_W01_V21_L7_MODE_NAME]
+Atajo por las Tuberías
+
+[S35_W01_V21_L7_MODE_DESC]
+Los zombis pequeños usan las tuberías para tomar atajos.
+
+[S35_W01_V21_L8_NAME]
+Monte Myoboku
+
+[S35_W01_V21_L8_DESC]
+Monte Myoboku
+
+[S35_W01_V21_L7_HINT]
+Tapa las salidas de tubería con Seta Plana para frenar a los zombis.
+
+[S35_W01_BOSS_NAME]
+Incursión Aérea Perdida
+
+[S35_W01_BOSS_DESC]
+Incursión Aérea Perdida
+
+[S35_N11_SEWER_NAME]
+Las Aventuras de Seta Ojo Grande
+
+[S35_N11_SEWER_DESC]
+Las Aventuras de Seta Ojo Grande
+
+[S35_N11_SEWER_MODE]
+Laberinto de Alcantarillas
+
+[S35_N11_SEWER_MODE_DESC]
+Las alcantarillas cambian de fila a los zombis.
+
+[S35_N11_SEWER_KILL]
+Elimina al menos {NUMBER} zombis con {NAME}
+
+[S35_N11_SEWER_AIM]
+El impacto de Lanzaplátanos es fijo; cuando un zombi baje al túnel, apunta a su siguiente salida.
+
+[S35_N09_PUDDLE_NAME]
+Respiración del Agua
+
+[S35_N09_PUDDLE_DESC]
+Respiración del Agua
+
+[S35_N09_PUDDLE_MODE]
+Impulso Acuático
+
+[S35_N09_PUDDLE_MODE_DESC]
+Si el globo de agua de Pera Pato cruza dos charcos seguidos, arrastra zombis pequeños y medianos.
+
+[S35_N09_PUDDLE_KEEP]
+Las plantas acuáticas evitan que los charcos se sequen.
+
+[S35_N09_PUDDLE_LANES]
+Cruzar dos charcos seguidos permite al globo de agua barrer zombis pequeños y medianos.
+
+[S35_N10_SEED_NAME]
+Ojiva de Coco
+
+[S35_N10_SEED_DESC]
+Ojiva de Coco
+
+[S35_N10_SEED_MODE]
+Lluvia de Semillas
+
+[S35_N10_SEED_MODE_DESC]
+Las cartas que caen del cielo se plantan gratis, pero desaparecen si tardas mucho.
+
+[S35_N10_SEED_KILL]
+Elimina al menos {NUMBER} zombis con {NAME}
+
+[S35_N13_MAYBEE_NAME]
+Caballero de la Colmena
+
+[S35_N13_MAYBEE_DESC]
+Caballero de la Colmena
+
+[S35_N13_MAYBEE_MODE]
+Enjambre Eléctrico
+
+[S35_N13_MAYBEE_MODE_DESC]
+Las abejas se potencian al atravesar a Junco Eléctrico.
+
+[S35_N13_MAYBEE_CHARGE_HINT]
+Las abejas se potencian al pasar por Junco Eléctrico.
+
+[S35_N13_MAYBEE_CART_HINT]
+Mover la vagoneta no interrumpe la persecución de las abejas ya lanzadas.
+
+[S35_N12_WHACK_NAME]
+¿Nunca Viste un Diamante Así? ¡Es Tuyo!
+
+[S35_N12_WHACK_DESC]
+¿Nunca Viste un Diamante Así? ¡Es Tuyo!
+
+[S35_N12_WHACK_MODE]
+Protege los Girasoles
+
+[S35_N12_WHACK_MODE_DESC]
+Pierdes si muere cualquiera de los Girasoles marcados.
+
+[S35_N12_WHACK_ICEBURG_HINT]
+Lechuga Iceberg congela todo el tablero.
+
+[S35_N16_THUNDER_NAME]
+Soldado Tesla
+
+[S35_N16_THUNDER_MODE]
+Transmisión Eléctrica
+
+[S35_N16_THUNDER_MODE_DESC]
+La carga eléctrica de las tormentas salta entre plantas adyacentes.
+
+[S35_N16_RAIL_HINT]
+Desliza la vagoneta para cambiar de fila; si se agota la energía temporal, pierdes.
+
+[S35_N11_SEWER_DRUNKARD]
+El Zombi Borracho cambia de fila solo y escupe licor; fíjate bien dónde aparece antes de disparar.
+
+[S35_N11_SEWER_TORCH]
+El Monje Antorcha quema plantas al acercarse; apunta con antelación o deja minas preparadas.
+
+[S35_N14_NIGHT_CLEANER_NAME]
+Muestre Su Bola de Papel
+
+[S35_N14_NIGHT_CLEANER_DESC]
+Muestre Su Bola de Papel
+
+[S35_N14_NIGHT_CLEANER_MODE]
+Bloqueo de Papel
+
+[S35_N14_NIGHT_CLEANER_MODE_DESC]
+La impresora atrapa plantas en bolas de papel; destrúyelas para liberarlas.
+
+[S35_N15_RETURN_NAME]
+Devoluciones al Remitente
+
+[S35_N15_RETURN_DESC]
+Devoluciones al Remitente
+
+[S35_N15_RETURN_MODE]
+Atrapa y Devuelve
+
+[S35_N15_RETURN_MODE_DESC]
+Enredadera Milenaria atrapa y devuelve los peces globo ninja, pausando sus disparos normales mientras maniobra.
+
+[S35_N15_CART_NAME]
+Empuje Divino
+
+[S35_N15_CART_DESC]
+Empuje Divino
+
+[S35_N15_CART_MODE]
+Vagoneta Reflectora
+
+[S35_N15_CART_MODE_DESC]
+Desliza la vagoneta con Enredadera Milenaria para bloquear y devolver proyectiles zombis.
+
+[S35_N15_CART_PROTECT_HINT]
+Pierdes si cae cualquiera de los Girasoles marcados.
+
+[S35_W02_BOSS_NAME]
+Fuego Cruzado en la Nieve
+
+[NARRATIVE_MEMORY_FALLBACK_UPDATE_WARNING_1]
+{NPC_ENTER:winnieicon}{SAY}Entraste en un nivel de respaldo. Puede que la actualización en caliente fallara o que tu versión del juego esté desactualizada.
+
+[NARRATIVE_MEMORY_FALLBACK_UPDATE_WARNING_2]
+{SAY}Actualiza el juego a la última versión y vuelve a intentarlo.
+
+[S35_N19_DARK_NAME]
+Guisante Infiltrado
+
+[S35_N19_DARK_DESC]
+Guisante Infiltrado
+
+[S35_N19_DARK_MODE]
+Zombotánica
+
+[S35_N19_DARK_PREVIEW]
+Los zombis también disparan guisantes contra tus plantas.
+
+[S35_N21_GRAVITY_NAME]
+Gravedad Desequilibrada
+
+[S35_N21_GRAVITY_DESC]
+Gravedad Desequilibrada
+
+[S35_N21_GRAVITY_MODE]
+Hipergravedad y Desembarco
+
+[S35_N21_GRAVITY_MODE_DESC]
+La hipergravedad aplasta por turnos las columnas 7–9, 4–6 y 1–3, paralizando plantas e impidiendo usar nutrientes o pala; además caen Zombiditos Bicho en las columnas 4–6, ¡reparte tus defensas!
+
+[S35_N21_ORBITAL_DROP_WARNING]
+¡Zombiditos Bicho cayendo del cielo! ¡Ojo a las columnas 4 a 6!
+
+[S35_N20_CAMEL_NAME]
+Rápidos y Cartosos
+
+[S35_N20_CAMEL_DESC]
+Rápidos y Cartosos
+
+[S35_N20_CAMEL_MODE]
+Parejas en Movimiento
+
+[S35_N20_CAMEL_MODE_DESC]
+Toca símbolos iguales para emparejarlos; las casillas flecha hacen que los camellos cambien de fila.
+
+[S35_N20_CAMEL_WIN_NAME]
+Alzarse con la Victoria
+
+[S35_N20_CAMEL_WIN_DESC]
+Gana este minijuego.
+
+[S35_N21_BLADE_NAME]
+Los Tiempos Han Cambiado, Señor
+
+[S35_N21_BLADE_DESC]
+Los Tiempos Han Cambiado, Señor
+
+[S35_N21_BLADE_MODE]
+Parada de Espada
+
+[S35_N21_BLADE_MODE_DESC]
+El espadachín bloquea proyectiles al caminar, pero queda expuesto al lanzar su tajo.
+
+[S35_N24_HEALER_NAME]
+Vacaciones en Roma
+
+[S35_N24_HEALER_DESC]
+Vacaciones en Roma
+
+[S35_N24_HEALER_MODE]
+Estandarte Protector
+
+[S35_N24_HEALER_MODE_DESC]
+El legionario protege a zombis cercanos mientras lleva el estandarte; cuando cae, Magnetoseta puede robarlo.
+
+[S35_N23_ROCKET_NAME]
+Embarque con Guisantes
+
+[S35_N23_ROCKET_DESC]
+Embarque con Guisantes
+
+[S35_N23_ROCKET_MODE]
+Carrera Espacial
+
+[S35_N23_ROCKET_MODE_DESC]
+El cohete limpia la planta al aterrizar; mete Guisante Cósmico para consumirlo y bombardear, o si sube un zombi asaltará la columna 2 al azar. Algunos zombis brotan en columnas 4 a 7.
+
+[S35_N23_ROCKET_NOTICE_1]
+Espera a que el cohete aterrice firme antes de meter Guisante Cósmico; la planta se consumirá.
+
+[S35_N23_ROCKET_NOTICE_2]
+¡El suelo tiembla! Cuidado con las emboscadas internas.
+
+[S35_N23_ROCKET_NOTICE_3]
+Espera a que el cohete se estabilice antes de plantar Guisante Cósmico; la planta será consumida.
+
+[S35_N23_ROCKET_NOTICE_9]
+Los Gemelos Supernova asimilan plantas vecinas y lanzan Zombiditos a tu retaguardia.
+
+[S35_N17_BOX_NAME]
+Un Nutriente para Todos
+
+[S35_N17_BOX_DESC]
+Un Nutriente para Todos
+
+[S35_N17_BOX_MODE]
+Cajas de Resonancia
+
+[S35_N17_BOX_PREVIEW]
+Dar nutrientes a una caja activa el nutriente de las plantas en 3×3; gasta energía al plantar (-1 % extra por planta) y pierdes si se agota.
+
+[S35_N17_BOX_SMOKE]
+Cada caja necesita su propio nutriente para activar a las plantas de su alrededor.
+
+[S35_N18_LONGMA_NAME]
+Espíritu de Dragón
+
+[S35_N18_LONGMA_DESC]
+Espíritu de Dragón
+
+[S35_N18_LONGMA_MODE]
+Apilamiento y Rescate
+
+[S35_N18_LONGMA_MODE_DESC]
+Los pulpos bloquean todo el grupo de plantas de su casilla; rompe el pulpo para liberarlas.
+
+[S35_N18_LONGMA_NOTICE_PAIR]
+Tip: Loto blanco y Kiwimono pueden compartir casilla
+
+[S35_N18_LONGMA_NOTICE_RESCUE]
+El pulpo bloquea toda la pila; usa potencia de fuego libre para romperlo.
+
+[S35_N18_LONGMA_NOTICE_STOP]
+La cinta dejó de traer cartas nuevas, pero aún puedes usar las que tienes.
+
+[S35_N18_LONGMA_V2_MODE]
+Casillas Potenciadoras
+
+[S35_N18_LONGMA_V2_PREVIEW]
+Las casillas potenciadoras eliminan plantas al aparecer y prohíben plantar encima.
+
+[S35_N18_LONGMA_V2_OPEN]
+Las columnas 8 y 9 barrerán plantas y prohibirán plantar; Perita Amarilla solo hace efecto al ser comida.
+
+[S35_N18_LONGMA_V2_ALOE]
+Llegan los Aloe Sanadores: cubre con sus curas a tus Nueces y atacantes, y pon Peritas Amarillas aparte al frente como cebo.
+
+[S35_N18_LONGMA_V2_FLY]
+Los restos de naves derribadas aplastan tus plantas al caer.
+
+[S35_N18_LONGMA_V2_PAIR]
+Kiwimono puede apilarse junto a Loto blanco
+
+[S35_N18_LONGMA_V2_SPEED]
+Solo cuentan para el objetivo de casillas los zombis derrotados antes de que acabe su aceleración.
+
+[S35_N18_LONGMA_V2_IMMUNE]
+No puedes transformar enemigos inmunes al control; derrotarlos mientras solo tienen inmunidad no suma puntos.
+
+[S35_N18_LONGMA_V2_BRONZE]
+¡Llega el Coloso de Bronce! Sus golpes aplastan plantas rápido; concentra el fuego y guarda Nueces de repuesto.
+
+[S35_N23_GRAVITY_NAME]
+Fuerza de Gravedad
+
+[S35_N23_GRAVITY_DESC]
+Fuerza de Gravedad
+
+[S35_N23_GRAVITY_MODE]
+Cambio gravitatorio
+
+[S35_N23_GRAVITY_MODE_DESC]
+La hipergravedad paraliza tus plantas; la antigravedad las hace flotar y salir volando.
+
+[S35_N23_GRAVITY_NOTICE_1]
+Tip: Calabacín cósmico deshace la hipergravedad
+
+[S35_N23_GRAVITY_NOTICE_3]
+Tip: Gravitárbol aumenta la gravedad cercana
+
+[SLOWDOWN]
+Frenar
+
+[S35_W03_BOSS_NAME]
+Posventa en la Pirámide
+
+[S35_N22_FOOTBALL_NAME]
+Fútbol en el Bosque
+
+[S35_N22_FOOTBALL_DESC]
+Fútbol en el Bosque
+
+[S35_N22_FOOTBALL_MODE]
+Cañonazo a Puerta
+
+[S35_N22_FOOTBALL_PREVIEW]
+La explosión de Mazorcañón sale disparando los balones.
+
+[S35_N22_FOOTBALL_AIM]
+Toca Mazorcañón para apuntar al balón y chutarlo con la explosión.
+
+[S35_N22_FOOTBALL_KEEPER]
+El portero atrapará y confiscará los balones que lleguen.
+
+[S35_N22_FOOTBALL_GIANT]
+El Zombistein Futbolista pateará lejos los balones a su paso.
+
+[S35_N22_FOOTBALL_BUILD]
+Usa la carta de cañón sobre dos Lanzamaíces juntos en horizontal para montarlo.
+
+[S35_N22_FOOTBALL_SUPPLY]
+Aparecerán balones nuevos en los huecos libres de las columnas 5 a 7.
+
+[S35_N24_HEALER_ENERGY_HINT]
+Si se agota la energía temporal, pierdes.
+
+[NARRATIVE_S35_N23_GRAVITY_INTRO_1]
+{NPC_ENTER:winnie}{SAY}Para contrarrestar la hipergravedad usa Calabacín cósmisco; para la antigravedad, Gravitárbol.
 
 [S34_MEMORY_LEVEL_NAME_041]
 T33-S6-1: Cosecha de invierno
@@ -7455,13 +11782,17 @@ Golpea a tres objetivos de su línea, ¡dos veces!
 Nivel 2
 
 [BLOOMERANG_SKILL1_LEVEL1_DES]
-^4DD4DB^Ahorro solar:^oldclr^ el coste en soles de Búmeran decrecerá en 5 por cada uno plantado (el coste mínimo es 50).
+^4DD4DB^Ahorro solar:^oldclr^ el coste en soles de Búmeran decrecerá en 5 por cada uno plantado 
+
+^FF0000^Coste mínimo: 50^oldclr^
 
 [BLOOMERANG_SKILL1_LEVEL2]
 Nivel 3
 
 [BLOOMERANG_SKILL1_LEVEL2_DES]
-^DD7ECB^Ahorro mejorado:^oldclr^ el coste en soles de Búmeran decrecerá en 10 por cada uno plantado (el coste mínimo es 50).
+^DD7ECB^Ahorro mejorado:^oldclr^ el coste en soles de Búmeran decrecerá en 10 por cada uno plantado
+
+^FF0000^Coste mínimo: 50^oldclr^
 
 [BLOOMERANG_SKILL1_LEVEL5]
 Nivel 5
@@ -11731,7 +16062,7 @@ Despertar: ^D22808^100 % de probabilidad^oldclr^ de activar Nutrientes al planta
 ^D22808^Daño a zombis grandes: 2.500^oldclr^
 
 [CITRON_NEW_SKILL_LEVEL5_DES]
-El plasma crea campos magnéticos que hacen ^D22808^100 DPS / s^oldclr^ en un ^D22808^área 3x3^oldclr^
+El plasma crea campos magnéticos que hacen ^D22808^100 DPS / s^oldclr^ en un ^D22808^área 3x3
 ^FF8000^Duración del plasma: 2 s^oldclr^
 
 [CITRON_PEDIA]
@@ -17057,7 +21388,7 @@ La Campana sagrada bloquea zombis y emite ondas que atraen espíritus de alreded
 
 [DOOMBELL_NEW_SKILL_LEVEL1_DES]
 Planta defensiva que bloquea zombis y espíritus malignos.
-^FF8000^Atracción: cada 5 s, atrae espíritus de un área 3x3 ^FF0000^(máx. 1)^oldclr^
+^FF8000^Atracción: cada 5 s, atrae espíritus de un área 3x3 ^FF0000^(máx. 1)
 ^E2725B^Reino espiritual: bloquea múltiples enemigos y recupera 100 PS por segundo^oldclr^
 
 [DOOMBELL_NEW_SKILL_LEVEL2_DES]
@@ -17329,7 +21660,7 @@ Nivel 3
 Nivel 5
 
 [DRACAENA_SKILL_LEVEL5_DES]
-^DB8117^Fuerza vital:^oldclr^ al atacar, existe la posibilidad lanzar una super-espada voladora que inflige grandes daños
+^DB8117^Fuerza vital:^oldclr^ al atacar, existe la posibilidad de lanzar una super-espada voladora que inflige grandes daños
 
 [DRACAENA_TOOLTIP]
 Arroja espadas por la línea
@@ -17444,16 +21775,16 @@ Lanza proyectiles a 3 líneas.
 ^E2725B^Especial: se divide al ser destruido^oldclr^
 
 [DRAGONBRUIT_NEW_SKILL_LEVEL2_DES]
-Gana un aura sombría por ^D22808^10 s^oldclr^
+Gana un aura sombría por ^D22808^10 s
 ^A048CF^Potenciado: posibilidad de afectar zombis en una casilla ^D22808^(30% probable).^oldclr
 
 [DRAGONBRUIT_NEW_SKILL_LEVEL3_DES]
-Gana un aura sombría por ^D22808^15 s^oldclr^
+Gana un aura sombría por ^D22808^15 s
 ^A048CF^Potenciado: posibilidad de afectar zombis en una casilla ^D22808^(50% probable).^oldclr
 
 [DRAGONBRUIT_NEW_SKILL_LEVEL4_DES]
 Despertar: ^D22808^60 % de probabilidad^oldclr^ de activar Nutrientes al plantarse.
-^DB8117^Nutrientes: arroja brotes a todos los zombis del patio, haciendo 135 DPS (casilla).^oldclr^
+^DB8117^Nutrientes: arroja brotes a todos los zombis del patio, haciendo 135 DPS (casilla)
 ^A048CF^Potenciado: lanza el triple de proyectiles.^oldclr^
 
 [DRAGONBRUIT_NEW_SKILL_LEVEL5_DES]
@@ -17553,6 +21884,8 @@ Nivel 3
 
 [DRAGONCANE_SKILL_LEVEL2_DES]
 ^DD7ECB^Chacos largos:^oldclr^ su rango de alcance aumenta en una casilla
+
+^D22808^Alcance: 5 casillas al frente^oldclr^
 
 [DRAGONCANE_SUPERSKILL_DES]
 ^DB8117^Combatiente hábil:^oldclr^ golpea a los zombis 7 veces en una sucesión rápida; el golpe de codo tiene mayor probabilidad de derribar zombis, incluso puede expulsarlos
@@ -17694,16 +22027,16 @@ Ruge para espantar a los dinosaurios, luego se traga a varios zombis aleatorios
 Nivel 2
 
 [DRAGONROAR_SKILL_LEVEL1_DES]
-^4DD4DB^Baba venenosa:^oldclr^ probabilidad de escupir baba venenosa que inflige más daño
+^4DD4DB^Ponzoña:^oldclr^ probabilidad de escupir baba venenosa que inflige más daño
 
 [DRAGONROAR_SKILL_LEVEL2]
 Nivel 3
 
 [DRAGONROAR_SKILL_LEVEL2_DES]
-^DD7ECB^Ponzoña:^oldclr^ duplica la probabilidad de los efectos del Nvl. 2
+^DD7ECB^Veneno eficaz:^oldclr^ duplica la probabilidad de los efectos del Nvl. 2
 
 [DRAGONROAR_SUPERSKILL_DES]
-^DB8117^Ráfaga peligrosa:^oldclr^ al digerir zombis, existe la posibilidad de escupir una ráfaga de baba que daña todo a su paso
+^DB8117^Reflujo:^oldclr^ al digerir zombis, existe la posibilidad de vomitar una ráfaga de ácido que daña todo a su paso
 
 [DRAGONROAR_SUPERSKILL_NAME]
 Nivel 5
@@ -17775,7 +22108,7 @@ Coctel fresco
 {FLAVOR}Nadie sabe si fue una pera que aprendió a nadar o un pato que decidió crecer en un árbol. Sin dudas, un gran misterio por resolver...
 
 [DUCKPEAR_DESCRIPTION_HEADER]
-Pera pato es una planta anfibia que escupe chorros de agua para dañar zombis. Estos chorros dejan charcos en su trayecto donde se pueden colocar plantas acuáticas en ellos.
+Pera pato es una planta anfibia que escupe chorros de agua para dañar zombis. Estos chorros dejan charcos en su trayecto donde se pueden colocar plantas acuáticas.
 
 [DUCKPEAR_NEW_SKILL_LEVEL1_DES]
 Escupe agua para dañar zombis y crear charcos. ^D22808^Charcos creados: 1-2
@@ -17845,19 +22178,19 @@ Arroja brotes explosivos por la línea.
 ^A048CF^Potenciada: arroja brotes en 3 líneas.^oldclr^
 
 [DUSKLOBBER_NEW_SKILL_LEVEL2_DES]
-^D22808^10 %^oldclr^ de arrojar un brote que ^848484^aturde^oldclr^ al zombi alcanzado por 1,5 s ^FF0000^(no afecta al resto)
-^D22808^Daño: 120^oldclr^
+^D22808^10 %^oldclr^ de arrojar un brote que ^848484^aturde^oldclr^ al zombi alcanzado por 1,5 s ^D22808^Daño: 120
+^FF9600^El aturdimiento es individual^oldclr^ 
 
 [DUSKLOBBER_NEW_SKILL_LEVEL3_DES]
-^D22808^20 %^oldclr^ de arrojar un brote que ^848484^aturde^oldclr^ al zombi alcanzado por 2 s ^FF0000^(no afecta al resto)
-^D22808^Daño: 160^oldclr^
+^D22808^20 %^oldclr^ de arrojar un brote que ^848484^aturde^oldclr^ al zombi alcanzado por 2 s ^D22808^Daño: 160
+^FF9600^El aturdimiento es individual^oldclr^ 
 
 [DUSKLOBBER_NEW_SKILL_LEVEL4_DES]
 Despertar: ^D22808^25 % de probabilidad^oldclr^ de activar Nutrientes al plantarse.
 ^DB8117^Nutrientes: dispara 4 brotes explosivos. ^D22808^Daño: 300 (área 3x3), 2da explosión: 50 (área 1x3)^oldclr^
 
 [DUSKLOBBER_NEW_SKILL_LEVEL5_DES]
-^D22808^25% de probabilidad^oldclr^ de arrojar un brote que hace 300 DPS y deja espinas para detener zombis.
+Lanza superbrotes que hacen 300 DPS y tienen un ^D22808^25 %^oldclr^ de dejar espinas que detienen zombis.
 ^D22808^Salud del arbusto: 1.000^oldclr^
 
 [DUSKLOBBER_PLANTFOOD_DESCRIPTION]
@@ -17879,7 +22212,7 @@ Nivel 3
 Nivel 5
 
 [DUSKLOBBER_SKILL_LEVEL5_DES]
-^DB8117^Superbrotes:^oldclr^ probabilidad de arrojar brotes poderosos que dejan espinas para detener zombis al contacto
+^DB8117^Superbrotes:^oldclr^ arrojar brotes poderosos que tienen la probabilidad de dejar espinas para detener zombis al contacto
 
 [DUSKLOBBER_TOOLTIP]
 Arroja brotes explosivos
@@ -17910,11 +22243,11 @@ Concentra bolas de rayos que infligen daño constante. ^D22808^Intervalo entre i
 ^FF8000^Duración: 7 s^oldclr^
 
 [EAGLECLAW_NEW_SKILL_LEVEL2_DES]
-Su rango de alcance aumenta a ^D22808^3 líneas^oldclr^
+Su rango de alcance aumenta a ^D22808^3 líneas
 ^FF8000^Reduce el tiempo de descanso en ^D22808^1,5 s^oldclr^
 
 [EAGLECLAW_NEW_SKILL_LEVEL3_DES]
-Su rango de alcance aumenta a ^D22808^todo el mapa^oldclr^
+Su rango de alcance aumenta a ^D22808^todo el mapa
 ^FF8000^Reduce el tiempo de descanso en ^D22808^3 s^oldclr^
 
 [EAGLECLAW_NEW_SKILL_LEVEL4_DES]
@@ -17989,8 +22322,8 @@ Solanaceae
 Solanum
 
 [EGGPLANTNINJA_NEW_SKILL_LEVEL1_DES]
-Lanza shurikens que golpean zombis de varias líneas, ^D22808^¡dos veces!^oldclr^
-^E2725B^Shuriken gigante: se activa ^D22808^cada 3 ataques ^E2725B^y hace más daño. ^D22808^Daño: hace 90 (x2)^oldclr^
+Lanza shurikens que golpean zombis de varias líneas, ^D22808^¡dos veces!
+^E2725B^Shuriken gigante: se activa ^D22808^cada 3 ataques ^E2725B^y hace más daño. ^D22808^Daño: 90 (x2)^oldclr^
 
 [EGGPLANTNINJA_NEW_SKILL_LEVEL2_DES]
 ^D22808^10% de probabilidad^oldclr^ de lanzar una estrella de fuego que inflige más daño.
@@ -18189,7 +22522,7 @@ Los torbellinos del efecto alcanzan a todos los objetivos de la línea.
 Flor de bádminton tiene dos modos de ataque. Los activa según qué tan lejos estén los zombis de ella.
 
 [ELAEOCARPUS_NEW_SKILL_LEVEL1_DES]
-Lanzamiento: alcance de 4 casillas o más. Hace 100 DPS cada 2.4 s. ^E2725B^Rebotes del proyectil: 2^oldclr^
+Lanzamiento: alcance de 4 casillas o más. Hace 100 DPS cada 2.4 s. ^E2725B^Rebotes del proyectil: 2
 ^A0522D^Saque rápido: alcance de 3 casillas o menos. Hace 120 DPS cada 2.9 s. ^E2725B^Eliminar zombis: 40% PS^oldclr^
 
 [ELAEOCARPUS_NEW_SKILL_LEVEL2_DES]
@@ -18243,7 +22576,7 @@ Los zombis supervivientes son reducidos y reciben un ^D22808^75 %^oldclr^ más d
 ^4DD4DB^Reducción: dura 20 s^oldclr^
 
 [ELECTRICBLUEBERRY_DESCRIPTION]
-{KEYWORD}Información de alcance: {STAT}3 casillas (delante y detrás)
+{KEYWORD}Información de alcance: {STAT}3 casillas (delante y detrás), aumenta con las mejoras de nivel
 
 ^397F24^Nutrientes: {STAT}crea una tormenta que ataca a 3 zombis aleatorios
 
@@ -18535,11 +22868,11 @@ Genera una cáscara que se desliza y regresa.
 ^E2725B^Casillas electrificadas: hacen 10 DPS / 0,5 s durante 1 s^oldclr^
 
 [ELECTRICPEEL_NEW_SKILL_LEVEL2_DES]
-El alcance de su ataque aumenta en ^D22808^1 casilla^oldclr^
+El alcance de su ataque aumenta en ^D22808^1 casilla
 ^FF8000^Las anguilas se mueven un ^D22808^20 % ^FF8000^más rápido.^oldclr^
 
 [ELECTRICPEEL_NEW_SKILL_LEVEL3_DES]
-El alcance de su ataque aumenta en ^D22808^2 casillas^oldclr^
+El alcance de su ataque aumenta en ^D22808^2 casillas
 ^FF8000^Las anguilas se mueven un ^D22808^40 % ^FF8000^más rápido.^oldclr^
 
 [ELECTRICPEEL_NEW_SKILL_LEVEL4_DES]
@@ -18612,7 +22945,7 @@ Eleocharis
 
 [ELEOCURLING_NEW_SKILL_LEVEL1_DES]
 Castaña pequeña: gira con un ^D22808^50 % de probabilidad^oldclr^ de dejar hielo hasta golpear algo.
-^A0522D^Castaña grande: causa un ^D22808^25 % ^A0522D^más de daño y extiende el hielo.^oldclr^
+^A0522D^Castaña grande: causa un ^D22808^25 % ^A0522D^más de daño y extiende el hielo.
 ^0072FF^Duración del hielo: 5 s^oldclr^
 
 [ELEOCURLING_NEW_SKILL_LEVEL2_DES]
@@ -20003,7 +24336,7 @@ Cucurbitaceae
 Lagenaria
 
 [FIREGOURD_NEW_SKILL_LEVEL1_DES]
-Tócala para desatar poderosas ráfagas de fuego. ^D22808^Duración: 2 s^oldclr^
+Tócala para desatar poderosas ráfagas de fuego. ^D22808^Duración: 2 s
 ^E2725B^Daño a estantes: inflige 2.5 más daño; el fuego dura 2 s más^oldclr^
 
 [FIREGOURD_NEW_SKILL_LEVEL2_DES]
@@ -25599,7 +29932,7 @@ Nivel 3
 Nivel 5
 
 [HOLONUT_SKILL1_LEVEL5_DES]
-^DB8117^Ganancia de energía:^oldclr^ cada vez que se regenere, su salud aumentará en 1.000 puntos (hasta 10.000 como máximo).
+^DB8117^Ganancia de energía:^oldclr^ cada vez que se regenere, su salud aumentará en 1.000 puntos ^FF0000^(hasta 10.000 como máximo)^oldclr^
 
 [HOLONUT_TOOLTIP]
 Una Nuez más débil que recupera salud periódicamente
@@ -26229,7 +30562,7 @@ Nivel 2
 [ICEBURG_SKILL1_LEVEL1_DES]
 ^4DD4DB^Copo de nieve:^oldclr^ ataca a los zombis cercanos con copos de nieve.
 
-^D22808^Alcance del ataque: 3 casillas al frente^oldclr^
+^D22808^Alcance: 3 casillas al frente^oldclr^
 
 [ICEBURG_SKILL1_LEVEL2]
 Nivel 3
@@ -26237,7 +30570,7 @@ Nivel 3
 [ICEBURG_SKILL1_LEVEL2_DES]
 ^DD7ECB^Mejora de alcance:^oldclr^ el alcance de su ataque aumenta en 2 casillas.
 
-^D22808^Alcance del ataque: 5 casillas al frente^oldclr^
+^D22808^Alcance: 5 casillas al frente^oldclr^
 
 [ICEBURG_TOOLTIP]
 Congela a los zombis que la pisen y apaga llamas
@@ -27858,13 +32191,17 @@ Alcanza la fase máxima e inflige daños enormes
 Nivel 2
 
 [KIWIBEAST_SKILL_LEVEL1_DES]
-^4DD4DB^Crecimiento bestial:^oldclr^ el coste en soles de Kiwibestia decrecerá en 10 por cada una plantada ^FF0000^(coste min: 170)^oldclr^
+^4DD4DB^Crecimiento bestial:^oldclr^ el coste en soles de Kiwibestia decrecerá en 10 por cada una plantada 
+
+^FF0000^Coste min: 170^oldclr^
 
 [KIWIBEAST_SKILL_LEVEL2]
 Nivel 3
 
 [KIWIBEAST_SKILL_LEVEL2_DES]
-^DD7ECB^Supervivencia salvaje:^oldclr^ el coste en soles de Kiwibestia decrecerá en 20 por cada una plantada ^FF0000^(coste min: 160)^oldclr^
+^DD7ECB^Supervivencia salvaje:^oldclr^ el coste en soles de Kiwibestia decrecerá en 20 por cada una plantada
+
+^FF0000^Coste min: 160^oldclr^
 
 [KIWIBEAST_SKILL_LEVEL5]
 Nivel 5
@@ -28013,7 +32350,7 @@ Hoya lanceada
 Parche
 
 [LANCERHOYA_AVATAR_PLANTFOOD_DESCRIPTION]
-El rango de acción del efecto cambia a ^D22808^5x5^oldclr^
+El rango de acción del efecto cambia a ^D22808^5x5
 ^FF8000^Golpea el suelo para infligir daño extra al final.^oldclr^
 
 [LANCERHOYA_DESCRIPTION]
@@ -29936,7 +34273,7 @@ Lanza naipes a los zombis que tenga delante o atrás.
 
 [MAGICSHROOM_NEW_SKILL_LEVEL4_DES]
 Despertar: ^D22808^90 % de probabilidad^oldclr^ de activar Nutrientes al plantarse.
-^DB8117^Nutrientes: invoca zombis en cada fila del patio.^oldclr^
+^DB8117^Nutrientes: invoca zombis en cada fila del patio.
 ^D22808^Tipos de zombi: básico, caracono, caracubo, zombistein^oldclr^
 
 [MAGICSHROOM_NEW_SKILL_LEVEL5_DES]
@@ -29953,13 +34290,13 @@ Lanza naipes hacia adelante o hacia atrás
 Nivel 2
 
 [MAGICSHROOM_SKILL_LEVEL1_DES]
-^4DD4DB^Par de picas:^oldclr^ probabilidad de lanzar dos naipes a la vez
+^4DD4DB^Par de picas:^oldclr^ probabilidad de lanzar 2 naipes a la vez
 
 [MAGICSHROOM_SKILL_LEVEL2]
 Nivel 3
 
 [MAGICSHROOM_SKILL_LEVEL2_DES]
-^DD7ECB^Trio de picas:^oldclr^ probabilidad de lanzar tres naipes a la vez
+^DD7ECB^Trio de picas:^oldclr^ probabilidad de lanzar 3 naipes a la vez
 
 [MAGICSHROOM_SKILL_LEVEL5]
 Nivel 5
@@ -30159,7 +34496,8 @@ Hierba lupa convierte el sol en un rayo de daño de colores.
 Toca para gastar soles y realizar un ataque poderoso. ^D22808^Coste del ataque: 50^oldclr^
 
 [MAGNIFYINGGRASS_NEW_SKILL_LEVEL2_DES]
-Mantén pulsado en ella hasta que se cargue completamente para ^D22808^triplicar^oldclr^ el daño. ^D22808^Coste del ataque: 100^oldclr^
+Mantén pulsado en ella hasta que se cargue completamente para ^D22808^triplicar^oldclr^ el daño.
+^D22808^Coste del ataque: 100^oldclr^
 
 [MAGNIFYINGGRASS_NEW_SKILL_LEVEL3_DES]
 El ataque potenciado inflige el ^D22808^cuádruple^oldclr^ de daño.
@@ -30181,7 +34519,9 @@ Toca para gastar soles y realizar un ataque poderoso
 Nivel 2
 
 [MAGNIFYINGGRASS_SKILL1_LEVEL1_DES]
-^4DD4DB^Ataque potenciado:^oldclr^ mantén pulsado en Hierpa lupa para disparar un ataque 3 veces más potente. Coste del ataque: 100 soles
+^4DD4DB^Ataque potenciado:^oldclr^ mantén pulsado en Hierpa lupa para disparar un ataque 3 veces más potente.
+
+^D22808^Coste del ataque: 100^oldclr^
 
 [MAGNIFYINGGRASS_SKILL1_LEVEL2]
 Nivel 3
@@ -34556,6 +38896,18 @@ Sopla burbujas que desarman zombis
 [NARRATIVE_BEACH_INTRO_LEVEL8_4]
 {SAY:winnieicon}Con cada zombi que devore, será más difícil maniobrar. Calcula bien tus movimientos.
 
+[NARRATIVE_BEACH_INTRO_LOTUSSHOWER_1]
+{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{SAY:crazydave}Estos zombis pescadores son realmente molestos.
+
+[NARRATIVE_BEACH_INTRO_LOTUSSHOWER_2]
+{SAY:winnie}Creo que es hora de desplegar a Vaina de loto.
+
+[NARRATIVE_BEACH_INTRO_LOTUSSHOWER_3]
+{SAY:winnie}Sus semillas explosivas hacen mucho daño en tierra, y en agua libera torpedos aun más poderosos.
+
+[NARRATIVE_BEACH_INTRO_LOTUSSHOWER_4]
+{PLAYFUL:crazydave}¿Torpedos? Bien, hora de hundir a esos malditos.
+
 [NARRATIVE_BEACH_INTRO_TIDES_1]
 {NPC_ENTER:crazydave}{NPC_ENTER:winnie}{SAY:winnie}Usuario Dave. Los datos me indican que tenemos que tener cuidado con la marea.
 
@@ -35004,6 +39356,27 @@ Música de pianola: Descargada
 [NARRATIVE_DARK_INTRO_ARCHMAGE_4]
 {SAY:winnie}Por suerte, contamos con Grano de café. Plántalo cerca y despertará a las afectadas.
 
+[NARRATIVE_DARK_INTRO_CAVALRY_1]
+{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{EXCITED:crazydave}¡Mira un caballo! ¡Siempre quise montar uno!
+
+[NARRATIVE_DARK_INTRO_CAVALRY_2]
+{SAY:winnie}Me temo que ese corcel solo está al servicio del Caballero oscuro, usuario Dave.
+
+[NARRATIVE_DARK_INTRO_CAVALRY_3]
+{SAY:winnie}El jinete carga contra nuestras plantas, destruyéndolas en el intento y dejando una lanza como obstáculo.
+
+[NARRATIVE_DARK_INTRO_CAVALRY_4]
+{SAY:crazydave}Tenemos que ponernos rudos, entonces. ¿Cómo respondemos al ataque?
+
+[NARRATIVE_DARK_INTRO_CAVALRY_5]
+{SAY:winnie}Mis análisis sugieren que un buen fogonazo de nuestras setas locales podría interrumpir su embestida.
+
+[NARRATIVE_DARK_INTRO_CAVALRY_6]
+{SAY:winnie}Hablo de las Setas pirómanas. Usa Nutrientes en ellas para retener a los zombis.
+
+[NARRATIVE_DARK_INTRO_CAVALRY_7]
+{PLAYFUL:crazydave}Bien, ¡que empiece la justa medieval!
+
 [NARRATIVE_DARK_INTRO_EVILPOTIONS_1]
 {NPC_ENTER:crazydave}{NPC_ENTER:winnie}{EXCITED:winnie}¡Advertencia! Detecté garrafas con compuestos químicos con una composición maléfica!
 
@@ -35337,6 +39710,66 @@ Música de pianola: Descargada
 [NARRATIVE_DINO_23_INTRO_3]
 {EXCITED:crazydave}¿Papas ABOLLADAS? ¡Me encantan!
 
+[NARRATIVE_DINO_INTRO_BRONTO_1]
+{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{PLAYFUL:crazydave}¡WOOOOAH! ¿Sintieron eso? ¡Esta vez sí creo que fue la tierra!
+
+[NARRATIVE_DINO_INTRO_BRONTO_2]
+{TIRED:winnie}No es actividad sísmica, Usuario Dave. Es la pata de un Brontosaurio gigantesco descendiendo sobre el césped.
+
+[NARRATIVE_DINO_INTRO_BRONTO_3]
+{SAY:winnie}Sus pisadas aplastan las plantas de un área y dejan una huella donde no se puede sembrar.
+
+[NARRATIVE_DINO_INTRO_BRONTO_4]
+{PLAYFUL:crazydave}¡¿Aplastar mis plantas?! ¡Oye, pie plano jurásico, aprende a mirar por dónde caminas!
+
+[NARRATIVE_DINO_INTRO_BRONTO_5]
+{SAY:winnie}Por fortuna, mis escáneres indican que los Arbustos espinosos, son la contramedida ideal para hacerle retroceder.
+
+[NARRATIVE_DINO_INTRO_BRONTO_6]
+{SHOUT:crazydave}¡JA! ¡A ver si pisa eso descalzo! ¡Es tan doloroso como pisar un ladrillo de juguete a las tres de la mañana! 
+
+[NARRATIVE_DINO_INTRO_PUSHEGG_1]
+{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{SPECIAL3:crazydave}¡Mira el tamaño de esos huevos! ¡Imagina el omelet que podríamos hacer!
+
+[NARRATIVE_DINO_INTRO_PUSHEGG_2]
+{SAY:winnie}Enfócate, usario Dave. Ese Zombidito está empujando un huevo de dinosaurio altamente destructivo.
+
+[NARRATIVE_DINO_INTRO_PUSHEGG_3]
+{SAY:winnie}El huevo aplastará cualquier planta que toque en su avance, y liberará zombiditos o dinosaurios al romperse.
+
+[NARRATIVE_DINO_INTRO_PUSHEGG_4]
+{TIRED:crazydave}¡Vaya forma de desperdiciar la comida!
+
+[NARRATIVE_DINO_INTRO_STAMPEDE_1]
+{NPC_ENTER:winnie}{NPC_ENTER:crazydave}{SAY:winnie}Alerta máxima, Usuario Dave. Se aproxima una estampida de dinosaurios
+
+[NARRATIVE_DINO_INTRO_STAMPEDE_2]
+{SAY:crazydave}¡¿Y ahora quién podrá defendernos?! ¡Mis guisantes no tienen licencia de domadores!
+
+[NARRATIVE_DINO_INTRO_STAMPEDE_3]
+{PLAYFUL:winnie}Ahí es donde entra la Hierba dinosaurio. 
+
+[NARRATIVE_DINO_INTRO_STAMPEDE_4]
+{SAY:winnie}Además de devorar huevos enemigos de un bocado, posee un rugido formidable.
+
+[NARRATIVE_DINO_INTRO_STAMPEDE_5]
+{SAY:winnie}Al usar Nutrientes, suelta un estruendo capaz de espantar a los dinosaurios y dispersar toda la estampida.
+
+[NARRATIVE_DINO_INTRO_STAMPEDE_6]
+{SPECIAL12:crazydave}¡Dinosaurio contra dinosaurio! ¡Que empiece la batalla!
+
+[NARRATIVE_DINO_INTRO_STEALEGG_1]
+{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{EXCITED:crazydave}¡Mira cómo corre ese pequeñín con el almuerzo a cuestas! ¡Parece yo cuando veo un puesto de tacos!
+
+[NARRATIVE_DINO_INTRO_STEALEGG_2]
+{SAY:winnie}Ese Zombidito tiene la pésima costumbre de tropezar en el peor momento.
+
+[NARRATIVE_DINO_INTRO_STEALEGG_3]
+{SAY:winnie}Cuando cae, suelta el huevo hacia delante, aplastando plantas y liberando más enemigos al romperse.
+
+[NARRATIVE_DINO_INTRO_STEALEGG_4]
+{SAY:crazydave}¡A mí nunca se me ha caído un taco corriendo! ¡Bueno, solo tres veces!
+
 [NARRATIVE_DINO_INTRO_ZOMBOSS_1]
 {NPC_ENTER:zombossicon}{SAY:zombossicon}¡Mi furia es de época!
 
@@ -35664,6 +40097,21 @@ Música de pianola: Descargada
 [NARRATIVE_EIGHTIES_32_OUTRO_3]
 {NPC_EXIT:crazydave}{NPC_EXIT:winnie}{NPC_ENTER:zombossicon}Sí. ¡La próxima estrofa, será lo mismo, pero peor!
 ¡Me voy a un momento que no os podéis imaginar!
+
+[NARRATIVE_EIGHTIES_INTRO_BASS_1]
+{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{SAY:winnie}Alerta acústica: se aproxima un Zombi metalero con un nivel de decibelios totalmente absurdo.
+
+[NARRATIVE_EIGHTIES_INTRO_BASS_2]
+{EXCITED:crazydave}¡¿A ALGUIEN LE DIJERON QUE TRAJERA UN AMPLIFICADOR GIGANTE?! ¡Porque yo solo traje unas maracas y una cinta para el pelo!
+
+[NARRATIVE_EIGHTIES_INTRO_BASS_3]
+{SAY:winnie}Cae del cielo sobre un altavoz que aplasta plantas, y rasguea su bajo para lanzar ondas sónicas devastadoras.
+
+[NARRATIVE_EIGHTIES_INTRO_BASS_4]
+{SAY:crazydave}¡Eso no es música, es un atentado contra mis guisantes! ¡Si va a tocar algo, que sea una canción de cuna!
+
+[NARRATIVE_EIGHTIES_INTRO_BASS_5]
+{SAY:winnie}Plantas como Remolacha tremenda y Gloria matutina parecen resistir este tipo de embates.
 
 [NARRATIVE_ELIMINATE_BLOCK_INTRO_1]
 {NPC_ENTER:winnieicon}{SAY}¡Tus esferas se congelan!
@@ -36118,6 +40566,21 @@ Combina las esferas de alrededor para destruir los bloques de hielo y liberar el
 
 [NARRATIVE_ICEAGE_INTRO_CHARDGUARD_7]
 {TIRED:winnie}Creo que ya dejó de ser un secreto, ¿verdad, usuario Dave?
+
+[NARRATIVE_ICEAGE_CHIEF_1]
+{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{SAY:crazydave}¡BRRRRR! ¡Mi cerebro se está convirtiendo en un helado de taco!
+
+[NARRATIVE_ICEAGE_CHIEF_2]
+{SAY:winnie}Usuario Dave, los sensores detectan un descenso térmico.
+
+[NARRATIVE_ICEAGE_CHIEF_3]
+{SAY:winnie}El responsable es un Jefe cavernícola. Su soplido libera una ráfaga de aire bajo cero.
+
+[NARRATIVE_ICEAGE_CHIEF_4]
+{SHOUT:crazydave}¿Un jefe? ¡Yo soy el único jefe aquí! ¡Y exijo que alguien suba el termostato!
+
+[NARRATIVE_ICEAGE_CHIEF_5]
+{PLAYFUL:winnie}No olvides plantar unos Lanzachiles para calentar tus plantas.
 
 [NARRATIVE_ICEAGE_INTRO_FIREPEASHOOTER_1]
 {NPC_ENTER:crazydave}{NPC_ENTER:winnie}{EXCITED:winnie}¡Advertencia, usuario Dave! ¡Me queda po-po-poco an-an-anticongelante!
@@ -36816,7 +41279,7 @@ Combina las esferas de alrededor para destruir los bloques de hielo y liberar el
 {SAY:crazydave}Penny, tiene una X gigante en rojo. ¿Desde cuándo las X gigantes en rojo son malas?
 
 [NARRATIVE_MAUSOLEUM_1_INTRO_1]
-{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{EXCITED:crazydave}¡Wow, qué lugar tan majestuso! ¿Dónde estamos exactamente?
+{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{EXCITED:crazydave}¡Wow, qué lugar tan majestuoso! ¿Dónde estamos exactamente?
 
 [NARRATIVE_MAUSOLEUM_1_INTRO_2]
 {SAY:winnie}Estamos en el Mausoleo de Qin Shi Huang, también conocido como el Palacio subterráneo.
@@ -37222,6 +41685,42 @@ Combina las esferas de alrededor para destruir los bloques de hielo y liberar el
 
 [NARRATIVE_MODERN_27_OUTRO_14]
 {SAY:zombossicon}¡Bua, ja, ja, ja, ja! ¡Nos volveremos a encontrar!
+
+[NARRATIVE_MODERN_INTRO_RIOT_1]
+{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{EXCITED:crazydave}¡Genial, llegó la policía! ¡Seguro vienen a escoltar mi cerebro!
+
+[NARRATIVE_MODERN_INTRO_RIOT_2]
+{SAY:winnie}Negativo, usuario Dave. Se trata de un zombi que solo patrulla para imponer el caos.
+
+[NARRATIVE_MODERN_INTRO_RIOT_3]
+{SAY:winnie}Ataca de cerca con su macana y arroja bombas de humo que inmovilizan plantas. Una ráfaga de viento las despejaría.
+
+[NARRATIVE_MODERN_INTRO_RIOT_4]
+{TIRED:crazydave}Ese sujeto parece todo un problema, quizá sea hora de usar mis Papapúms con él.
+
+[NARRATIVE_MODERN_INTRO_RIOT_5]
+{SAY:winnie}No creo que eso funcione, su equipo resiste explosiones. Prueba con plantas como Apisonaflor.
+
+[NARRATIVE_MODERN_INTRO_RIOT_6]
+{SAY:winnie}Ah, otra cosa: detecto vibraciones bajo tierra. Un zombi está excavando hacia nuestra retaguardia.
+
+[NARRATIVE_MODERN_INTRO_RIOT_7]
+{SAY:crazydave}¡Oye, nadie pidió obras públicas en mi césped! ¡Apuesto a que ni siquiera tiene permiso de excavación!
+
+[NARRATIVE_MODERN_INTRO_RIOT_8]
+{PLAYFUL:winnie}Pues es hora de confiscarle ese pico con un buen imán.
+
+[NARRATIVE_MODERN_INTRO_SOLARTRUCK_1]
+{NPC_ENTER:crazydave}{NPC_ENTER:winnie}{PLAYFUL:crazydave}¡Pero qué carro! ¡Al fin alguien se toma en serio la energía verde en este vecindario!
+
+[NARRATIVE_MODERN_INTRO_SOLARTRUCK_2]
+{SAY:winnie}El conductor de ese vehículo es un ladrón ecológico, más bien. 
+
+[NARRATIVE_MODERN_INTRO_SOLARTRUCK_3]
+{SAY:winnie}Roba soles a las plantas cercanas para impulsarse y empujarlas hacia atrás.
+
+[NARRATIVE_MODERN_INTRO_SOLARTRUCK_4]
+{SAY:crazydave}¡Oye, esa energía solar es de mis girasoles! ¡Cómprate tu propio panel!
 
 [NARRATIVE_MOON1_TUTORIAL_1_1]
 {NPC_ENTER:winnieicon}{NPC_ENTER:crazydaveicon}{PLAYFUL:winnieicon}Bienvenido a la Base Lunar Z. Según mis registros, estamos en el año 2070.
@@ -49098,13 +53597,13 @@ Dispara 5 estrellas, rota para alternar direcciones
 Nivel 2
 
 [PINKSTARFRUIT_SKILL_LEVEL1_DES]
-^4DD4DB^Estrellas rojas:^oldclr^ probabilidad de disparar estrellas rojas que infligen más daño
+^4DD4DB^Enana roja:^oldclr^ probabilidad de disparar estrellas rojas que infligen más daño
 
 [PINKSTARFRUIT_SKILL_LEVEL2]
 Nivel 3
 
 [PINKSTARFRUIT_SKILL_LEVEL2_DES]
-^DD7ECB^Estrellas azules:^oldclr^ probabilidad de disparar estrellas azules que ralentizan zombis y extinguen llamas.
+^DD7ECB^Estrella de neutrones:^oldclr^ probabilidad de disparar estrellas azules que ralentizan zombis y extinguen llamas.
 
 [PINKSTARFRUIT_SKILL_LEVEL5]
 Nivel 5
@@ -54527,7 +59026,7 @@ insuficiente
 ¿Deseas gastar ^FF8000^{NUMBER} Monedas^oldclr^ o ^FF8000^ver un anuncio^oldclr^ para refrescar la tienda? ^FF0000^(Anuncios res.: {LEFT})^oldclr^
 
 [PVP_EXCHANGE_CONFIRM_HEAD]
-Refrescar tienda
+
 
 [PVP_EXCHANGE_REFRESH]
 Refrescar
@@ -68587,20 +73086,8 @@ MEJORA: destruye zombis para mejorar tus plantas
 [SINGLE_HANDED_TUTORIAL_3]
 ATAQUE DE MISILES: ¡mueve el carro de mina!
 
-[SKILL_ATTRIBUTE]
-Propiedades
-
-[SKILL_LEVEL]
-Nivel de habilidad
-
-[SKILL_NEED_BASE_LEVEL]
-La base necesita el Nivel {COUNT} para desbloquear
-
 [SKILL_PREVIEW]
 HABILIDADES
-
-[SKILL_UPGRADE_TIME]
-Se mejora en {TIME}
 
 [SKIP_LEVEL]
 +{NUMBER} Nvl
