@@ -3,7 +3,7 @@
 
 [HEALTH_NOTICE_CONTENT_3]
 ^E2725B^Traducción al español^oldclr^ por ^FFFF00^The Saucer Team^oldclr^
-^FF9E6B^Versión actual: 4.3.2^oldclr^ | ^87CEFA^Parche: 1.1.0-rev2 (actualizado el 20/12/2026)^oldclr^
+^FF9E6B^Versión actual: 4.3.2^oldclr^ | ^87CEFA^Parche: 1.1.0-rev3 (actualizado el 20/12/2026)^oldclr^
 ^D22808^Copyright: PopCap Shangai, EA^oldclr^ | ^D22808^Distribución: TalkWeb, Melting Games^oldclr^
 
 [TRANSLATION_AUTHORS]
@@ -23,6 +23,150 @@ Notas de la actualización 4.3.2
 5. Nuevos atuendos de temporada
 6. Nuevas habilidades - Nvl 5: Algodón de nieve
 7. Optimización y correción de errores
+
+[S34_MEMORY_058_ARMOR_NAME]
+斩尽芜杂
+
+[S34_MEMORY_058_ARMOR_MODE]
+古堡铠甲
+
+[S34_MEMORY_058_ARMOR_RULES]
+古堡铠甲会攻击前方的植物和僵尸，挥剑后转身；用诱饵引导朝向，用甜薯汇聚敌人。左侧四列不可新种植物。普通敌人会从前场钻出，芭蕾舞队从右侧入场；领舞带领三名舞伴，舞队会尝试换行，请留意位置变化。
+
+[S34_MEMORY_059_HAMSTER_NAME]
+连滚带爬
+
+[S34_MEMORY_059_HAMSTER_DESC]
+连滚带爬
+
+[S34_MEMORY_059_HAMSTER_MODE]
+仓鼠球、滚桶与加速地砖
+
+[S34_MEMORY_059_HAMSTER_MODE_DESC]
+第4波第9列、第8波第8列生成加速地砖并清走植物，地砖上不能种植。地刺可拆球而不释放内部僵尸，装怪桶破裂仍会放怪。火药桶会误伤植物。加速地砖不加速仓鼠球和滚桶。
+
+[S35_N25_RAIN_NAME]
+局部有豆雨
+
+[S35_N25_RAIN_DESC]
+局部有豆雨
+
+[S35_N25_RAIN_MODE]
+豌豆雨
+
+[S35_N25_RAIN_RULE]
+豌豆系攻击蓄能后会自动降下豌豆雨。
+
+[S35_N26_HATENTS_NAME]
+辅助请跟我×3
+
+[S35_N26_HATENTS_DESC]
+辅助请跟我×3
+
+[S35_N26_HATENTS_MODE]
+坩埚换卡
+
+[S35_N26_HATENTS_PREVIEW]
+坩埚喂豆煮沸后，投入卡片并支付阳光可换随机卡。
+
+[S35_N26_HATENTS_OPEN]
+坩埚喂豆后可换卡，破碎会爆炸留毒！
+
+[S35_N27_REINFORCE_NAME]
+纪元117
+
+[S35_N27_REINFORCE_DESC]
+纪元117
+
+[S35_N27_REINFORCE_MODE]
+滚桶援军
+
+[S35_N27_REINFORCE_RULE]
+矿车每6秒派出角斗士；火药桶爆炸会伤及双方。
+
+[S35_N28_ZOMBIE_HATS_NAME]
+我是哪只僵尸？
+
+[S35_N28_ZOMBIE_HATS_DESC]
+我是哪只僵尸？
+
+[S35_N28_ZOMBIE_HATS_MODE_NAME]
+帽子召唤
+
+[S35_N28_ZOMBIE_HATS_MODE_DESC]
+在红线右侧放帽子召唤随机僵尸，吃光所有植物。
+
+[S35_N29_PTERO_NAME]
+方舟：后院进化
+
+[S35_N29_PTERO_DESC]
+方舟：后院进化
+
+[S35_N29_PTERO_MODE]
+翼龙搬运
+
+[S35_N29_PTERO_MODE_DESC]
+翼龙把僵尸送到左端，落地后向右进攻。
+
+[S35_N29_PTERO_CARRY_HINT]
+翼龙搬运中的僵尸不会受伤。
+
+[S35_N29_PTERO_PUSH_HINT]
+龙蛋会碾压植物；龙吼草可将其吞吐。
+
+[S35_N29_PTERO_THROW_HINT]
+偷蛋小鬼抛出的蛋会砸毁落点植物。
+
+[S35_N29_PTERO_ANKYLO_HINT]
+前排坚果可缩短甲龙抛送距离。
+
+[S35_N29_PTERO_RUN_HINT]
+龙吼草大招可吓退奔袭恐龙。
+
+[S35_N29_PTERO_REX_HINT]
+霸王龙吼声会加速同行僵尸。
+
+[S35_N30_BLACKHOLE_NAME]
+万象天引
+
+[S35_N30_BLACKHOLE_DESC]
+万象天引
+
+[S35_N30_BLACKHOLE_MODE]
+抵挡黑洞
+
+[S35_N30_BLACKHOLE_PREVIEW]
+白萝卜可抵挡黑洞对自身及同行左侧植物的拉扯。
+
+[S35_N30_BLACKHOLE_SUPPLY]
+白萝卜分批补给；场上与带上合计最多5株。
+
+[S35_N31_TAOIST_NAME]
+鸡荒
+
+[S35_N31_TAOIST_MODE]
+方士变形
+
+[S35_N31_TAOIST_PREVIEW]
+方士会把圣诞普通僵尸变成巨型僵尸鸡。
+
+[S35_N31_GIANT_CHICKEN_KILL]
+击杀{NUMBER}只方士变出的巨型僵尸鸡
+
+[S35_N32_KING_NAME]
+国王的新盔
+
+[S35_N32_KING_MODE]
+国王加甲
+
+[S35_N32_KING_PREVIEW]
+国王给附近僵尸加护甲；墓碑可召出援军。
+
+[S35_N32_KING_GRAVES]
+墓碑会召出僵尸援军。
+
+[S35_N32_ENERGY_HINT]
+时空能量耗尽即失败。
 
 [rank_avatar_diy_77]
 Cero absoluto
@@ -1277,7 +1421,7 @@ Pesticida
 Mover
 
 [ZEN_GARDEN_COMPANION_FOOD]
-Comida para mascotas
+Comida Zen
 
 [ZEN_GARDEN_COMPANION_FOOD_NAME]
 Comida de {COMPANION}
@@ -3215,7 +3359,7 @@ Los primeros taoístas potenciados convierten estatuas de terracota en mas taoí
 Derrota a {NUMBER} zombis con Seta miedica
 
 [S34_MEMORY_053_COUNTER_NOTICE]
-Tip: usa los carros de mina para mover tus Lanzaguisantes primitivos
+Tip: usa los carros de mina para mover tus Guisantes primitivos
 
 [S34_MEMORY_054_FROZEN_MODE_DESC]
 El sol viene solo de casillas doradas; aparecen bloques de hielo con zombis dentro
@@ -3227,16 +3371,16 @@ Tip: elimina los zombis congelados y ojo con las casillas doradas
 ¡Espejos mágicos!
 
 [NEW_PVP_MATCH_CONFIRMING]
-Confirmando estado del emparejamiento, espera...
+Confirmando estado del emparejamiento...
 
 [NEW_PVP_MATCH_CONFIRM_RETRY]
 No se pudo confirmar la partida. Toca para reintentar.
 
 [NEW_PVP_MATCH_WAITING]
-Buscando rival, espera un momento...
+Buscando rival...
 
 [NEW_PVP_MATCH_RECOVERY_ENDED]
-No se pudo retomar la partida anterior. Vuelve a la sala doble para revisar el estado.
+No se pudo retomar la partida anterior. Vuelve a la sala para revisar el estado.
 
 [NEW_PVP_PRESTART_FAILED]
 Error al iniciar el combate. Sal y vuelve a buscar partida.
@@ -3296,7 +3440,7 @@ Feria del mango
 Usa los carros de mina para mover tus Mangólvoras
 
 [S34_MEMORY_061_MANGO_FOCUS_NOTICE]
-Tip: Dispersión concentrada de Mangólvora se activa de cerca
+Tip: Mangólvora hace más daño de cerca
 
 [S34_MEMORY_061_MANGO_BUDGET_NOTICE]
 Tip: no cae sol, protege tus Mangólvoras
@@ -3308,7 +3452,7 @@ T33-S8-7: Peluches del tianguis
 Girasol de peluche
 
 [S34_MEMORY_063_PLUSHIE_RULES]
-Gasta sol para agotar existencia y recuperar tus semillas, destruye los peluches para obtener sol
+Gasta sol para recuperar tus semillas, destruye los peluches para obtener sol
 
 [S34_MEMORY_063_PLUSHIE_GOAL]
 Destruye {GRID_ITEMS} peluches
@@ -3323,10 +3467,10 @@ Duelo romano
 Coliseo y catapultas
 
 [S34_MEMORY_064_ROMAN_RULES]
-El Zomi ezcorpión te espera en el coliseo
+El Zombi ezcorpión te espera en el coliseo
 
 [S34_MEMORY_064_ROMAN_NOTICE]
-¡Zombi zcorpión en el coliseo!
+¡Balistas!
 
 [S34_MEMORY_058_ARMOR_NOTICE]
 Tip: la armadura destroza plantas y zombis, ¡cuidado!
@@ -3371,7 +3515,7 @@ Tip: espera a que el sol aterrice para recogerlo
 Derrota a 20 zombis con Hierba lupa
 
 [S34_MEMORY_062_IMPS_NAME]
-A la Mesa de los Niños
+T33-S8-6: Zombidito grande, zombistein chico
 
 [S34_MEMORY_062_IMPS_MODE]
 Túnel de Gulliver
@@ -3396,328 +3540,328 @@ Sub zero
 Hielo extremo
 
 [S35_MEMORY_HARD_MODE_DESC_009]
-Solo puedes elegir plantas de hielo. Las pociones congelan a los zombis y los Trogloditas empujan los bloques de hielo.
+Sobrevive con plantas de hielo. Aparecen pociones que congelan zombis y muchos Troglobocados
 
 [S35_H02_SNOWBALL_NAME]
-¡Ni Se Te Ocurra Acercarte!
+T34-D-02: Frío como témpano
 
 [S35_H02_SNOWBALL_DESC]
-¡Ni Se Te Ocurra Acercarte!
+Frío como témpano
 
 [S35_H02_SNOWBALL_MODE]
-Guerra de Bolas de Nieve
+Bolas de nieve
 
 [S35_H02_SNOWBALL_RULE]
-Los disparos y los Zombis Tofu empujan la bola de nieve hacia la derecha.
+Aparecen bolas de nieve que son empujadas por proyectiles y zomboides
 
 [S35_H02_SNOWBALL_ADVICE]
-Los zombis enemigos empujarán la bola de nieve hacia la izquierda.
+Tip: ¡cuidado con los zombis y la bola de nieve!
 
 [S35_MEMORY_H04_NAME]
-Pequeños pero Matones
+T34-D-04: Pequeños pero matones
 
 [S35_MEMORY_H04_MODE]
-Mutador de Zombis
+Zombificador
 
 [S35_MEMORY_H04_RULES]
-La máquina transforma al azar a los zombis pequeños que entran y solo recibe daño mientras procesa.
+Transforma zombiditos en Zombisteins y solo recibe daño cuando está activo
 
 [S35_H3_WITCH_NAME]
-Solo Ida, Sin Devoluciones
+T34-D-03: Brujas al acecho
 
 [S35_H3_WITCH_DESC]
-Solo Ida, Sin Devoluciones
+Brujas al acecho
 
 [S35_H3_WITCH_MODE]
-Transporte de Ranas
+Transporte de ranas
 
 [S35_H3_WITCH_MODE_DESC]
-La bruja se detiene y lanza un único hechizo que convierte en rana a Bonk Choy, Bocadragón o Nuez; dale un nutriente a Apisonaflor para cortar el traslado.
+La bruja convierte a Bonk Choy, Bocadragón o Nuez en ranas; usa Nutrientes en Apisonaflor para detenerla
 
 [S35_H1_ASSASSIN_NAME]
-¡Nos Robaron la Retaguardia!
+T34-D-01: Asesino suelto
 
 [S35_H1_ASSASSIN_DESC]
-¡Nos Robaron la Retaguardia!
+Asesino suelto
 
 [S35_H1_ASSASSIN_MODE]
-Daga Oculta
+Daga oculta
 
 [S35_H1_ASSASSIN_MODE_DESC]
-Al perder su mapa, el asesino se teletransporta al fondo de su fila y ataca hacia la derecha.
+Al perder su mapa, el zombi jingke se teletransporta al extremo izquierdo del patio
 
 [S35_H1_ASSASSIN_KILLS]
 Derrota a {NUMBER} zombis con {NAME}
 
 [S35_H1_ASSASSIN_CART_RULE]
-Desliza la vagoneta para cubrir cada fila y protege a la Repetidora Bidireccional que va encima.
+Desliza el carro de mina para proteger a la Bipetidora de encima
 
 [S35_H1_ASSASSIN_POLE_RULE]
-El Zombi Saltador de Pértiga salta plantas bajas y puede lanzar su pértiga tras perder un brazo.
+El saltador de pértiga sobrevuela plantas bajas y arroja su pértiga tras sufrir daños
 
 [S35_N41_OUTER_BEND_NAME]
-Por el Exterior de la Curva
+Competencia de saltos
 
 [S35_N41_OUTER_BEND_MODE]
-Pista Direccional
+Pista direccional
 
 [S35_N41_OUTER_BEND_MODE_DESC]
-Los zombis en la carretera siguen el sentido de las flechas. No se puede plantar sobre el asfalto.
+Los zombis siguen el sentido de las flechas. No puedes plantar en asfalto.
 
 [S35_MEMORY_N08_V3_MODE]
-Refuerzos de Tumba
+Refuerzos de ultratumba
 
 [S35_MEMORY_N08_V3_RULES]
-Destruir lápidas libera Zombis Caracubo; las que queden en pie invocan Zombis Lectores y Caballeros.
+Destruir lápidas libera Zombis caracubo; las que queden en pie invocan Lectores y Caballeros
 
 [S35_MEMORY_N48_NAME]
-Mira a la Izquierda Antes de Romper
+T34-L-48: Legión oscura
 
 [S35_MEMORY_N48_V3_MODE]
-Refuerzos de Tumba
+Refuerzos de ultratumba
 
 [S35_MEMORY_N48_V3_RULES]
-Destruir lápidas libera Zombis Caracubo; las que queden en pie invocan Zombis Lectores y Caballeros.
+Destruir lápidas libera Zombis caracubo; las que queden en pie invocan Lectores y Caballeros
 
 [S35_MEMORY_N48_V4_MODE]
-Legión Oscura de las Tumbas
+Refuerzos de ultratumba
 
 [S35_MEMORY_N48_V4_RULES]
-Romper lápidas libera Bufones; dejarlas invoca Magos y Zombisteins Oscuros. La caballería carga por oleadas y las lápidas iniciales con nutrientes sirven de emergencia.
+Destruir lápidas libera Bufones; dejarlas invoca Magos y Zombisteins Oscuros. La caballería carga por oleadas
 
 [S35_MEMORY_N48_V4_SUMMON]
-¡Las lápidas tiemblan, están brotando Magos!
+¡Nigromancia!
 
 [S35_MEMORY_N48_V4_GIANT]
-¡Las lápidas intactas invocaron a un Zombistein Oscuro!
+¡Nigromancia!
 
 [S35_MEMORY_N046_ROCKET_NAME]
-¿A Quién Le Toca Subir?
+T34-L-46: Apollo XI
 
 [S35_MEMORY_N046_ROCKET_DESC]
-¿A Quién Le Toca Subir?
+Apollo XI
 
 [S35_MEMORY_N046_ROCKET_MODE]
-Carrera Espacial
+Carrera espacial
 
 [S35_MEMORY_N046_ROCKET_MODE_DESC]
-Las plantas cósmicas embarcan y salen disparadas como misiles; si un zombi roba el cohete, irrumpe en tu retaguardia. Solo tienes tres Nueces al inicio.
+Aparecen cohetes espaciales que pueden ser usados por plantas o zombis. Inicias con tres Nueces
 
 [S35_N46_SURFTIDE_NAME]
-Espera a Que Suelte la Tabla
+T34-L-46: Surf extremo
 
 [S35_N46_SURFTIDE_DESC]
-Espera a Que Suelte la Tabla
+Surf extremo
 
 [S35_N46_SURFTIDE_MODE]
-Marea y Tablas de Surf
+Marea y surf
 
 [S35_N46_SURFTIDE_RULES]
-La marea alta permite a los surfistas desembarcar muy adentro; los pescadores atraen tus plantas. Usa Nenúfares en el agua; solo cuentan para el objetivo las tablas clavadas en tierra.
+Cambios de marea, surfistas y pescadores en un mismo nivel
 
 [S35_N46_SURFTIDE_W1]
-¡Espera a que los surfistas pisen tierra y claven sus tablas antes de destruirlas!
+¡Surfistas!
 
 [S35_N46_SURFTIDE_W3]
-¡La próxima marea llega a la columna 5 y un pescador tirará desde la fila superior!
+¡Marea alta!
 
 [S35_N46_SURFTIDE_W4]
-¡Pescador en la fila 2! Acaba con él rápido para proteger la línea tras las tablas.
+¡Pescadores!
 
 [S35_N46_SURFTIDE_W5]
-¡Viene un pescador en la fila 4! En la siguiente oleada bajará la marea hasta la columna 7.
+¡Pescadores!
 
 [S35_N46_SURFTIDE_W6]
-¡Bajó la marea! Reconstruye la orilla antes de que vuelva a subir el agua.
+¡Marea baja!
 
 [S35_N46_SURFTIDE_W7]
-¡Pescador en la fila 3! La próxima marea volverá a subir hasta la columna 5.
+¡Pescadores!
 
 [S35_N46_SURFTIDE_W8]
-¡Sube la marea otra vez! Un pescador de la fila 1 está jalando tus plantas.
+¡Marea alta!
 
 [S35_N46_SURFTIDE_W9]
-¡Pescador en la fila 5! Limpia las tablas clavadas y aguanta el último asalto.
+¡Pescadores!
 
 [S35_MEMORY_H03_NAME]
-Resurrección Impura
+T34-D-03: Resurrección impura
 
 [S35_MEMORY_H03_V4_MODE]
-Refuerzos de Tumba
+Refuerzos de ultratumba
 
 [S35_MEMORY_H03_V4_RULES]
-Destruir lápidas con cadáveres libera Bufones, pero dejarlas en pie invoca refuerzos.
+Destruir lápidas libera Bufones, pero dejarlas en pie invoca refuerzos
 
 [S35_MEMORY_H03_V4_SUMMON]
-¡Las lápidas tiemblan, están brotando Magos!
+¡Nigromancia!
 
 [S35_MEMORY_H03_V4_GIANT]
-¡Las lápidas intactas invocaron a un Zombistein Oscuro!
+¡Nigromancia!
 
 [S35_MEMORY_H005_ROCKET_NAME]
-¿A Quién Le Toca Subir?
+T34-D-05: Apolo XI
 
 [S35_MEMORY_H005_ROCKET_DESC]
-¿A Quién Le Toca Subir?
+Apolo XI
 
 [S35_MEMORY_H005_ROCKET_MODE]
-Carrera Espacial
+Carrera espacial
 
 [S35_MEMORY_H005_ROCKET_MODE_DESC]
-Cuando el cohete aterrice, cárgalo con plantas cósmicas para bombardear primero a los zombis más a la izquierda; si lo captura un zombi, saltará a tu retaguardia.
+Aparecen cohetes espaciales que pueden ser usados por plantas o zombis
 
 [S35_MEMORY_H007_MIRROR_NAME]
-Los Espejos de la Dama Roja
+T34-D-07: Espejito, espejito
 
 [S35_MEMORY_H007_MIRROR_DESC]
-Los Espejos de la Dama Roja
+Espejito, espejito
 
 [S35_MEMORY_H007_MIRROR_MODE]
-Relevo de Espejos
+Espejos mágicos
 
 [S35_MEMORY_H007_MIRROR_MODE_DESC]
-Tanto zombis como ciertos proyectiles atraviesan los espejos mágicos para cambiar de fila.
+Aparecen varios espejos que transportan proyectiles y zombis por el patio
 
 [S35_MEMORY_H008_JUGGLER_NAME]
-¡Atrás! ¡Atrás! ¡Atrás!
+T34-D-07: Bufón de la corte
 
 [S35_MEMORY_H008_JUGGLER_MODE]
-Zombi Bufón Élite
+Bufón de élite
 
 [S35_MEMORY_H008_JUGGLER_RULES]
-El Bufón Élite absorbe periódicamente los proyectiles devolvibles de todo el patio y no cambia de fila si está vacío.
+Devuelve todos los proyectiles del patio
 
 [S35_MEMORY_H008_JUGGLER_NOTICE]
-Rebota gran variedad de disparos mientras hace malabares; elige bien tus plantas y deja sitio para los zombis que trae la ventisca.
+Elige plantas cuerpo a cuerpo y deja sitio para los zombis que trae la ventisca
 
 [S35_H16_QUEEN_NAME]
-Trono Helado
+T34-D-16: Trono helado
 
 [S35_H16_QUEEN_DESC]
-Trono Helado
+Trono helado
 
 [S35_H16_QUEEN_MODE]
-Tormenta Ártica
+Tormenta artica
 
 [S35_H16_QUEEN_RULE]
-La tormenta de arena helada trae zombis y cubre de escarcha las plantas a su paso.
+Una tormenta helada trae zombis y cubre de escarcha las plantas a su paso
 
 [S35_H16_QUEEN_GUARD_RULE]
-En este nivel los guardias reciben el cuádruple de daño de plantas.
+En este nivel los guardias reciben un 400% más daño
 
 [S35_H16_QUEEN_ESCAPE_RULE]
-Al escapar, la Reina Blanca invoca caballería y cambia de guardia.
+Al escapar, la Reina Blanca invoca caballería y cambia de guardia
 
 [S35_MEMORY_H008_CHRISTMAS_MODE]
 Tormenta artica
 
 [S35_MEMORY_H008_CHRISTMAS_RULES]
-La tormenta helada trae zombis y cubre de escarcha las plantas a su paso.
+Una tormenta helada trae zombis y cubre de escarcha las plantas a su paso
 
 [S35_MEMORY_H008_CHRISTMAS_NOTICE]
-El Bufón Élite devuelve proyectiles.
+¡Bufón en la corte!
 
 [S35_H16_QUEEN_BATTLE_RULE]
 Derriba al guardia para poder atacar a la Reina Blanca.
 
 [S35_H15_SHADOW_NAME]
-¡A la Luna Le Salieron Patas!
+T34-D-15: Hechicería vs ciencia
 
 [S35_H15_SHADOW_DESC]
-¡A la Luna Le Salieron Patas!
+Hechicería vs ciencia
 
 [S35_H15_SHADOW_MODE]
-Hechizo Lunar
+Hechizo lunar
 
 [S35_H15_SHADOW_MODE_DESC]
-La bruja transforma a Flor Lunar en una rana que salta a la derecha y corta el potenciación sombría.
+La bruja transforma a Flor Lunar en rana
 
 [S35_H15_SHADOW_RULE]
-Tras derrotar a la bruja, Flor Lunar necesita un hueco libre cerca de la rana para recuperarse.
+Tras derrotar a la bruja, Flor lunar necesita espacio para recuperarse
 
 [S35_MEMORY_H014_ZCORP_NAME]
-Prohibido Correr en Recepción
+T34-D-14: Carreras ZCorp
 
 [S35_MEMORY_H014_ZCORP_DESC]
-Prohibido Correr en Recepción
+Carreras ZCorp
 
 [S35_MEMORY_H014_ZCORP_MODE]
-Tras el Choque
+Atletas de silla
 
 [S35_MEMORY_H014_ZCORP_MODE_DESC]
-Al chocar contra una planta, la silla de oficina lanza al piloto directo hacia tu casa.
+El Atleta de silla choca contra una planta y se impulsa adelante
 
 [S35_MEMORY_H014_ZCORP_SUPPLY]
-Solo puede haber un máximo de dos Bonk Choy entre el tablero y la cinta transportadora.
+Solo puede haber un máximo de dos Bonk Choy
 
 [S35_MEMORY_H014_ZCORP_CONSULTANT]
-La Consultora empuja a los empleados cercanos hacia tu casa y hacia las filas vecinas.
+La Consultora empuja a los zombis cercanos hacia el frente o hacia las filas vecinas
 
 [S35_H1_BARRACKS_MODE]
-Cuartel General
+Cuartel general
 
 [S35_H1_BARRACKS_MODE_DESC]
-Destruye los barracones que generan tropas sin parar para ganar el combate.
+Destruye los barracones para ganar el combate
 
 [S35_H1_BARRACKS_RULE]
-Al perder su mapa, el asesino rodea hasta el fondo y ataca hacia la derecha.
+Al perder su mapa, el asesino se dirige al extremo izquierdo del patio
 
 [S35_H6_ROAD_PRESSURE_MODE]
-Desvío Vial
+Desvío
 
 [S35_H6_ROAD_PRESSURE_DESC]
 Los zombis giran siguiendo las flechas de la carretera; no se puede plantar en el camino.
 
 [S35_MEMORY_H005_ROCKET_SUPPLY]
-El suministro de Guisante Cósmico se pausa si hay dos entre tablero y cinta; desentierra uno si te quedas sin espacio.
+El suministro de Guisante cósmico se pausa si hay más de 2
 
 [S35_MEMORY_H005_ROCKET_TARGET]
-El cohete apunta a objetivos de todo el mapa, no solo de su fila; espera a que caiga el primer misil antes de cargar otro.
+El cohete apunta al objetivo más cercano del patio (uno a la vez)
 
 [S35_H14_FORMATION_NAME]
-¿Qué Fila Cubres Cuando Sopla el Viento?
+T34-D-14: Vientos del inframundo
 
 [S35_H14_FORMATION_DESC]
-¿Qué Fila Cubres Cuando Sopla el Viento?
+Vientos del inframundo
 
 [S35_H14_FORMATION_MODE]
-Formación Defensiva Subterránea
+Sinergía espiritual
 
 [S35_H14_FORMATION_RULE]
-Los torbellinos desvían los guisantes que cruzan el núcleo. Abre el plano espiritual para que Chile Fantasma dañe la formación de cerca.
+Los remolinos desvían proyectiles. Usa a Udumbara y Chile fantasma para atacar
 
 [S35_H14_FORMATION_ADVICE]
-Los torbellinos frenan los guisantes en el centro. Usa Loto Sombrío para abrir el plano espiritual y deja que Chile Fantasma ataque cuerpo a cuerpo.
+¡Remolinos espectrales!
 
 [S35_H05_SURFTIDE_NAME]
-Espera a Que Suelte la Tabla
+T34-D-05: Surf extremo
 
 [S35_H05_SURFTIDE_DESC]
-Espera a Que Suelte la Tabla
+Surf extremo
 
 [S35_H05_SURFTIDE_MODE]
-Marea y Tablas de Surf
+Marea y surf
 
 [S35_H05_SURFTIDE_RULES]
-La marea alta deja desembarcar a los surfistas dentro de tus líneas, mientras los pescadores arrastran tus plantas al agua.
+Cambios de marea, surfistas y pescadores en un mismo nivel
 
 [S35_H05_SURFTIDE_W1]
-Solo cuentan para el objetivo las tablas de surf clavadas en tierra.
+¡Surfistas!
 
 [S35_H14_TOWER_NAME]
-¿A Quién Espera Esta Torre?
+T34-D-14: Pagoda hambrienta
 
 [S35_H14_TOWER_DESC]
-¿A Quién Espera Esta Torre?
+Pagoda hambrienta
 
 [S35_H14_TOWER_MODE]
-Torre Devorazombis
+Pagoda aromática
 
 [S35_H14_TOWER_RULE]
-Los Caracubos blindados solo van por las filas 2 y 4. Toca una Torre libre para atrapar zombis de su casilla y de las adyacentes a izquierda y derecha.
+Toca en Pagoda aromática para atraer zombis y absorberlos
 
 [S35_H14_TOWER_ADVICE]
-¡Espera a que se acerquen los Caracubos blindados antes de tocar la Torre! Puedes atrapar dos a la vez y cambiar de planta mientras los digiere.
+¡Zombis caracubos en camino!
 
 [S35_H14_GHOSTBELT_NAME]
 La Cinta Embrujada 2
@@ -3729,7 +3873,7 @@ La Cinta Embrujada 2
 Visitantes del Más Allá
 
 [S35_H14_GHOSTBELT_RULE]
-Loto Sombrío abre el plano espiritual; Chile Fantasma devuelve a los hombres lobo a su forma normal.
+Udumbara abre el plano espiritual; Chile fantasma devuelve a los hombres lobo a su forma normal
 
 [S35_H14_GHOSTBELT_SPIRIT_HINT]
 Planta Loto Sombrío cuando salgan espectros y ten cuidado con los fuegos fatuos borrachos.
@@ -59507,13 +59651,13 @@ Los zombis aparecen cuando la marea sube
 No tienes suficientes Estabilizadores para empezar la partida.
 
 [PVZ1MODE_TIME_COUNTDOWN]
-T33 | Reinicio modo difícil:
+T35 | Reinicio modo difícil:
 
 [PVZ1MODE_TIME_ENERGY_NOT_ENOUGH_LOSS]
 ¡Derrota a los zombis antes de que la energía temporal se agote!
 
 [PVZ1MODE_TIME_RESET]
-S6 | Nuevos niveles en:
+S4 | Nuevos niveles en:
 
 [PVZ1MODE_TOUCHING]
 Mola 'mazo'
@@ -72480,13 +72624,13 @@ https://tos.ea.com/legalapp/mobileeula/US/{LOCALE}/{PLATFORM}/
 http://filead.talkyun.com.cn/tw/twyh.htm
 
 [SETTINGS_FPS_DISABLE]
-30 FPS
+Lenta (30 FPS)
 
 [SETTINGS_FPS_ENABLE]
-60 FPS
+Rápida (60 FPS)
 
 [SETTINGS_FPS_TITLE]
-Ajustes gráficos
+Velocidad de fotogramas
 
 [SETTINGS_GAMECREDITS_TITLE]
 Créditos
