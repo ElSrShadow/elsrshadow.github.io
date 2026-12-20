@@ -3,7 +3,7 @@
 
 [HEALTH_NOTICE_CONTENT_3]
 ^E2725B^Traducción al español^oldclr^ por ^FFFF00^The Saucer Team^oldclr^
-^FF9E6B^Versión actual: 4.3.2^oldclr^ | ^87CEFA^Parche: 1.0.1 (actualizado el 16/12/2026)^oldclr^
+^FF9E6B^Versión actual: 4.3.2^oldclr^ | ^87CEFA^Parche: 1.1.0 (actualizado el 20/12/2026)^oldclr^
 ^D22808^Copyright: PopCap Shangai, EA^oldclr^ | ^D22808^Distribución: TalkWeb, Melting Games^oldclr^
 
 [TRANSLATION_AUTHORS]
@@ -3227,16 +3227,16 @@ Tip: elimina los zombis congelados y ojo con las casillas doradas
 ¡Espejos mágicos!
 
 [NEW_PVP_MATCH_CONFIRMING]
-Confirmando estado del emparejamiento, espera...
+Confirmando estado del emparejamiento...
 
 [NEW_PVP_MATCH_CONFIRM_RETRY]
 No se pudo confirmar la partida. Toca para reintentar.
 
 [NEW_PVP_MATCH_WAITING]
-Buscando rival, espera un momento...
+Buscando rival...
 
 [NEW_PVP_MATCH_RECOVERY_ENDED]
-No se pudo retomar la partida anterior. Vuelve a la sala doble para revisar el estado.
+No se pudo retomar la partida anterior. Vuelve a la sala para revisar el estado.
 
 [NEW_PVP_PRESTART_FAILED]
 Error al iniciar el combate. Sal y vuelve a buscar partida.
