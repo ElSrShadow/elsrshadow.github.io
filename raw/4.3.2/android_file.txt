@@ -3,7 +3,7 @@
 
 [HEALTH_NOTICE_CONTENT_3]
 ^E2725B^Traducción al español^oldclr^ por ^FFFF00^The Saucer Team^oldclr^
-^FF9E6B^Versión actual: 4.3.2^oldclr^ | ^87CEFA^Parche: 1.1.2 (actualizado el 22/12/2026)^oldclr^
+^FF9E6B^Versión actual: 4.3.2^oldclr^ | ^87CEFA^Parche: 1.1.3 (actualizado el 22/12/2026)^oldclr^
 ^D22808^Copyright: PopCap Shangai, EA^oldclr^ | ^D22808^Distribución: TalkWeb, Melting Games^oldclr^
 
 [TRANSLATION_AUTHORS]
@@ -2120,7 +2120,7 @@ A.K.E.E
 Casco
 
 [AKEE_AVATAR_PLANTFOOD_DESCRIPTION]
-Combina semillas de fuego ^EF0123^(explosión 2x1)^oldclr^ y hielo ^0072FF^(ralentización)^oldclr^ al usar Nutrientes.
+Combina semillas de fuego ^FF8000^(explosión 2x1)^oldclr^ y hielo ^0072FF^(ralentización)^oldclr^ al usar Nutrientes.
 ^D22808^Daño: 200^oldclr^
 
 [AKEE_DESCRIPTION]
@@ -7018,7 +7018,7 @@ F. Los 100 ganadores del cuarto sorteo, recibirán el 0,4% de las recompensas ac
 ^FF8000^Temporada: Verano anaranjado^oldclr^
 
 [BATTLE_ORDER_DESCRIPTION_ANDROID_1_WINTER]
-^4DD4DB^Temporada: Invierno gris^oldclr^
+^00AAE4^Temporada: Invierno gris^oldclr^
 
 [BATTLE_ORDER_DESCRIPTION_ANDROID_2]
 
@@ -7052,7 +7052,7 @@ F. Los 100 ganadores del cuarto sorteo, recibirán el 0,4% de las recompensas ac
 ^FF8000^Temporada: Verano anaranjado^oldclr^
 
 [BATTLE_ORDER_DESCRIPTION_IOS_1_WINTER]
-^4DD4DB^Temporada: Invierno gris^oldclr^
+^00AAE4^Temporada: Invierno gris^oldclr^
 
 [BATTLE_ORDER_DESCRIPTION_IOS_2]
 
@@ -10381,7 +10381,7 @@ Completa 3 Niveles de cualquier Mundo
 Obtén 20 Piezas de cualquier planta
 
 [CALL_OF_WISH_TASK_NAME_6]
-Completa una Misión
+Completa un Reto diario
 
 [CALL_OF_WISH_TASK_NAME_7]
 Obtén 50 Puntos hoy
@@ -13577,7 +13577,7 @@ Despertar: ^D22808^70 % de probabilidad^oldclr^ de activar Nutrientes al plantar
 
 [COTTONYETI_NEW_SKILL_LEVEL5_DES]
 El muñeco destruye zombis, libera carámbanos y desata una ventisca al llegar a la última columna.
-^E2725B^Especial: tras derrotar 5 zombis, sus carámbanos pegan más duro.^oldclr^
+^E2725B^Especial: tras derrotar ^D22808^5 ^E2725B^zombis, sus carámbanos pegan más duro.^oldclr^
 
 [COTTONYETI_PEDIA]
 El algodón (Gossypium hirsutum y otras especies) es una planta de clima cálido cultivada por sus cápsulas que liberan fibras blancas y suaves. Estas fibras vegetales son hiladas para producir tela, siendo el algodón la principal fibra textil natural del mundo.
@@ -20474,7 +20474,7 @@ Despertar: ^D22808^60 % de probabilidad^oldclr^ de activar Nutrientes al plantar
 ^DB8117^Nutrientes: deja un rastro de fuego por la fila que hace 175 DPS / 0.25 s ^D22808^Duración: 2 s^oldclr^
 
 [FIREPEASHOOTER_NEW_SKILL_LEVEL5_DES]
-^D22808^20% de probabilidad^oldclr^ de disparar una bomba de fuego cuya explosión ^EF0123^incendia^oldclr^ zombis en un área de abanico.
+^D22808^20% de probabilidad^oldclr^ de disparar una bomba de fuego cuya explosión ^FF8000^incendia^oldclr^ zombis en un área de abanico.
 
 [FIREPEASHOOTER_PLANTFOOD_DESCRIPTION]
 Deja un rastro de fuego que descongela plantas y daña a los zombis de la fila
@@ -23571,7 +23571,7 @@ Válido por ^FF0000^{NUM} d^oldclr^
 
 3. Las recompensas se emitirán automáticamente tras el anuncio de la clasificación a las 22:00
 
-^4DD4DB^Temporada: Invierno sobre hielo^oldclr^
+^00AAE4^Temporada: Invierno sobre hielo^oldclr^
 
 [GINGLEBELL_DESCRIPTION_TITLE]
 ¿CÓMO JUGAR?
@@ -23848,11 +23848,11 @@ Come snacks o muerde zombis para aumentar su energía.
 ^E2725B^Ataque especial: hace 100 DPS en un área 3x3^oldclr^
 
 [GLUTTONYDRAGON_NEW_SKILL_LEVEL2_DES]
-Reduce el consumo de energía en un ^D22808^10 %^oldclr^
+Reduce el consumo de energía en un ^D22808^10 %
 ^4DD4DB^Las llamaradas se tornan azules pasado 50 s, doblando el daño.^oldclr^
 
 [GLUTTONYDRAGON_NEW_SKILL_LEVEL3_DES]
-Reduce el consumo de energía en un ^D22808^20 %^oldclr^
+Reduce el consumo de energía en un ^D22808^20 %
 ^A048CF^Las llamas azules pasan a ser púrpuras tras 100 s, triplicando el daño.^oldclr^
 
 [GLUTTONYDRAGON_NEW_SKILL_LEVEL4_DES]
@@ -23860,7 +23860,7 @@ Despertar: ^D22808^60 % de probabilidad^oldclr^ de activar Nutrientes al plantar
 ^DB8117^Nutrientes: se traga a 3 zombis y recupera un 20% de energía por cada uno, derriba al resto.^oldclr^
 
 [GLUTTONYDRAGON_NEW_SKILL_LEVEL5_DES]
-Al final de sus llamaradas, crea un clon que escupe bolas de fuego a los zombis para ^EF0123^incendiarlos^oldclr^
+Al final de sus llamaradas, crea un clon que escupe bolas de fuego a los zombis para ^FF8000^incendiarlos^oldclr^
 
 [GLUTTONYDRAGON_PLANTFOOD_DESCRIPTION]
 Arrastra a 3 zombis, se los traga y recupera energía por cada uno.
@@ -27619,7 +27619,7 @@ Despertar: ^D22808^80 % de probabilidad^oldclr^ de activar Nutrientes al plantar
 ^DB8117^Nutrientes: invoca 9 fantasmas en casillas aleatorias del patio, hacen 140 DPS. ^D22808^Duración: 5 s^oldclr^
 
 [JACKOLANTERN_NEW_SKILL_LEVEL5_DES]
-Cada 15 s, invoca un fantasma que posee zombis y los ^EF0123^incendia ^D22808^Daño por segundo: 120^oldclr^
+Cada 15 s, invoca un fantasma que posee zombis y los ^EF0123^incendia ^D22808^Daño por segundo: 120
 ^FF8000^Duración del fuego: 4 s (zombis pequeños) - 3 s (medianos) - 2 s (grandes)^oldclr^
 
 [JACKOLANTERN_PLANTFOOD_DESCRIPTION]
@@ -27632,7 +27632,7 @@ Lanza llamaradas a corta distancia
 Nivel 2
 
 [JACKOLANTERN_SKILL_LEVEL1_DES]
-^4DD4DB^Fuego extendido:^oldclr^ aumenta el alcance de sus llamas en 1 casilla.
+^4DD4DB^Fuego extendido:^oldclr^ aumenta el alcance de sus llamas en 1 casilla
 
 [JACKOLANTERN_SKILL_LEVEL2]
 Nivel 3
@@ -27644,7 +27644,7 @@ Nivel 3
 Nivel 5
 
 [JACKOLANTERN_SKILL_LEVEL5_DES]
-^DB8117^Calabaza fantasmal:^oldclr^ invoca fantasmas de vez en cuando que poseen zombis y los prenden en llamas.
+^DB8117^Calabaza fantasmal:^oldclr^ invoca fantasmas de vez en cuando que poseen zombis y los prenden en llamas
 
 [JACKOLANTERN_TOOLTIP]
 Lanza llamaradas a corta distancia
@@ -49204,7 +49204,7 @@ Capsicum
 Lanza chiles en llamas y calienta a las plantas cercanas. ^D22808^Daño de área: 10^oldclr^
 
 [PEPPERPULT_NEW_SKILL_LEVEL2_DES]
-Sus chiles ^EF0123^incendian^oldclr^ zombis durante ^D22808^2 s ^EF0123^Daño por segundo: 75^oldclr^
+Sus chiles ^FF8000^incendian^oldclr^ zombis durante ^D22808^2 s ^FF8000^Daño por segundo: 75^oldclr^
 
 [PEPPERPULT_NEW_SKILL_LEVEL3_DES]
 Ataca con fuego azul, el cual, inflige un ^D22808^25 %^oldclr^ de daño adicional.
@@ -73949,7 +73949,7 @@ Colonias de moho
 Sobrevive al ataque zombi con la mayor parte de las plantas que elegimos por ti
 
 [STARCHALLENGE_MOSTLY_PRESET_SMALLGAME]
-Combina esferas y derrota zombis con la mayoría de las plantas preseleccionadas
+Haz combinaciones para derrotar a los zombis
 
 [STARCHALLENGE_NINJAJUMP]
 Esquiva los obstáculos y ayuda al Zombidito ninja a alcanzar la meta
@@ -84784,10 +84784,10 @@ Wasabia
 Da latigazos por delante y por detrás.
 
 [WASABIWHIP_NEW_SKILL_LEVEL2_DES]
-Sus latigazos ^EF0123^incendian^oldclr^ zombis, infligiéndoles ^D22808^30^oldclr^ puntos de daño durante ^D22808^5 s^oldclr^
+Sus latigazos ^FF8000^incendian^oldclr^ zombis, infligiéndoles ^D22808^30^oldclr^ puntos de daño durante ^D22808^5 s^oldclr^
 
 [WASABIWHIP_NEW_SKILL_LEVEL3_DES]
-Sus latigazos ^EF0123^incendian^oldclr^ zombis, infligiéndoles ^D22808^60^oldclr^ puntos de daño durante ^D22808^5 s^oldclr^
+Sus latigazos ^FF8000^incendian^oldclr^ zombis, infligiéndoles ^D22808^60^oldclr^ puntos de daño durante ^D22808^5 s^oldclr^
 
 [WASABIWHIP_NEW_SKILL_LEVEL4_DES]
 Despertar: ^D22808^25 % de probabilidad^oldclr^ de activar Nutrientes al plantarse.
