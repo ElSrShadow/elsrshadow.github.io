@@ -1,6 +1,9 @@
-﻿[HEALTH_NOTICE_CONTENT_3]
+﻿[#OF#]
+# de #
+
+[HEALTH_NOTICE_CONTENT_3]
 ^E2725B^Traducción al español^oldclr^ por ^FFFF00^The Saucer Team^oldclr^
-^FF9E6B^Versión actual: 4.3.2^oldclr^ | ^87CEFA^Parche: 1.1.1 (actualizado el 21/12/2026)^oldclr^
+^FF9E6B^Versión actual: 4.3.2^oldclr^ | ^87CEFA^Parche: 1.1.2 (actualizado el 22/12/2026)^oldclr^
 ^D22808^Copyright: PopCap Shangai, EA^oldclr^ | ^D22808^Distribución: TalkWeb, Melting Games^oldclr^
 
 [TRANSLATION_AUTHORS]
@@ -165,8 +168,329 @@ Tip: las lápidas invocan refuerzos
 [S35_N32_ENERGY_HINT]
 Tip: ¡no dejes que la energía temporal se agote!
 
-[#OF#]
-# de #
+[CUSTOM_SERVER]
+Servidor de juego
+
+[CUSTOM_SERVER_OFFICIAL]
+Oficial
+
+[CUSTOM_SERVER_PRIVATE]
+Privado
+
+[CUSTOM_SERVER_RESTART]
+(reinicio)
+
+[CUSTOM_FULL_LAWN]
+Vista amplia
+
+[DEBUG_MENU_CONFIRM]
+CONFIRMAR
+
+[DEBUG_MENU_HIDE_SESSION]
+Ocultar esta vez
+
+[DEBUG_MENU_HIDE_ALWAYS]
+Ocultar siempre
+
+[DEBUG_MENU_LANE]
+Línea
+
+[DEBUG_MENU_ACTION]
+Acción
+
+[DEBUG_MENU_COLUMN]
+Columna
+
+[DEBUG_MENU_DROPS]
+Drops
+
+[DEBUG_MENU_ALL_TYPES]
+Todos
+
+[DEBUG_MENU_START_LEVEL]
+Iniciar nivel
+
+[DEBUG_MENU_NOT_READY_REOPEN_AFTER_BOOT]
+No listo: reabre tras reinicio
+
+[DEBUG_MENU_COSTUMES]
+Atuendos
+
+[DEBUG_MENU_OWN_EVERY_COSTUME]
+Desbloquear todos
+
+[DEBUG_MENU_SET_ALL_PLANTS]
+Equipar todos
+
+[DEBUG_MENU_BASE_LOOK]
+Aspecto base
+
+[DEBUG_MENU_COSTUME]
+Atuendo
+
+[DEBUG_MENU_PER_PLANT]
+Por planta
+
+[DEBUG_MENU_CHEAT_TOGGLES]
+Trucos
+
+[DEBUG_MENU_LEVEL]
+Nivel
+
+[DEBUG_MENU_PLANT_LEVEL]
+Nivel de planta
+
+[DEBUG_MENU_WIN_LEVEL]
+Completar nivel
+
+[DEBUG_MENU_AUTO_WIN_LEVELS]
+Auto-completar niveles
+
+[DEBUG_MENU_STOP_FALLING_SUN]
+Sin goteo solar
+
+[DEBUG_MENU_KILL_ALL_ZOMBIES]
+Destruir zombis
+
+[DEBUG_MENU_KILL_ALL_PLANTS]
+Destruir plantas
+
+[DEBUG_MENU_PLANT_FOOD_ALL_PLANTS]
+Nutrientes para todos
+
+[DEBUG_MENU_REMOVE_MOWERS]
+Desactivar cortadoras
+
+[DEBUG_MENU_SPAWN]
+Spawm
+
+[DEBUG_MENU_ZOMBIES]
+Zombis
+
+[DEBUG_MENU_PLANTS]
+Plantas
+
+[DEBUG_MENU_RANDOM_PLANTS]
+Plantas random
+
+[DEBUG_MENU_ALL_PLANTS]
+Todas las plantas
+
+[DEBUG_MENU_ALL_ZOMBIES]
+Todos los zombis
+
+[DEBUG_MENU_SUN_AND_PLANT_FOOD]
+Sol y Nutrientes
+
+[DEBUG_MENU_ADD_1000_SUN]
++1000 soles
+
+[DEBUG_MENU_SUN_9990]
+9990 soles
+
+[DEBUG_MENU_LOCK_SUN_9990]
+Sol infinito
+
+[DEBUG_MENU_FILL_PLANT_FOOD]
+Llenar Nutrientes
+
+[DEBUG_MENU_LOCK_PLANT_FOOD_FULL]
+Nutrientes infinitos
+
+[DEBUG_MENU_SPEED]
+Velocidad
+
+[DEBUG_MENU_LAWN_ZOOM]
+Vista del jardín
+
+[DEBUG_MENU_VIEW]
+Vista
+
+[DEBUG_MENU_TEST_WATERMARK]
+Marca de agua
+
+[DEBUG_MENU_PROFILE]
+Perfil
+
+[DEBUG_MENU_CURRENCY]
+Economía
+
+[DEBUG_MENU_ADD_1K_GEMS]
++1K Joyas
+
+[DEBUG_MENU_ADD_10K_GEMS]
++10K Joyas
+
+[DEBUG_MENU_ADD_100K_GEMS]
++100K Joyas
+
+[DEBUG_MENU_ADD_100K_COINS]
++100K Monedas
+
+[DEBUG_MENU_ADD_1M_COINS]
++1M Monedas
+
+[DEBUG_MENU_ADD_10M_COINS]
++10M Monedas
+
+[DEBUG_MENU_ADD_100M_COINS]
++100M Monedas
+
+[DEBUG_MENU_UNLOCKS]
+Desbloqueo
+
+[DEBUG_MENU_ALL_LEVELS]
+Todos los niveles
+
+[DEBUG_MENU_SKIP_ALL_TUTORIALS]
+Omitir tutoriales
+
+[DEBUG_MENU_EXPORT_SESSION_TXT]
+Exportar sesión (.txt)
+
+[DEBUG_MENU_UNLOCK_ALL_COSTUMES]
+Todos los atuendos
+
+[DEBUG_MENU_GAMEPLAY]
+Gameplay
+
+[DEBUG_MENU_FORCE_PLANT_LEVEL]
+Forzar nivel de planta
+
+[DEBUG_MENU_MODES]
+Modos
+
+[DEBUG_MENU_PROGRESS]
+Progreso
+
+[DEBUG_MENU_DEBUG_DRAWING]
+Debug Drawing
+
+[DEBUG_MENU_FREE_PLANTING]
+Plantado gratis
+
+[DEBUG_MENU_NO_COOLDOWN_NEW_PACKETS]
+Recarga instantánea
+
+[DEBUG_MENU_FREE_PLANT_FOOD]
+Nutrientes gratis
+
+[DEBUG_MENU_HEALTH_BARS]
+Barras de vida
+
+[DEBUG_MENU_LEADER_ZOMBIES]
+Zombis abanderados
+
+[DEBUG_MENU_PLANT_FOOD_ZOMBIES]
+Zombis iluminados
+
+[DEBUG_MENU_NO_PLANT_BOOSTS]
+Suprimir mej. de planta
+
+[DEBUG_MENU_FREEZE_LEVEL_TIMER]
+Congelar temporizador
+
+[DEBUG_MENU_VASEBREAKER_WAVE_ALWAYS_DONE]
+Rompejarrones: completar oleadas
+
+[DEBUG_MENU_NO_DANGER_ROOM_PLANTS]
+Zona infinito: sin plantas
+
+[DEBUG_MENU_NEKOTAIL_ALWAYS_HUGE_STAB]
+Rabo de gato: misil colosal
+
+[DEBUG_MENU_FAST_WAKING_BEE]
+Bernie: a toda marcha
+
+[DEBUG_MENU_SOU_DA_CHE_KEEP_CARDS]
+Expedición espacial: mantener cartas
+
+[DEBUG_MENU_SOU_DA_CHE_MAX_STABILITY]
+Expedición espacial: energía máxima
+
+[DEBUG_MENU_PVP_MIRROR_GUARD_SHROOM]
+PvP: Seta guardia espejo
+
+[DEBUG_MENU_EASY_ADVENTURE]
+Aventura fácil
+
+[DEBUG_MENU_ZOMBOSS_UNLOCKED_RIFT]
+Búsqueda de Penny: Zomboss activo
+
+[DEBUG_MENU_ENABLE_LOTTERY]
+Activar lotería
+
+[DEBUG_MENU_FAKE_LOTTERY_RESULTS]
+Lotería: resultados falsos
+
+[DEBUG_MENU_NO_POP_UPS]
+Quitar pop-ups
+
+[DEBUG_MENU_LOD_NARRATIVES]
+Fiesta de piñatas: diálogos
+
+[DEBUG_MENU_PENNY_CLASSROOM]
+Aula de Penny
+
+[DEBUG_MENU_COLLISION_RECTS]
+Márgenes de colisión
+
+[DEBUG_MENU_UI_RECTS]
+Márgenes de UI
+
+[DEBUG_MENU_UI_NAMES]
+Nombres de UI
+
+[DEBUG_MENU_WORLD_MAP_HITBOXES]
+Hitboxes del mapa
+
+[DEBUG_MENU_FLAME_LADY_RECT]
+Reina de fuego: márgen de ataque
+
+[DEBUG_MENU_GAME_PICKS]
+Lugar de spawmeo
+
+[DEBUG_MENU_PLACE_GAME_PICKS_SPOT]
+Ubicar: cuadrícula
+
+[DEBUG_MENU_PLACE_AT_LANE_COLUMN]
+Ubicar: fila / columna
+
+[DEBUG_MENU_GIVE_SEED_PACKET]
+Soltar paquete de semillas
+
+[DEBUG_MENU_FROZEN]
+Congelar
+
+[DEBUG_MENU_FULL]
+Completo
+
+[DEBUG_MENU_ORIGINAL]
+Original
+
+[DEBUG_MENU_MAIN_WORLDS]
+Mundos
+
+[DEBUG_MENU_WORLD_EXTRAS_CHALLENGES_DANGER_ROOMS_TESTS]
+Extras
+
+[DEBUG_MENU_SANDBOX]
+Sandbox
+
+[DEBUG_MENU_BIRTHDAY]
+Cumpleañoz
+
+[DEBUG_MENU_RIFTS]
+Búsqueda de Penny
+
+[DEBUG_MENU_PVZ1]
+Clásico
+
+[DEBUG_MENU_UNCHARTED]
+Tierras ocultas
+
+[DEBUG_MENU_OTHER]
+Otros
 
 [ACCESSORY_EXCHANGE_FAILED]
 ERROR EN EL INTERCAMBIO
@@ -23247,31 +23571,31 @@ Válido por ^FF0000^{NUM} d^oldclr^
 
 3. Las recompensas se emitirán automáticamente tras el anuncio de la clasificación a las 22:00
 
-^FF8000^Temporada: Halloween espeluznante^oldclr^
+^4DD4DB^Temporada: Invierno sobre hielo^oldclr^
 
 [GINGLEBELL_DESCRIPTION_TITLE]
 ¿CÓMO JUGAR?
 
 [GINGLEBELL_HOWTOPLAY_1_DESCRIPTION]
-Samhain: convierte a las plantas cercanas en fantasmas
+Oleada de nieve: una fuerte ventisca congela casillas vacías y destruye plantas
 
 [GINGLEBELL_HOWTOPLAY_2_DESCRIPTION]
-Fantasmas: se dirigen hacia Samhain y lo ponen en modo espectral
+Hielo: impide el plantado, derrítelo con plantas de fuego
 
 [GINGLEBELL_HOWTOPLAY_3_DESCRIPTION]
-Samhain: es invulnerable a los proyectiles directos en el modo espectral
+Patinadora artíztica: se mueve más rápido sobre hielo y esquiva proyectiles
 
 [GINGLEBELL_HOWTOPLAY_4_DESCRIPTION]
-Modificador 1:
+Casillas seguras: las plantas en ellas no pueden ser congeladas por ventiscas
 
 [GINGLEBELL_HOWTOPLAY_5_DESCRIPTION]
-Modificador 2:
+Modificador 1:
 
 [GINGLEBELL_HOWTOPLAY_6_DESCRIPTION]
-Modificador 3:
+Modificador 2:
 
 [GINGLEBELL_HOWTOPLAY_7_DESCRIPTION]
-Modificador 4:
+Modificador 3:
 
 [GINGLEBELL_PARTIC_NUM]
 Participantes: {NUMBER}
@@ -70850,7 +71174,7 @@ Reduce a los zombis y los debilita
 Reducir
 
 [SIGN_NOW]
-Acceder
+RECLAMAR
 
 [SINGLE_HANDED_TUTORIAL_1]
 Mueve el carro de mina para atacar zombis de diferentes líneas
