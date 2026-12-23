@@ -3,7 +3,7 @@
 
 [HEALTH_NOTICE_CONTENT_3]
 ^E2725B^Traducción al español^oldclr^ por ^FFFF00^The Saucer Team^oldclr^
-^FF9E6B^Versión actual: 4.3.2^oldclr^ | ^87CEFA^Parche: 1.1.3 (actualizado el 22/12/2026)^oldclr^
+^FF9E6B^Versión actual: 4.3.2^oldclr^ | ^87CEFA^Parche: 1.1.4 (actualizado el 22/12/2026)^oldclr^
 ^D22808^Copyright: PopCap Shangai, EA^oldclr^ | ^D22808^Distribución: TalkWeb, Melting Games^oldclr^
 
 [TRANSLATION_AUTHORS]
@@ -34052,7 +34052,7 @@ El escudo cubre plantas de un ^D22808^área 3x3^oldclr^
 Flor lunar radia un brillo que potencia a las plantas sombrías adyacentes.
 
 [MOONFLOWER_IZ]
-Flor lunar (Yo, zombi)
+Flor lunar (Yo, Zombi)
 
 [MOONFLOWER_IZ_DESCRIPTION]
 
@@ -55897,7 +55897,7 @@ Miscelánea
 Rompejarrones
 
 [PVZ1MODE_MINIGAME_TAB_NAME3]
-Yo, zombi
+Yo, Zombi
 
 [PVZ1MODE_MINIGAME_TAB_NAME4]
 Yo, planta
@@ -56166,7 +56166,7 @@ Asistentes al ataque
 Los asistentes de ZCorp están listos para la acción.
 
 [PVZ1MODE_ZOMBIE]
-Yo, zombi
+Yo, Zombi
 
 [PVZ1MODE_ZOMBIECHANGER]
 Zombificador
@@ -68656,7 +68656,7 @@ Derrota a {NUMBER} zombis con Petacereza
 Desliza el carro de mina para proteger a la Bipetidora de encima
 
 [S35_H1_ASSASSIN_DESC]
-Asesino suelto
+Ejército numeroso
 
 [S35_H1_ASSASSIN_KILLS]
 Derrota a {NUMBER} zombis con {NAME}
@@ -68668,34 +68668,34 @@ Daga oculta
 Al perder su mapa, el zombi jingke se teletransporta al extremo izquierdo del patio
 
 [S35_H1_ASSASSIN_NAME]
-T34-D-01: Asesino suelto
+T34-D-01: Ejército numeroso
 
 [S35_H1_ASSASSIN_POLE_RULE]
 El saltador de pértiga sobrevuela plantas bajas y arroja su pértiga tras sufrir daños
 
 [S35_H1_BARRACKS_MODE]
-Cuartel general
+Acampada zombi
 
 [S35_H1_BARRACKS_MODE_DESC]
-Destruye los barracones para ganar el combate
+Las tiendas generarán zombis sin parar, ¡destrúyelas lo antes posible!
 
 [S35_H1_BARRACKS_RULE]
-Al perder su mapa, el asesino se dirige al extremo izquierdo del patio
+¡Tiendas de campaña!
 
 [S35_H02_SNOWBALL_ADVICE]
-Tip: ¡cuidado con los zombis y la bola de nieve!
+Tip: zombis y zomboides mueven bolas de nieve
 
 [S35_H02_SNOWBALL_DESC]
-Frío como témpano
+Limpieza de invierno
 
 [S35_H02_SNOWBALL_MODE]
 Bolas de nieve
 
 [S35_H02_SNOWBALL_NAME]
-T34-D-02: Frío como témpano
+T34-D-02: Limpieza de invierno
 
 [S35_H02_SNOWBALL_RULE]
-Aparecen bolas de nieve que son empujadas por proyectiles y zomboides
+Aparecen bolas de nieve que aplastan plantas al rodar. Empújalas con proyectiles o zomboides
 
 [S35_H3_WITCH_DESC]
 Brujas al acecho
@@ -68725,13 +68725,13 @@ Cambios de marea, surfistas y pescadores en un mismo nivel
 ¡Surfistas!
 
 [S35_H06_COPY_RULE]
-Calabaza no frena los pulpos; si Apisonaflor se gasta al atacar, también cuenta como baja.
+Tip: usa a Apisonaflor con moderación
 
 [S35_H06_MEME_TITLE]
-Rey del derrape
+T34-D-06: Rey del derrape
 
 [S35_H6_ROAD_PRESSURE_DESC]
-Los zombis giran siguiendo las flechas de la carretera; no se puede plantar en el camino.
+Aparecen flechas que dictan el curso de los zombis
 
 [S35_H6_ROAD_PRESSURE_MODE]
 Desvío
@@ -68749,28 +68749,28 @@ Sinergía espiritual
 T34-D-14: Vientos del inframundo
 
 [S35_H14_FORMATION_RULE]
-Los remolinos desvían proyectiles. Usa a Udumbara y Chile fantasma para atacar
+¡Remolinos espectrales!
 
 [S35_H14_GHOSTBELT_DESC]
-La Cinta Embrujada 2
+T34-D-14: Navidad embrujada
 
 [S35_H14_GHOSTBELT_GOAL_KILLS]
 Elimina al menos 12 zombis con Chile Fantasma
 
 [S35_H14_GHOSTBELT_MODE]
-Visitantes del Más Allá
+Reino espiritual
 
 [S35_H14_GHOSTBELT_NAME]
-La Cinta Embrujada 2
+Navidad embrujada
 
 [S35_H14_GHOSTBELT_RULE]
-Udumbara abre el plano espiritual; Chile fantasma devuelve a los hombres lobo a su forma normal
+Udumbara abre el plano espiritual, usa a Chile fantasma para asustar hombres lobo
 
 [S35_H14_GHOSTBELT_SPIRIT_HINT]
-Planta Loto Sombrío cuando salgan espectros y ten cuidado con los fuegos fatuos borrachos.
+Tip: planta a Udumbara para atar espíritus
 
 [S35_H14_TOWER_ADVICE]
-¡Zombis caracubos en camino!
+¡Zombis caracubo en camino!
 
 [S35_H14_TOWER_DESC]
 Pagoda hambrienta
@@ -68782,7 +68782,7 @@ Pagoda aromática
 T34-D-14: Pagoda hambrienta
 
 [S35_H14_TOWER_RULE]
-Toca en Pagoda aromática para atraer zombis y absorberlos
+Tip: toca en Pagoda aromática para accionarla
 
 [S35_H15_CLOCKWORK_HINT]
 ¡Zombistein cascanueces en marcha!
@@ -68794,7 +68794,7 @@ Destruye {GRID_ITEMS} muñecos de nieve
 ¡Farolillos!
 
 [S35_H15_MEME_TITLE]
-Era Glacial
+T34-D-15: Arboleda de la properidad
 
 [S35_H15_QIGONG_HINT]
 Tip: bloquea al Zombi qigong con Rábanos blancos
@@ -68806,40 +68806,40 @@ Hechicería vs ciencia
 Hechizo lunar
 
 [S35_H15_SHADOW_MODE_DESC]
-La bruja transforma a Flor Lunar en rana
+La bruja transforma tus Flores lunares en ranas
 
 [S35_H15_SHADOW_NAME]
 T34-D-15: Hechicería vs ciencia
 
 [S35_H15_SHADOW_RULE]
-Tras derrotar a la bruja, Flor lunar necesita espacio para recuperarse
+Tip: derrota la bruja para deshacer el hechizo
 
 [S35_H15_SNOW_MODE]
-Oro bajo la Nieve
+Árboles de dinero
 
 [S35_H15_SNOW_MODE_DESC]
-Despeja obstáculos para activar las casillas doradas; si las pierdes, dejan de dar sol.
+Destrúyelos para liberar casillas doradas y activarlas; si quitas una planta de encima, dejan de dar sol
 
 [S35_H15_SNOW_OPENING_HINT]
-Si una casilla dorada pierde su planta, no volverá a generar sol.
+Tip: ojo con las casillas doradas
 
 [S35_H16_QUEEN_BATTLE_RULE]
-Derriba al guardia para poder atacar a la Reina Blanca.
+¡Un ejército se acerca!
 
 [S35_H16_QUEEN_DESC]
-Trono helado
+Batalla navideña 2
 
 [S35_H16_QUEEN_ESCAPE_RULE]
-Al escapar, la Reina Blanca invoca caballería y cambia de guardia
+¡Caballería de la reina!
 
 [S35_H16_QUEEN_GUARD_RULE]
-En este nivel los guardias reciben un 400% más daño
+Tip: Peluda de brezal es buena contra guardias
 
 [S35_H16_QUEEN_MODE]
 Tormenta artica
 
 [S35_H16_QUEEN_NAME]
-T34-D-16: Trono helado
+T34-D-16: Batalla navideña 2
 
 [S35_H16_QUEEN_RULE]
 Una tormenta helada trae zombis y cubre de escarcha las plantas a su paso
@@ -68854,7 +68854,7 @@ T34-D-03: Resurrección impura
 Refuerzos de ultratumba
 
 [S35_MEMORY_H03_V4_RULES]
-Destruir lápidas libera Bufones, pero dejarlas en pie invoca refuerzos
+Tip: destruye las lápidas cuanto antes
 
 [S35_MEMORY_H03_V4_SUMMON]
 ¡Nigromancia!
@@ -68866,7 +68866,7 @@ Zombificador
 T34-D-04: Pequeños pero matones
 
 [S35_MEMORY_H04_RULES]
-Transforma zombiditos en Zombisteins y solo recibe daño cuando está activo
+Tip: cuidado con los zombificadores
 
 [S35_MEMORY_H005_ROCKET_DESC]
 Apolo XI
@@ -68881,13 +68881,13 @@ Aparecen cohetes espaciales que pueden ser tripulados por plantas o zombis
 T34-D-05: Apolo XI
 
 [S35_MEMORY_H005_ROCKET_SUPPLY]
-El suministro de Guisante cósmico se pausa si hay más de 2
+Tip: solo puedes tener 2 suministros de guisante
 
 [S35_MEMORY_H005_ROCKET_TARGET]
-El cohete apunta al objetivo más cercano del patio (uno a la vez)
+Tip: usa el cohete para atacar al zombi más cercano
 
 [S35_MEMORY_H007_MIRROR_DESC]
-Espejito, espejito
+El Último Batallón
 
 [S35_MEMORY_H007_MIRROR_MODE]
 Espejos mágicos
@@ -68896,7 +68896,7 @@ Espejos mágicos
 Aparecen varios espejos que transportan proyectiles y zombis por el patio
 
 [S35_MEMORY_H007_MIRROR_NAME]
-T34-D-07: Espejito, espejito
+T34-D-07: El Último Batallón
 
 [S35_MEMORY_H008_CHRISTMAS_MODE]
 Tormenta artica
@@ -68911,7 +68911,7 @@ Una tormenta helada trae zombis y cubre de escarcha las plantas a su paso
 Bufón de élite
 
 [S35_MEMORY_H008_JUGGLER_NAME]
-T34-D-07: Bufón de la corte
+T34-D-08: Batalla navideña
 
 [S35_MEMORY_H008_JUGGLER_NOTICE]
 Elige plantas cuerpo a cuerpo y deja sitio para los zombis que trae la ventisca
@@ -68938,70 +68938,70 @@ T34-D-14: Carreras ZCorp
 Solo puede haber un máximo de dos Bonk Choy
 
 [S35_MEMORY_HARD_DESC_009]
-Sub zero
+Invierno eterno
 
 [S35_MEMORY_HARD_MODE_009]
-Hielo extremo
+Dominio glacial
 
 [S35_MEMORY_HARD_MODE_010]
-Poción Venenosa
+Alquimia tóxica
 
 [S35_MEMORY_HARD_MODE_011]
-Poción Ígnea
+Alquimia ígnea
 
 [S35_MEMORY_HARD_MODE_012]
-Poción de Invulnerabilidad
+Alquimia oscura
 
 [S35_MEMORY_HARD_MODE_013]
 Rompejarrones
 
 [S35_MEMORY_HARD_MODE_015]
-Yo, Zombi
+Doctor del mal
 
 [S35_MEMORY_HARD_MODE_016]
-Calco Botánico
+Reto artístico
 
 [S35_MEMORY_HARD_MODE_DESC_009]
-Sobrevive con plantas de hielo. Aparecen pociones que congelan zombis y muchos Troglobocados
+Las plantas de 2da generación son de hielo. Aparecen pociones que congelan zombis
 
 [S35_MEMORY_HARD_MODE_DESC_010]
-Solo puedes elegir plantas venenosas. Las pociones envenenan a los zombis que las beben.
+Las plantas de 2da generación son venenosas. Aparecen pociones que envenenan zombis
 
 [S35_MEMORY_HARD_MODE_DESC_011]
-Solo puedes elegir plantas de fuego. Las pociones prenden fuego a los zombis que las beben.
+Las plantas de 2da generación son de fuego. Aparecen pociones que queman zombis
 
 [S35_MEMORY_HARD_MODE_DESC_012]
-Las pociones vuelven invencibles a los zombis; usa Levitadoras para frenarlos
+Sobrevive mientras las pociones malignas potencian a los zombis
 
 [S35_MEMORY_HARD_MODE_DESC_013]
 Rompe los jarrones y derrota a los zombis
 
 [S35_MEMORY_HARD_MODE_DESC_015]
-Envía zombis para devorar todas las plantas del tablero.
+Derrota a todas las plantas para ganar
 
 [S35_MEMORY_HARD_MODE_DESC_016]
-Planta las especies indicadas siguiendo las siluetas del suelo para ganar.
+Llena los espacios con las plantas indicadas para ganar
 
 [S35_MEMORY_HARD_NAME_04]
-¡Link, Deja de Romper Jarrones!
+T34-D-04: Rompejarrones
 
 [S35_MEMORY_HARD_NAME_009]
-T34-D-09: Sub zero
+T34-D-09: Invierno eterno
 
 [S35_MEMORY_HARD_NAME_010]
-Química Pura y Dura
+T34-D-10: Maestros del veneno
 
 [S35_MEMORY_HARD_NAME_011]
-¡Prenderé Fuego al Océano!
+T34-D-11: Rompiendo el hielo
 
 [S35_MEMORY_HARD_NAME_012]
-Qué Solitaria Es la Invencibilidad
+T34-D-12: Doctor del mal
 
 [S35_MEMORY_HARD_NAME_015]
-¡Renuncio a Mi Humanidad!
+T34-D-13: Elixir de eternidad
 
 [S35_MEMORY_HARD_NAME_016]
-¡Préstame la Tarea para Copiar!
+T34-D-05: Reto artístico
 
 [S35_MEMORY_N08_V3_MODE]
 Refuerzos de ultratumba
@@ -69052,7 +69052,7 @@ Destruye {GRID_ITEMS} muñecos de nieve
 ¡Farolillos!
 
 [S35_N06_MODE_DESC]
-Solo queda una casilla central; usa nutrientes para abrir espacio y derriba rápido los farolillos voladores antes de que caigan y prendan fuego.
+Tip: usa Nutrientes para abrir espacio
 
 [S35_N06_MODE_NAME]
 Despeje en la nieve
@@ -69073,7 +69073,7 @@ Rebrote aleatorio
 T34-S1-6: Brote eterno
 
 [S35_N06_REGROWTH_RULE]
-Al caer una planta deja una semilla que renace en una planta aleatoria
+Tip: las plantas derrotadas renacen en otras
 
 [S35_N06_SNOW_LAND_NAME]
 Dame un Metro Cuadrado
@@ -69082,19 +69082,19 @@ Dame un Metro Cuadrado
 Fiesta en el Cementerio
 
 [S35_N07_GRAVE_TRIAL_MODE]
-Plaga de Lápidas
+Plaga de lápidas
 
 [S35_N07_GRAVE_TRIAL_NAME]
 Fiesta en el Cementerio
 
 [S35_N07_GRAVE_TRIAL_NOTICE]
-Comepiedras elimina las lápidas recién salidas.
+Tip: limpia lápidas con Comepiedras
 
 [S35_N07_GRAVE_TRIAL_RULE]
 Las lápidas brotan sin parar y sueltan zombis.
 
 [S35_N07_LATE_MUSHROOM_RULE]
-Petaseta adulta explota al recibir daño letal; toca Seta congelada cuando esté lista para congelar.
+Petaseta adulta explota al recibir daño letal; toca Seta congelada cuando esté lista para congelar
 
 [S35_N8_MOON_WITCH_DESC]
 La bruja solo convierte en rana a Flor Lunar
