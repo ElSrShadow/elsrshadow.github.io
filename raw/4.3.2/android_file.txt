@@ -12123,7 +12123,7 @@ Reduce el tiempo de recuperación en un ^D22808^40 %^oldclr^
 
 [CITRON_NEW_SKILL_LEVEL4_DES]
 Despertar: ^D22808^100 % de probabilidad^oldclr^ de activar Nutrientes al plantarse.
-^DB8117^Nutrientes: dispara una bola de plasma gigante que expulsa zombis pequeños y medianos del patio.^oldclr^
+^DB8117^Nutrientes: dispara una bola de plasma gigante que expulsa zombis medianos.
 ^D22808^Daño a zombis grandes: 2.500^oldclr^
 
 [CITRON_NEW_SKILL_LEVEL5_DES]
@@ -24533,7 +24533,7 @@ Límite de compra: ^FF0000^{NUMBER}^oldclr^
 
 
 [GROUP_BUY_DAVE_TICKET_NOT_ENOUGH]
-Boletos de Dave insuficientes, consigue más gastando Joyas.
+Boletos de Dave insuficientes, consigue más comprando Joyas.
 
 [GROUP_BUY_DESCRIPTION]
 Precio: ^48A8F5^{NUMBER1} ^62D83E^-{NUMBER3}% dto ^F20D0D^({NUMBER2})^oldclr^
@@ -29775,10 +29775,10 @@ ACEPTAR
 CANCELAR
 
 [LIMITED_GACHA_CONFIRM_TEXT]
-¿Deseas abrir el cofre por ^3827F5^{PRICE} Joyas^oldclr^?
+¿Deseas abrir el cofre? ^3827F5^Coste: {PRICE} Joyas^oldclr^
 
 [LIMITED_GACHA_CONFIRM_TEXT_2]
-¿Deseas abrir el cofre por ^FF8000^{PRICE} Boleto (s)^oldclr^?
+¿Deseas abrir el cofre? ^FF8000^Coste: {PRICE} Boleto (s)^oldclr^
 
 [LIMITED_GACHA_CONFIRM_TEXT_NEW_ONE]
 No tienes Boletos suficientes para abrir el cofre. ¿Deseas gastar ^3827F5^{NUMBER} Joyas^oldclr^ en su lugar?
@@ -29787,7 +29787,7 @@ No tienes Boletos suficientes para abrir el cofre. ¿Deseas gastar ^3827F5^{NUMB
 No tienes Boletos suficientes para abrir los cofres. ¿Deseas gastar ^3827F5^{NUMBER} Joyas^oldclr^ para completar los que faltan?
 
 [LIMITED_GACHA_CONFIRM_TITLE]
-Abrir Cofres
+ABRIR COFRES
 
 [LIMITED_GACHA_CONFIRM_TITLE_NEW]
 ¿Completar compra del Cofre?
@@ -81729,10 +81729,10 @@ Meta: conéctate por {TIME}
 Conéctate por {NUM} h
 
 [UI_CARNIVAL_ONLINE_HOURS_MINUTES]
-{HOURS} h {MINUTES} min conectado
+Conéctate por {HOURS} h {MINUTES} min
 
 [UI_CARNIVAL_ONLINE_MINUTES]
-{NUM} min conectado
+Conéctate por {NUM} min
 
 [UI_CARNIVAL_ONLINE_REWARD_SELECT_TITLE]
 PREMIO POR PERSISTENCIA
@@ -85411,17 +85411,20 @@ La Fuente de los Deseos
 Planta carnívora: Piezas x10
 
 [WISHING_POOL_DESCRIPTION_1_VERSION1]
-1. Obtén Monedas del Deseo comprando Paquetes de Regalo y ponlas en la reserva para obtener recompensas. Las Monedas expiran, úsalas antes de que el evento acabe.
+1. Obtén Monedas del Deseo comprando Lotes y ponlas en la reserva para obtener recompensas. Las Monedas expiran, úsalas antes de que el evento acabe.
 
-2. La fuente tiene 9 burbujas con tres posibles recompensas. Puedes conseguir una de ellas en la lotería. Al recibir la recompensa, puedes reiniciar la burbuja para volver a reclamarla o esperar a que todas se reinicien una vez abiertas.
+2. La fuente tiene 9 burbujas con tres posibles recompensas. Al recibir la recompensa, puedes reiniciar la burbuja para volver a reclamarla o esperar a que todas se reinicien una vez abiertas.
 
-3. Por cada 10 sorteos ganas 1 Burbuja de premios.
+3. Por cada 10 sorteos ganas 1 Burbuja de premios como bonificación.
+
+[WISHING_POOL_DESCRIPTION_2_VERSION1]
+
 
 [WISHING_POOL_DESCRIPTION_1_VERSION2]
-V2
+V2 (unused)
 
 [WISHING_POOL_DESCRIPTION_2_VERSION2]
-V2
+
 
 [WISHING_POOL_DESCRIPTION_TITLE]
 DESCRIPCIÓN DEL EVENTO
