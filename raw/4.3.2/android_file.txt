@@ -31,13 +31,13 @@ T34-S5-1: Fiestas decembrinas
 T34-S5-2: Show pirotécnico
 
 [S35_MEMORY_LEVEL_NAME_035]
-T34-S5-3: La llega del invierno
+T34-S5-3: La llegada del invierno
 
 [S35_MEMORY_LEVEL_NAME_036]
-T34-S5-4: Doce campanadas
+T34-S5-4: Cañonazo
 
 [S35_MEMORY_LEVEL_NAME_037]
-T34-S5-5: Año próspero
+T34-S5-5: Salvad nuestras semillas
 
 [S35_MEMORY_LEVEL_NAME_038]
 T34-S5-6: Festejo astronómico
@@ -11261,7 +11261,7 @@ Cuestión de puntería - III
 Cuestión de puntería
 
 [CHALLENGE_PLANT_DEFEAT_ZOMBIES]
-Usa a {NAME} para derrotar a {NUMBER} zombis
+Derrota {NUMBER} zombis con {NAME}
 
 [CHALLENGE_PLANT_DEFEAT_ZOMBIES_NAME]
 Plantas liquidantes
@@ -28346,7 +28346,7 @@ Selecciona tus plantas y resiste al ataque de los zombis lunares
 Recoleta suficientes piedras lunares para ganar
 
 [KILL_DESC]
-Usa a {NAME} para derrotar a {NUMBER} zombis
+Derrota {NUMBER} zombis con {NAME} 
 
 [KIWIBEAST]
 Kiwibestia
@@ -30188,7 +30188,7 @@ Raíz de loto
 Respirador
 
 [LOTUSSHOOTER_AVATAR_PLANTFOOD_DESCRIPTION]
-Combina gotas tóxicas que ^701EDF^envenenan^oldclr^ zombis. ^D22808^Daño: 40, gota gigante: 800 (500 en casilla)^oldclr^
+Combina gotas tóxicas que ^DD7ECB^envenenan^oldclr^ zombis. ^D22808^Daño: 40, gota gigante: 800 (500 en casilla)^oldclr^
 
 [LOTUSSHOOTER_DESCRIPTION]
 {KEYWORD}Especial: {STAT}absorbe el vapor alrededor de él y lo devuelve como miasma
@@ -59553,10 +59553,10 @@ Puesto: {RANK_START}/{RANK_END}
 Puesto: {RANK_COUNT} (no rango)
 
 [RANK_UP]
-¡Eficacia mejorada!
+MEJ. EFICACIA
 
 [RANK_UP_MAX]
-¡Eficacia al máximo!
+¡Eficacia máx!
 
 [RANK_XP_AWARD_HEADER]
 ¡Tienes {NUMBER} XP de rango!
@@ -83555,7 +83555,7 @@ Actualización necesaria. Toca en 'ACEPTAR' para descargarla ahora.
 Actualización descargada con éxito. Toca en 'ACEPTAR' para cerrar el juego y aplicar los cambios.
 
 [UPGRADE]
-Mejora
+MEJORA
 
 [UPGRADES]
 MEJORAS
