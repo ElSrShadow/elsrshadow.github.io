@@ -3,7 +3,7 @@
 
 [HEALTH_NOTICE_CONTENT_3]
 ^E2725B^Traducción al español^oldclr^ por ^FFFF00^The Saucer Team^oldclr^
-^FF9E6B^Versión actual: 4.3.2^oldclr^ | ^87CEFA^Parche: 1.1.4 (actualizado el 22/12/2026)^oldclr^
+^FF9E6B^Versión actual: 4.3.2^oldclr^ | ^87CEFA^Parche: 1.1.5 (actualizado el 27/12/2026)^oldclr^
 ^D22808^Copyright: PopCap Shangai, EA^oldclr^ | ^D22808^Distribución: TalkWeb, Melting Games^oldclr^
 
 [TRANSLATION_AUTHORS]
@@ -23,6 +23,36 @@ Notas de la actualización 4.3.2
 5. Nuevos atuendos de temporada
 6. Nuevas habilidades - Nvl 5: Algodón de nieve
 7. Optimización y correción de errores
+
+[S35_MEMORY_LEVEL_NAME_033]
+T34-S5-1: Fiestas decembrinas
+
+[S35_MEMORY_LEVEL_NAME_034]
+T34-S5-2: Show pirotécnico
+
+[S35_MEMORY_LEVEL_NAME_035]
+T34-S5-3: La llega del invierno
+
+[S35_MEMORY_LEVEL_NAME_036]
+T34-S5-4: Doce campanadas
+
+[S35_MEMORY_LEVEL_NAME_037]
+T34-S5-5: Año próspero
+
+[S35_MEMORY_LEVEL_NAME_038]
+T34-S5-6: Festejo astronómico
+
+[S35_MEMORY_LEVEL_NAME_039]
+T34-S5-7: Duraznos y rosas
+
+[S35_MEMORY_LEVEL_NAME_040]
+T34-S5-8: Pequeños monstruos navideños
+
+[S35_MEMORY_LEVEL_NAME_BOSS_5]
+T34-S5: Mañanatrón
+
+[S35_N39_SEASHOOTER_HINT]
+Tip: los Lanzamarinos apagan llamas y calman zombis ebrios
 
 [S34_MEMORY_058_ARMOR_NAME]
 T33-S8-2: Barrido implacable
@@ -85,16 +115,16 @@ Lápidas y minas
 Las lápidas generan zombis aliados, mueve el carro para cambiar de fila
 
 [S35_N28_ZOMBIE_HATS_NAME]
-T34-S4-4: Sombreros de suspenso
+T34-S4-4: Doctor del mal
 
 [S35_N28_ZOMBIE_HATS_DESC]
-Sombreros de suspenso
+Doctor del mal
 
 [S35_N28_ZOMBIE_HATS_MODE_NAME]
 Sombreros de suspenso
 
 [S35_N28_ZOMBIE_HATS_MODE_DESC]
-Aparecen plantas y zombis en el sombrero mágico
+Aparecen zombis aleatorios en el sombrero mágico
 
 [S35_N29_PTERO_NAME]
 T34-S4-5: Contraataque prehistórico
@@ -755,9 +785,11 @@ El evento ha terminado.
 [ACTIVITY_GROUP_BUY_DESCRIPTION]
 1. Compra artículos de grupo por Joyas en un jugoso descuento. ¡Cada día hay nuevas ofertas!
 
-2. Gasta dinero real y obtén Cupones que pueden usarse para canjear artículos especiales.
+2. Obtén Cupones al recargar, y úsalos para canjear artículos especiales. 
 
-3. Las plantas que se pueden adquirir son de Nvl. 2 ó 3, se convierten en Piezas si ya las posees.
+3. Si ya posees alguna planta o atuendo, esta se convertirá en su equivalente en Piezas.
+
+4. Se te reembolsará un 50% de las Joyas gastadas al finalizar el evento.
 
 [ACTIVITY_GROUP_BUY_TITLE]
 DESCRIPCIÓN DEL EVENTO
@@ -13576,7 +13608,7 @@ Despertar: ^D22808^70 % de probabilidad^oldclr^ de activar Nutrientes al plantar
 ^DB8117^Nutrientes: convoca un muñeco de nieve gigante que ^0072FF^congela ^DB8117^zombis por 3 s. ^D22808^Daño: 1.200 (área 3x3)^oldclr^
 
 [COTTONYETI_NEW_SKILL_LEVEL5_DES]
-El muñeco destruye zombis, libera carámbanos y desata una ventisca al llegar a la última columna.
+El muñeco congela zombis al impactar y libera carámbanos cada vez que rebota.
 ^E2725B^Especial: tras derrotar ^D22808^5 ^E2725B^zombis, sus carámbanos pegan más duro.^oldclr^
 
 [COTTONYETI_PEDIA]
@@ -13607,7 +13639,7 @@ Nivel 3
 Nivel 5
 
 [COTTONYETI_SKILL_LEVEL5_DES]
-^DB8117^Muñeco de cristal:^oldclr^ el muñeco destruye zombis, libera carámbanos y desata una ventisca al llegar a la última columna
+^DB8117^Muñeco de cristal:^oldclr^ el muñeco congela zombis al impactar y libera carámbanos cada vez que rebota.
 
 ^E2725B^Especial: tras derrotar 5 zombis, sus carámbanos pegan más duro^oldclr^
 
@@ -15548,10 +15580,10 @@ Lotes de infinito
 Lotes
 
 [DANGERROOM_SPECIAL_PURCHASE_BTN_DISCOUNT_PRICE]
-Descuento: {NUMBER} 元
+Dto: {NUMBER} 元
 
 [DANGERROOM_SPECIAL_PURCHASE_BTN_NORMAL_PRICE]
-Precio inicial: {NUMBER} 元
+Precio: {NUMBER} 元
 
 [DANGERROOM_START_FAILED]
 No se puede iniciar la Zona de infinito
@@ -19921,7 +19953,7 @@ Explota y derriba a los zombis
 Puntos de Exp.
 
 [EXP_GIFT_FOR_RETURN]
-Puntos de devolución
+Puntos de Exp.
 
 [EXP_PLANT_ALREADY_BOUGHT_TEXT]
 Ya has comprado una Tarjeta de experiencia para esta planta.
@@ -19933,7 +19965,7 @@ Ya has comprado una Tarjeta de experiencia para esta planta.
 ¡Obtuviste Recompensas!
 
 [EXP_PLANT_EVENT_TITLE]
-Comprar Plantas con Tarjeta EXP
+Pruebas de planta
 
 [EXP_PLANT_LOGIN_SUM_DAYS]
 Iniciada sesión: {NUMBER}d
@@ -20848,7 +20880,7 @@ La Maceta te permite plantar en el tejado.
 Despertar: ^D22808^15 % de probabilidad^oldclr^ de activar Nutrientes al plantarse.
 
 [FLOWERPOT_PLANTFOOD_DESCRIPTION]
-Crea clones en espacios adyacentes en un patrón de cruz. Si ya hubiera una Maceta, la repara en su lugar.
+Crea clones en espacios adyacentes en un patrón de cruz.
 
 [FLOWERPOT_TOOLTIP]
 Te permite plantar en el tejado
@@ -20929,7 +20961,7 @@ Bosque encantado - Día 6 (Difícil)
 Bosque encantado - Día 7
 
 [FOREST_LEVEL_NAME_007_H]
-Ataque definitivo
+Bosque encantado - Día 7 (Difícil)
 
 [FOREST_LEVEL_NAME_08]
 Bosque encantado - Día 8
@@ -21097,7 +21129,7 @@ Tus amigos: {COUNT}/{LIMIT}
 [FRIEND_SYSTEM_DESCRIPTION]
 ^DB8117^1. AGREGAR AMIGOS:^oldclr^ ingresa un código de amigo o envía una solicitud a la persona que quieres añadir. Los códigos son válidos solo en la misma plataforma, Android y iOS no se mezclan.
 
-^DB8117^2. LÍMITE DE AMIGOS:^oldclr^ puedes tener hasta 50 amigos en tu lista de amigos.
+^DB8117^2. LÍMITE DE AMIGOS:^oldclr^ puedes tener hasta 200 personas en tu lista de amigos.
 
 ^DB8117^3. LIKES:^oldclr^ puedes dar "Me gusta" a un amigo o usar "Like para todos" para darle "Me gusta" a los primeros 10 de la lista, y obtener corazones. El límite de "Likes" es de 10 al día (1 por amigo) y se reinicia todo los días.
 
@@ -23287,7 +23319,7 @@ Despertar: ^D22808^60 % de probabilidad^oldclr^ de activar Nutrientes al plantar
 ^DB8117^Nutrientes: dibuja un pentagrama para dañar zombis. ^D22808^Daño: 200 (área 3x3 alrededor)^oldclr^
 
 [GERANIIFENCER_NEW_SKILL_LEVEL5_DES]
-Cada 10 s, hace una avanzada que hace mucho daño y ^848484^aturde^oldclr^ zombis. ^D22808^Daño: 2.000^oldclr^
+Cada 10 s, hace una avanzada que hace mucho daño y ^848484^aturde^oldclr^ zombis. ^D22808^Daño: 2.000
 ^E2725B^Si golpea un zombistein, derrotará al zombidito que lo acompaña.^oldclr^
 
 [GERANIIFENCER_PLANTFOOD_DESCRIPTION]
@@ -23312,7 +23344,7 @@ Nivel 3
 Nivel 5
 
 [GERANIIFENCER_SKILL_LEVEL5_DES]
-^DB8117^Gran avanzada:^oldclr^ cada 20 s, hace una avanzada que hace mucho daño y aturde zombis.
+^DB8117^Gran avanzada:^oldclr^ cada 10 s, hace una avanzada que hace mucho daño y aturde zombis.
 
 ^E2725B^Si golpea un zombistein, derrotará al zombidito que lo acompaña.^oldclr^
 
@@ -23347,7 +23379,7 @@ Lotes diarios cada día
 Obtén {NUM} puntos
 
 [GET_TRIAL_CARD]
-Prueba una tarjeta de EXP
+Probar
 
 [GHOSTPEPPER]
 Chile fantasma
@@ -34120,72 +34152,64 @@ Frenesí: ¡minado rápido!
 ¡Misión fallida!
 
 [MOON_GRAPPLE_UPGRADE_BOUNTY]
-Cofre espacial
+Catalejo Z
 
 [MOON_GRAPPLE_UPGRADE_BOUNTY_DESC_1]
-- Marca a 1 objetivo de recompensa cada 12 s
-- La puntuación por recuperación aumenta un 50%
+Marca 1 obj / 12 s; punt. por recup +50%
 
 [MOON_GRAPPLE_UPGRADE_BOUNTY_DESC_2]
-- Marca a 1 objetivo de recompensa cada 10 s
-- La puntuación por recuperación aumenta un 100%
+Marca 1 obj / 10 s; punt. por recup +100%
 
 [MOON_GRAPPLE_UPGRADE_BOUNTY_DESC_3]
-La marca de recompensa se transfiere a otros objetos válidos de la escuadra
+La marca se transfiere a otros objetivos
 
 [MOON_GRAPPLE_UPGRADE_DOUBLE_HOOK]
 Gancho doble
 
 [MOON_GRAPPLE_UPGRADE_DOUBLE_HOOK_DESC_1]
-Se puede lanzar un 2do gancho, que tiene el 70% de velocidad del original. Ambos ganchos deben retornar para volver a lanzarse
+Lanza un 2do gancho, que tiene 70% vel. del original y debe retornar
 
 [MOON_GRAPPLE_UPGRADE_DOUBLE_HOOK_DESC_2]
-La vel. del gancho secundario aumenta al 90% con respecto al original.
+La vel. del 2do gancho aumenta al 90%
 
 [MOON_GRAPPLE_UPGRADE_DOUBLE_HOOK_DESC_3]
-- La vel. del gancho secundario aumenta al 100%
-- Ambos ganchos se lanzan de forma individual.
+La vel. del 2do gancho aumenta al 100%; lanzamiento individual
 
 [MOON_GRAPPLE_UPGRADE_LAUNCHER]
 Hiper-transmisor
 
 [MOON_GRAPPLE_UPGRADE_LAUNCHER_DESC_1]
-- Vel. de lanzamiento +35%
-- Vel. de retorno tras fallo +20%
+- Vel. lanzamiento +35%; vel. retorno tras fallo +20%
 
 [MOON_GRAPPLE_UPGRADE_LAUNCHER_DESC_2]
-- Vel. de lanzamiento +70%
-- Vel. de retorno tras fallo +50%
+- Vel. lanzamiento +70%; vel. retorno tras fallo +50%
 
 [MOON_GRAPPLE_UPGRADE_LAUNCHER_DESC_3]
-- Vel. de lanzamiento +110%
-- Vel. de retorno tras fallo +90%
+- Vel. lanzamiento +110%; vel. retorno tras fallo +90%
 
 [MOON_GRAPPLE_UPGRADE_MAGNET]
 Imán lunar
 
 [MOON_GRAPPLE_UPGRADE_MAGNET_DESC_1]
-Atrae 1 cristal lunar pequeño en un área reducida
+Atrae 1 cristal lunar
 
 [MOON_GRAPPLE_UPGRADE_MAGNET_DESC_2]
-El radio y velocidad de atracción aumentan
+El radio y vel. de atracción aumentan
 
 [MOON_GRAPPLE_UPGRADE_MAGNET_DESC_3]
-- El radio y vel. de atracción aumentan aun más
-- Atrae 2 cristales lunares a la vez
+Atrae 2 cristales; radio y vel. de atracción aumentan aun más
 
 [MOON_GRAPPLE_UPGRADE_WINCH]
 Cabrestante poderoso
 
 [MOON_GRAPPLE_UPGRADE_WINCH_DESC_1]
-Vel. de recarga +35%
+Recarga +35%
 
 [MOON_GRAPPLE_UPGRADE_WINCH_DESC_2]
-Vel. de recarga +70%
+Recarga +70%
 
 [MOON_GRAPPLE_UPGRADE_WINCH_DESC_3]
-- Vel. de recarga +110%
-- Desaleración en cargas pesadas -25%
+Recarga +110%; desacel. -25%
 
 [MOON_HARD_LEVEL_NAME]
 Base Lunar Z - Día {LEVEL_NUMBER} (Experto)
@@ -34756,7 +34780,7 @@ Sopla burbujas que desarman zombis
 {EXCITED}¡Quiero volver a comerme ESE taco! ¡Necesito mi MÁQUINA DEL TIEMPO!
 
 [NARRATIVE_1000455]
-{NPC_ENTER:winnie}{PLAYFUL:crazydave}Su nombre es Penny y yo David Locristopher Flameante III, pero me puedes llamar Dave el loco.
+{NPC_ENTER:winnie}{PLAYFUL:crazydave}Su nombre es Penny, y yo soy David Locristopher Flameante III, pero me puedes llamar Dave el loco.
 
 [NARRATIVE_1000456]
 {SAY:winnie}Por fin otro Usuario que puede procesar mis solicitudes.
@@ -40307,7 +40331,7 @@ Equipado con mis mejores armas... y mis peores intenciones.
 {PLAYFUL:winnie}Tienes razón. Sugiero que le cortemos la jornada laboral... para siempre.
 
 [NARRATIVE_STEAM_INTRO_ZOMBOSS_1]
-{NPC_ENTER:zombossicon}{PLAYFUL}Ha pasado mucho tiempo, barbudo, ojalata... ¡Oh, y también tú!
+{NPC_ENTER:zombossicon}{PLAYFUL}Ha pasado mucho tiempo, barbudo, hojalata... ¡Oh, y también tú!
 
 [NARRATIVE_STEAM_INTRO_ZOMBOSS_2]
 {SAY}No ha sido fácil llegar hasta aquí, ¿verdad?
@@ -45081,6 +45105,9 @@ Campaña
 
 [NEW_PVP_TASK_DESCRIPTION_51]
 ^D22808^Temporada actual: 52^oldclr^
+
+[NEW_PVP_TASK_DESCRIPTION_52]
+^D22808^Temporada actual: 53^oldclr^
 
 [NEW_PVP_TASK_DESCRIPTION_TITLE]
 SOBRE LAS MISIONES DE CAMPAÑA
@@ -49942,7 +49969,7 @@ Piña clon dispara proyectiles por su línea que generan un láser al impactar. 
 
 [PINECLONE_NEW_SKILL_LEVEL1_DES]
 Dispara proyectiles láser y clona plantas.
-^E2725B^Clonación: se replica en casillas vacías o clona la planta anfitriona ^D22808^(área 3x3)^oldclr^
+^E2725B^Clonación: se replica en casillas vacías o clona la planta anfitriona ^D22808^(área 3x3)
 ^A0522D^Clones planta: heredan un ^D22808^20 % ^A0522D^de los atributos de la planta base.^oldclr^
 
 [PINECLONE_NEW_SKILL_LEVEL2_DES]
@@ -50015,7 +50042,7 @@ Pinus
 
 [PINECONE_NEW_SKILL_LEVEL1_DES]
 Dispara semillas de piñón a los zombis.
-^E2725B^Ataque especial: derriba zombis ^D22808^Daño: 100 (200 en casilla)^oldclr^
+^E2725B^Ataque especial: se activa al derrotar zombis, causa derribo. ^D22808^Daño: 100 (200 en casilla)^oldclr^
 
 [PINECONE_NEW_SKILL_LEVEL2_DES]
 ^D22808^10 % de probabilidad^oldclr^ de disparar con ambas armas a la vez.
@@ -50068,8 +50095,8 @@ Frustrella ángel
 Aureola
 
 [PINKSTARFRUIT_AVATAR_PLANTFOOD_DESCRIPTION]
-Al usar Nutrientes, existe un ^D22808^35 %^oldclr^ de disparar estrellas rojas o azules que hacen ^D22808^140 DPS^oldclr^
-^4DD4DB^Estrella azul: ralentiza por 10 s^oldclr^
+Con Nutrientes, tiene un ^D22808^35 %^oldclr^ de disparar estrellas rojas o azules.
+^D22808^Daño por proyectil: 140 ^4DD4DB^Estrella azul: ralentiza por 10 s^oldclr^
 
 [PINKSTARFRUIT_DESCRIPTION]
 {KEYWORD}Especial: {STAT}da prioridad al zombi más a la izquierda
@@ -50200,7 +50227,7 @@ El tiempo de recuperación se reduce en ^D22808^2 s^oldclr^
 
 [PLANTAIN_NEW_SKILL_LEVEL4_DES]
 Despertar: ^D22808^60 % de probabilidad^oldclr^ de activar Nutrientes al plantarse.
-^DB8117^Nutrientes: lanza un tornado enorme que atrae zombis medianos de un área 3x3 y hace 270 DPS / s^oldclr^
+^DB8117^Nutrientes: lanza un tornado enorme que atrae zombis medianos de un área 3x3 y hace 270 DPS / s
 ^D22808^Duración del tornado: 5 s^oldclr^
 
 [PLANTAIN_NEW_SKILL_LEVEL5_DES]
@@ -52102,10 +52129,10 @@ Vista previa
 Plantas por tiempo limitado
 
 [PLANT_SPECIAL_PURCHASE_BTN_DISCOUNT_PRICE]
-Descuento: 68 元
+Dto: 68 元
 
 [PLANT_SPECIAL_PURCHASE_BTN_NORMAL_PRICE]
-Precio inicial: 198 元
+Precio: 198 元
 
 [PLANT_SPECIAL_TAG_1]
 Quemar
@@ -53205,159 +53232,6 @@ Nivel 3
 
 [POTATOMINE_TOOLTIP]
 Explota al contacto, pero tarda en armarse
-
-[POTW_OFFER]
-¡Oferta planta de la semana!
-
-[POTW_OFFER_1]
-Oferta planta de la semana 1
-
-[POTW_OFFER_1_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_2]
-Oferta planta de la semana 2
-
-[POTW_OFFER_2_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_3]
-Oferta planta de la semana 3
-
-[POTW_OFFER_3_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_4]
-Oferta planta de la semana 4
-
-[POTW_OFFER_4_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_5]
-Oferta planta de la semana 5
-
-[POTW_OFFER_5_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_6]
-Oferta planta de la semana 6
-
-[POTW_OFFER_6_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_7]
-Oferta planta de la semana 7
-
-[POTW_OFFER_7_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_8]
-Oferta planta de la semana 8
-
-[POTW_OFFER_8_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_9]
-Oferta planta de la semana 9
-
-[POTW_OFFER_9_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_10]
-Oferta planta de la semana 10
-
-[POTW_OFFER_10_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_11]
-Oferta planta de la semana 11
-
-[POTW_OFFER_11_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_12]
-Oferta planta de la semana 12
-
-[POTW_OFFER_12_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_13]
-Oferta planta de la semana 13
-
-[POTW_OFFER_13_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_14]
-Oferta planta de la semana 14
-
-[POTW_OFFER_14_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_15]
-Oferta planta de la semana 15
-
-[POTW_OFFER_15_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_16]
-Oferta planta de la semana 16
-
-[POTW_OFFER_16_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_17]
-Oferta planta de la semana 17
-
-[POTW_OFFER_17_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_18]
-Oferta planta de la semana 18
-
-[POTW_OFFER_18_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_19]
-Oferta planta de la semana 19
-
-[POTW_OFFER_19_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_20]
-Oferta planta de la semana 20
-
-[POTW_OFFER_20_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_21]
-¡Oferta planta de la semana!
-
-[POTW_OFFER_21_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_22]
-¡Oferta planta de la semana!
-
-[POTW_OFFER_22_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_23]
-¡Oferta planta de la semana!
-
-[POTW_OFFER_23_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_24]
-¡Oferta planta de la semana!
-
-[POTW_OFFER_24_DESC]
-Oferta planta de la semana
-
-[POTW_OFFER_25]
-¡Oferta planta de la semana!
-
-[POTW_OFFER_25_DESC]
-Oferta planta de la semana
 
 [POWERLILY]
 Lirio poderoso
@@ -56127,7 +56001,7 @@ T34 | Reinicio modo difícil:
 ¡Derrota a los zombis antes de que la energía temporal se agote!
 
 [PVZ1MODE_TIME_RESET]
-S4 | Nuevos niveles en:
+S5 | Nuevos niveles en:
 
 [PVZ1MODE_TOUCHING]
 Mola 'mazo'
@@ -59250,13 +59124,13 @@ Recompensa clasificatoria de la temporada 54 de Dueloz
 Recompensa clasificatoria de la temporada 55 de Dueloz
 
 [RANK_AVATAR_CONTENT_CONTENT_61079]
-Obtuviste esto en la 1ra temporada del evento: Jardín Zen (Tareas del Jardinero)
+A quienes reunieron las 12 plantas glaciales en el Jardín Glacial (Jardín Zen)
 
 [RANK_AVATAR_CONTENT_CONTENT_61080]
-Obtuviste esto en la 1ra temporada del evento: Jardín Zen (Tareas del Jardinero)
+A quienes reunieron 12 Margaritas de colores diferentes en el Jardín Zen
 
 [RANK_AVATAR_CONTENT_CONTENT_61081]
-Obtuviste esto en la 1ra temporada del evento: Jardín Zen (Tareas del Jardinero)
+A quienes reunieron las 12 plantas jurásicas en el Jardín Jurásico (Jardín Zen)
 
 [RANK_AVATAR_CONTENT_CONTENT_61500]
 Un castillo con una atmósfera tenebrosa
@@ -59289,7 +59163,7 @@ Primer creador
 Bosque encantado
 
 [RANK_AVATAR_CONTENT_TITLE_61002]
-Carpa Koi
+Carpas Koi
 
 [RANK_AVATAR_CONTENT_TITLE_61003]
 Primavera en flor
@@ -59514,16 +59388,16 @@ Regalos de Navidad
 Guerra de nieve
 
 [RANK_AVATAR_CONTENT_TITLE_61077]
-El Plan Macabro
+Decorando la Navidad
 
 [RANK_AVATAR_CONTENT_TITLE_61079]
-Era glaciar
+Chile ardiente
 
 [RANK_AVATAR_CONTENT_TITLE_61080]
-Maestro cultivador
+Margaritas coloridas
 
 [RANK_AVATAR_CONTENT_TITLE_61081]
-Periodo Jurásico
+Familia jurásica
 
 [RANK_AVATAR_CONTENT_TITLE_61500]
 Castillo terrorífico
@@ -59553,7 +59427,7 @@ Maestro de la Creación
 Bosque encantado
 
 [RANK_AVATAR_DIY_3]
-Carpa Koi
+Carpas Koi
 
 [RANK_AVATAR_DIY_4]
 Primavera en flor
@@ -59913,7 +59787,7 @@ Obtienes:
 Vuelve a abrir esta pestaña para refrescarla.
 
 [RECHARGEBUNDLE_DISCOUNT]
-Descuento: {DISCOUNT}
+Dto: {DISCOUNT}
 
 [RECHARGEBUNDLE_EVENT_TIPS]
 ¡Ahorra con éstos Lotes y aprovecha las Ofertas que se van!
@@ -61154,11 +61028,11 @@ Aturde de un puñetazo a los zombis cercanos. ^D22808^Longitud del salto: 3 casi
 ^848484^Aturdir: 3 s^oldclr^
 
 [RHUBARBARIAN_NEW_SKILL_LEVEL2_DES]
-La distancia del salto aumenta en ^D22808^1 casilla^oldclr^
+La distancia del salto aumenta en ^D22808^1 casilla
 ^FF8000^La duración del ataque y el aturdimiento aumenta en ^D22808^1 s^oldclr^
 
 [RHUBARBARIAN_NEW_SKILL_LEVEL3_DES]
-La distancia del salto aumenta en ^D22808^2 casillas^oldclr^
+La distancia del salto aumenta en ^D22808^2 casillas
 ^FF8000^La duración del ataque y el aturdimiento aumenta en ^D22808^2 s^oldclr^
 
 [RHUBARBARIAN_NEW_SKILL_LEVEL4_DES]
@@ -61190,7 +61064,7 @@ Nivel 3
 Nivel 5
 
 [RHUBARBARIAN_SKILL_LEVEL5_DES]
-^DB8117^Golpe salvaje:^oldclr^ al saltar, tiene la probabilidad de entrar en un estado salvaje que inflige grandes daños y expulsa zombis pequeños o medianos.
+^DB8117^Golpe salvaje:^oldclr^ al saltar, tiene la probabilidad de entrar en un estado salvaje que inflige grandes daños y expulsa zombis pequeños o medianos
 
 [RHUBARBARIAN_TOOLTIP]
 Aturde de un puñetazo a los zombis cercanos
@@ -61199,13 +61073,13 @@ Aturde de un puñetazo a los zombis cercanos
 SALTAR
 
 [RICHMAN_BOSS_BATTLE_DESCRIPTION_1]
-Caíste en una casilla de Jefe. ¡Derrota al Jefe y consigue una recompensa! ^FF0000 (Recompensa: Monedas de teatro) ^oldclr
+Caíste en una casilla de Jefe. ¡Derrota al Jefe y consigue ^FF0000^Monedas de teatro^oldclr^!
 
 [RICHMAN_BOSS_BATTLE_DESCRIPTION_2]
-Caíste en una casilla de Jefe. ¡Derrota al Jefe y consigue una recompensa! ^FF0000 (Recompensa: Monedas de teatro) ^oldclr
+Caíste en una casilla de Jefe. ¡Derrota al Jefe y consigue ^FF0000^Monedas de teatro^oldclr^!
 
 [RICHMAN_BOSS_BATTLE_DESCRIPTION_3]
-Caíste en una casilla de Jefe. ¡Derrota al Jefe y consigue una recompensa! ^FF0000 (Recompensa: Monedas de teatro) ^oldclr
+Caíste en una casilla de Jefe. ¡Derrota al Jefe y consigue ^FF0000^Monedas de teatro^oldclr^!
 
 [RICHMAN_BOSS_BATTLE_ENTER_BTN]
 JUGAR
@@ -61217,31 +61091,31 @@ SALTAR
 AVISOS
 
 [RICHMAN_GUESS_GAME_BTN_2]
-2 Monedas de teatro
+Monedas x2
 
 [RICHMAN_GUESS_GAME_BTN_20]
-20 Monedas de teatro
+Monedas x20
 
 [RICHMAN_GUESS_GAME_BTN_ESCAPE]
 SALTAR
 
 [RICHMAN_GUESS_GAME_DESC]
-Caíste en una casilla de duelo de Piedra, Papel o Tijeras. ¡Intenta derrotar a tu rival y consigue una recompensa! ^FF0000 (Ganas: +2/20 Monedas de teatro o Pierdes: -2/20 Monedas de teatro) ^oldclr
+Caíste en una casilla de duelo. Apuesta ^FF0000^Monedas de teatro^oldclr^ para jugar.
 
 [RICHMAN_GUESS_GAME_ESCAPE]
-No tienes suficientes Monedas de teatro para participar en el duelo.
+Monedas de teatro insuficientes. No puedes participar en el duelo.
 
 [RICHMAN_GUESS_GAME_PAPER]
 Papel
 
 [RICHMAN_GUESS_GAME_RESULT_DRAW]
-¡Empate!
+EMPATE
 
 [RICHMAN_GUESS_GAME_RESULT_LOSE]
-¡Perdiste!
+PERDISTE
 
 [RICHMAN_GUESS_GAME_RESULT_WIN]
-¡Ganaste!
+¡GANASTE!
 
 [RICHMAN_GUESS_GAME_ROCK]
 Piedra
@@ -61253,7 +61127,7 @@ Tijera
 AVISOS
 
 [RICHMAN_WORLDLEVEL_DESCRIPTION]
-Caíste en una casilla de nivel. ¡Completa el nivel y consigue una recompensa! ^FF0000 (Recompensa: Monedas de teatro) ^oldclr
+Caíste en una casilla de nivel. ¡Completa el nivel y consigue ^FF0000^Monedas de teatro^oldclr^!
 
 [RICHMAN_WORLDLEVEL_ENTER_BTN]
 JUGAR
@@ -68725,10 +68599,10 @@ Cambios de marea, surfistas y pescadores en un mismo nivel
 ¡Surfistas!
 
 [S35_H06_COPY_RULE]
-Tip: usa a Apisonaflor con moderación
+¡Zombis pringaos al ataque!
 
 [S35_H06_MEME_TITLE]
-T34-D-06: Rey del derrape
+T34-D-06: Pequeños pero matones
 
 [S35_H6_ROAD_PRESSURE_DESC]
 Aparecen flechas que dictan el curso de los zombis
@@ -68752,16 +68626,16 @@ T34-D-14: Vientos del inframundo
 ¡Remolinos espectrales!
 
 [S35_H14_GHOSTBELT_DESC]
-T34-D-14: Navidad embrujada
+Navidad embrujada
 
 [S35_H14_GHOSTBELT_GOAL_KILLS]
-Elimina al menos 12 zombis con Chile Fantasma
+Derrota a 12 zombis con Chile fantasma
 
 [S35_H14_GHOSTBELT_MODE]
 Reino espiritual
 
 [S35_H14_GHOSTBELT_NAME]
-Navidad embrujada
+T34-D-14: Navidad embrujada
 
 [S35_H14_GHOSTBELT_RULE]
 Udumbara abre el plano espiritual, usa a Chile fantasma para asustar hombres lobo
@@ -68854,7 +68728,7 @@ T34-D-03: Resurrección impura
 Refuerzos de ultratumba
 
 [S35_MEMORY_H03_V4_RULES]
-Tip: destruye las lápidas cuanto antes
+Las lápidas generan refuerzos, ¡destrúyelas cuanto antes!
 
 [S35_MEMORY_H03_V4_SUMMON]
 ¡Nigromancia!
@@ -68902,7 +68776,7 @@ T34-D-07: El Último Batallón
 Tormenta artica
 
 [S35_MEMORY_H008_CHRISTMAS_NOTICE]
-¡Bufón en la corte!
+¡Zombis al ataque!
 
 [S35_MEMORY_H008_CHRISTMAS_RULES]
 Una tormenta helada trae zombis y cubre de escarcha las plantas a su paso
@@ -68950,7 +68824,7 @@ Alquimia tóxica
 Alquimia ígnea
 
 [S35_MEMORY_HARD_MODE_012]
-Alquimia oscura
+Alquimia defensiva
 
 [S35_MEMORY_HARD_MODE_013]
 Rompejarrones
@@ -68971,7 +68845,7 @@ Las plantas de 2da generación son venenosas. Aparecen pociones que envenenan zo
 Las plantas de 2da generación son de fuego. Aparecen pociones que queman zombis
 
 [S35_MEMORY_HARD_MODE_DESC_012]
-Sobrevive mientras las pociones malignas potencian a los zombis
+Las plantas de 2da generación son controles. Aparecen pociones que vuelven zombis inmunes, ¡expúlsalos con Levitadoras!
 
 [S35_MEMORY_HARD_MODE_DESC_013]
 Rompe los jarrones y derrota a los zombis
@@ -68995,10 +68869,10 @@ T34-D-10: Maestros del veneno
 T34-D-11: Rompiendo el hielo
 
 [S35_MEMORY_HARD_NAME_012]
-T34-D-12: Doctor del mal
+T34-D-13: Elixir de eternidad
 
 [S35_MEMORY_HARD_NAME_015]
-T34-D-13: Elixir de eternidad
+T34-D-12: Doctor del mal
 
 [S35_MEMORY_HARD_NAME_016]
 T34-D-05: Reto artístico
@@ -69496,7 +69370,7 @@ Cambios de marea, surfistas y pescadores en un mismo nivel
 Jefe: Zombot góndola aerostática
 
 [S35_W01_BOSS_NAME]
-T34-01: Góndola aerostática
+T34-S1: Góndola aerostática
 
 [S35_W01_V21_L1_DESC]
 El Credo del Apio
@@ -69601,7 +69475,7 @@ Monte Myoboku
 T34-S1-8: Monte Myoboku
 
 [S35_W02_BOSS_NAME]
-T34-02: Dragón oscuro
+T34-S2: Dragón oscuro
 
 [S35_W03_BOSS_NAME]
 T34-S3: Esfinge letal
@@ -77252,7 +77126,7 @@ Ilumina un área, permitiendo ver en la niebla
 Ilumina un área, permitiendo ver en la niebla
 
 [STUCKED]
-Aturdido
+Paralizar con Mangostán a
 
 [STUN]
 Aturdir
@@ -81842,7 +81716,8 @@ SELECCIONAR PREMIO MAYOR
 DESCRIPCIÓN DEL EVENTO
 
 [UI_CARNIVAL_MAKEUP_CONFIRM]
-RECLAMAR PREMIOS
+¿Deseas reclamar esta recompensa pasada?
+^DB8117^Las primeras dos veces es gratis.^oldclr^
 
 [UI_CARNIVAL_ONLINE_FIANL_TASK]
 Conéctate 12 h durante el evento
@@ -81851,7 +81726,7 @@ Conéctate 12 h durante el evento
 Meta: conéctate por {TIME}
 
 [UI_CARNIVAL_ONLINE_HOURS]
-{NUM} h conectado
+Conéctate por {NUM} h
 
 [UI_CARNIVAL_ONLINE_HOURS_MINUTES]
 {HOURS} h {MINUTES} min conectado
@@ -81869,7 +81744,8 @@ Acumula {NUM} h conectado
 Tiempo en el evento
 
 [UI_CARNIVAL_PAID_MAKEUP_CONFIRM]
-¿Deseas reclamar esta recompensa pasada? ^3827F5^Coste: {NUM} Joyas^oldclr^
+¿Deseas reclamar esta recompensa pasada?
+^3827F5^Coste: {NUM} Joyas^oldclr^
 
 [UI_CARNIVAL_RECHARGED]
 Recargado:
@@ -86890,7 +86766,7 @@ Generación verde
 Reúne las 12 variedades de color de Margarita en etapa adulta.
 
 [ZEN_GARDEN_ORDER_2003_TITLE]
-Margaritas variadas
+Amante de las Margaritas
 
 [ZEN_GARDEN_ORDER_2004_DESCRIPTION]
 Llena el Vivero por completo con plantas adultas
@@ -96014,7 +95890,7 @@ Regalos de Navidad
 Guerra de nieve
 
 [rank_avatar_diy_80]
-El Plan Macabro
+Decorando la Navidad
 
 [rank_avatar_diy_100]
 Día de campo
