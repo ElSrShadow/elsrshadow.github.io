@@ -1,9 +1,9 @@
-﻿[#OF#]
+[#OF#]
 # de #
 
 [HEALTH_NOTICE_CONTENT_3]
 ^E2725B^Traducción al español^oldclr^ por ^FFFF00^The Saucer Team^oldclr^
-^FF9E6B^Versión actual: 4.3.2^oldclr^ | ^87CEFA^Parche: 1.1.5 (actualizado el 27/12/2026)^oldclr^
+^FF9E6B^Versión actual: 4.3.42^oldclr^ | ^87CEFA^Parche: 1.1.6 (actualizado el 30/12/2026)^oldclr^
 ^D22808^Copyright: PopCap Shangai, EA^oldclr^ | ^D22808^Distribución: TalkWeb, Melting Games^oldclr^
 
 [TRANSLATION_AUTHORS]
@@ -13,7 +13,7 @@
 • Davidzyto: corrección de traducciones, testing
 
 [AGE_TIP]
-Notas de la actualización 4.3.2
+Notas de la actualización 4.3.42
 
 [AGE_TIP_CONTENT]
 1. Nueva planta: Brezobot
@@ -95930,4 +95930,3 @@ Inmunidad al control
 
 [zombie_attack_difficulty_3_DESCRIPTION]
 Los zombis son inmunes a los efectos de control
-
